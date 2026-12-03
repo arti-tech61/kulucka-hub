@@ -283,14 +283,14 @@ export default async function AltSayfaGorunum({ params }: { params: Promise<{ sa
             {alt.tablo && alt.tablo.satirlar.length > 0 && (
                 <section className="mt-12 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
                     <div className="overflow-x-auto">
-                        <table className="w-full border-collapse text-left text-sm">
+                        <table className="w-full border-collapse text-left text-sm" style={host === "plusplatform.com.tr" ? { tableLayout: "fixed", overflowWrap: "anywhere" } : undefined}>
                             <thead className="bg-slate-900 text-white">
-                                <tr>{alt.tablo.basliklar.map((baslik) => <th key={baslik} className="px-5 py-4 font-bold">{baslik}</th>)}</tr>
+                                <tr>{alt.tablo.basliklar.map((baslik) => <th key={baslik} className={host === "plusplatform.com.tr" ? "px-3 py-4 font-bold" : "px-5 py-4 font-bold"}>{baslik}</th>)}</tr>
                             </thead>
                             <tbody className="divide-y divide-slate-200">
                                 {alt.tablo.satirlar.map((satir, satirIndex) => (
                                     <tr key={satirIndex} className="align-top odd:bg-slate-50">
-                                        {satir.map((hucre, hucreIndex) => <td key={hucreIndex} className="px-5 py-4 text-slate-700">{hucre}</td>)}
+                                        {satir.map((hucre, hucreIndex) => <td key={hucreIndex} className={host === "plusplatform.com.tr" ? "px-3 py-4 text-slate-700" : "px-5 py-4 text-slate-700"}>{hucre}</td>)}
                                     </tr>
                                 ))}
                             </tbody>

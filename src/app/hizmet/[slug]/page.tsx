@@ -116,7 +116,10 @@ export default async function HizmetSayfasi({ params }: { params: Promise<{ slug
                         ))}
                         {b.tablo && (
                             <div className="mt-6 overflow-x-auto">
-                                <table className="w-full min-w-[520px] border-collapse text-sm">
+                                <table
+                                    className="w-full min-w-[520px] border-collapse text-sm"
+                                    style={host === "plusplatform.com.tr" ? { minWidth: 0, tableLayout: "fixed", overflowWrap: "anywhere" } : undefined}
+                                >
                                     <thead>
                                         <tr className="border-b-2 border-border">
                                             {b.tablo.basliklar.map((h) => (
