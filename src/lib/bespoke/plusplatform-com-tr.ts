@@ -21,7 +21,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "bolge:odunpazari": {
         h1: "Odunpazarı'nda Akülü Makaslı Platform Satışı ve Kiralaması",
         giris:
-            "Odunpazarı'ndaki işletmelerden bize gelen ilk soru genellikle 'kiralamak mı yoksa satın almak mı daha mantıklı' oluyor ve bu sorunun tek bir doğru cevabı yok — cevap işletmenin kullanım sıklığına bağlı. Bir kurumsal binanın yılda birkaç kez ihtiyaç duyduğu bakım işi için makine satın almak, bakım, depolama ve amortisman yükünü karşılıksız üstlenmek anlamına gelir; buna karşılık haftada birkaç gün sürekli kullanılan bir işletmede kiralama, uzun vadede kiralama bedelinin satın alma bedelini aşmasına yol açabilir. Biz bu kararı vermeden önce işletmenin yıllık kullanım gününü, çalışma yüksekliği ihtiyacını ve bakım kapasitesini birlikte değerlendiriyoruz; amacımız bir makine satmak ya da kiralamak değil, doğru kararı vermenize yardımcı olmak.",
+            "Odunpazarı’nda yılda birkaç bakım işi için platform kullanıyorsanız kiralama bedelini, makineyi kendi tesisinizde tutmanın maliyetiyle karşılaştırın. Haftanın birkaç günü aynı yüksekliğe çıkıyorsanız satın alma da hesapta olmalı. Son bir yılda kaç gün platform kullandığınızı, hangi yüksekliğe çıktığınızı ve bakımı kimin üstleneceğini birlikte değerlendirelim.",
         maddeler: [
             {
                 baslik: "Kullanım sıklığı: kararın ilk ve en önemli girdisi",
@@ -120,7 +120,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "bolge:eskisehir-merkez": {
         h1: "Eskişehir Merkezde Akülü Makaslı Platform Satışı ve Kiralaması",
         giris:
-            "Eskişehir merkezdeki işletme profili çeşitlidir — kurumsal binalar, ticari işletmeler, küçük ve orta ölçekli sanayi tesisleri bir arada bulunur. Bu çeşitlilik, satın alma/kiralama kararını da çeşitlendirir: bir kurumsal bina için doğru olan karar, bir üretim tesisi için doğru olmayabilir. Merkezdeki değerlendirmelerimizde önce işletmenin sektörünü ve kullanım sıklığını soruyoruz; kurumsal ve ticari işletmelerde kiralama neredeyse her zaman öne çıkarken, üretim ve depolama ağırlıklı işletmelerde satın alma da gündeme gelebiliyor.",
+            "Eskişehir merkezde bir mağazanın aydınlatma bakımıyla bir üretim tesisinin her hafta yaptığı raf kontrolü farklı plan gerektirir. Önce hangi işe, kaç gün ve hangi kapıdan erişeceğinizi yazın. Aynı platform düzenli kullanılıyorsa satın alma maliyetini de kiralama teklifiyle yan yana koyun.",
         maddeler: [
             {
                 baslik: "Kurumsal ve ticari işletmelerde kiralama eğilimi",
@@ -218,7 +218,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "bolge:tepebasi": {
         h1: "Tepebaşı'nda Akülü Makaslı Platform Satışı ve Kiralaması",
         giris:
-            "Tepebaşı'ndaki kurumsal ve teknik yapı yoğunluğu, satın alma/kiralama kararını farklı bir açıdan gündeme getirir: burada karar veren taraf genellikle bireysel bir işletme değil, birden fazla birimi olan bir kurumdur ve satın alma kararı bütçe onay süreci gerektirir. Bu süreç kiralamaya göre daha yavaş işlediği için, acil bir ihtiyaç çoğunlukla kiralamayla karşılanır; satın alma ise yıllık bütçe planlamasının bir parçası olarak, önceden değerlendirilerek yapılır. Bu ayrım, Tepebaşı'ndaki kurumlarla çalışırken karar sürecini iki ayrı zaman dilimine böler.",
+            "Tepebaşı’nda acil bir bakım işi için gereken makineyle gelecek yılın bütçesine yazılacak makineyi ayrı planlayın. İlkinde iş tarihini ve teslimat aralığını netleştirin. Satın alma içinse yıl boyunca aynı platforma kaç gün ihtiyaç duyacağınızı ve bakımını kimin yapacağını belirleyin.",
         maddeler: [
             {
                 baslik: "Bütçe onay süreci ve zaman farkı",
@@ -316,7 +316,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "bolge:eskisehir-osb": {
         h1: "Eskişehir OSB'de Akülü Makaslı Platform Satışı ve Kiralaması",
         giris:
-            "Eskişehir OSB'deki üretim tesisleri, satın alma/kiralama kararını en net şekilde ortaya koyan işletme grubudur, çünkü kullanım sıklığı burada genellikle yüksektir. Sürekli üretim yapan bir tesiste platform neredeyse her hafta, bazen her gün kullanılır; bu da satın almanın ROI hesabında öne çıkmasına yol açar. Ancak bu, her OSB tesisi için satın almanın doğru karar olduğu anlamına gelmez — bakım ekibi olmayan, ya da farklı yükseklik ve erişim ihtiyaçları değişken olan tesislerde kiralama hâlâ daha esnek bir çözüm sunuyor.",
+            "Eskişehir OSB’de platformu hangi hatlar ve vardiyalar kullanacak? Aynı makine düzenli bakım işlerinin çoğuna uyuyorsa satın almayı değerlendirin. Erişim gereksinimi değişken olan veya yalnızca planlı duruşlarda platform kullanan tesisler için kiralama koşullarını da hesaplayın.",
         maddeler: [
             {
                 baslik: "Sürekli üretimde yüksek kullanım eşiği",
@@ -414,7 +414,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "bolge:bilecik-cevre-ili": {
         h1: "Bilecik Çevresinde Akülü Makaslı Platform Satışı ve Kiralaması",
         giris:
-            "Bilecik ve çevre ilçelerindeki işletmeler için satın alma/kiralama kararı, mesafe ve nakliye maliyetiyle iç içe geçer. Eskişehir merkeze göre daha uzak konumlanan bir işletme için, sık tekrarlayan bir ihtiyaçta her seferinde nakliye ödemek, satın almanın cazibesini artırabilir; buna karşılık nadiren ortaya çıkan bir ihtiyaçta satın alma hâlâ gereksiz bir yüktür. Bu bölgedeki değerlendirmelerimizde mesafeyi ayrı bir karar girdisi olarak ekliyoruz — sadece kullanım sıklığı değil, her kiralamanın taşıdığı nakliye payı da hesaba katılıyor.",
+            "Bilecik’te aynı tesise her kiralamada makine getirip götürmek, toplam maliyeti değiştirebilir. Tekrarlayan işlerde nakliyeyi her kiralama için hesaba katın. Satın alma seçeneğinde ise depolama, şarj ve bakım giderlerini ekleyin.",
         maddeler: [
             {
                 baslik: "Nakliye payının karara etkisi",
@@ -512,7 +512,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "bolge:kutahya-cevre-ili": {
         h1: "Kütahya Çevresinde Akülü Makaslı Platform Satışı ve Kiralaması",
         giris:
-            "Kütahya ve çevresi, ilin köklü seramik ve çini sanayii ile karma bir sanayi-tarım yapısını bir arada barındırır. Bu çeşitlilik, satın alma/kiralama kararını da çeşitlendirir: seramik üretim tesislerinde kullanım sıklığı yüksek olabilirken, küçük atölye ve tarımsal işletmelerde nadir ve dönemsel kalır. Bölgedeki değerlendirmelerimizde önce işletmenin sektörünü ve üretim sürekliliğini soruyoruz; sürekli üretim yapan tesislerde satın alma gündeme gelirken, dönemsel ve küçük ölçekli işletmelerde kiralama neredeyse her zaman daha ekonomik çıkıyor.",
+            "Kütahya’da bir seramik tesisinin düzenli bakımıyla küçük bir atölyenin dönemsel işi için aynı satın alma kararı çıkmayabilir. Önce işlerin yıl içinde ne sıklıkla tekrarlandığını yazın. Kiralama teklifinde gidiş ve dönüş nakliyesini, satın almada da makineyi sahada tutmanın maliyetini karşılaştırın.",
         maddeler: [
             {
                 baslik: "Seramik üretim tesislerinde kullanım sıklığı",
@@ -618,7 +618,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:sepetli-orumcek-platform-kiralama": {
         h1: "Sepetli / Örümcek Platform Kiralama: Plus Paketle Kesintisiz Erişim",
         giris:
-            "Sepetli ve örümcek platformlar, dar geçitlerden geçebilme ve merdiven boşluğu, avlu, iç bahçe gibi standart makinenin ulaşamadığı noktalara girebilme yeteneğiyle diğer sınıflardan ayrılır — ama bu manevra kabiliyeti, makinenin mekanik olarak daha karmaşık olması anlamına da gelir. Biz bu sınıfı kiralarken 'plus' yaklaşımımızı devreye sokuyoruz: makine teslim edildiği andan işin bittiği ana kadar periyodik bakım kontrolü, kullanım sırasında oluşabilecek hasarlara karşı sigorta kapsamı ve arıza durumunda aynı gün içinde ikame makine garantisi standart teklifin bir parçası olarak sunulur. Bunun nedeni basit: örümcek platform genellikle tek bir kritik işin (örneğin bir cephe onarımı ya da özel bir montaj) ortasında kullanılır ve makinenin durması, işin tamamının durması anlamına gelir. Plus paket, bu riski işletmenin üzerinden alıp bize taşır.",
+            "Dar bir geçitten avluya veya merdiven boşluğuna ulaşmanız gerekiyorsa önce güzergâhı ölçün. Örümcek platformun kapıdan geçmesi tek başına yeterli olmaz. Ayakların açılacağı yeri, zeminin taşıma durumunu ve bakım ile arıza halinde destek koşullarını da teklifte netleştirin.",
         maddeler: [
             {
                 baslik: "Manevra kabiliyeti neden mekanik riski artırır",
@@ -715,7 +715,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:nakliye-teslimat-hizmeti": {
         h1: "Nakliye ve Teslimat Hizmeti: Plus Paketle Sigortalı Sevkiyat",
         giris:
-            "Bir platform kiralamasının en az konuşulan ama en çok soruna yol açabilen kısmı nakliyedir — makine yola çıktığı andan sahaya indirildiği ana kadar geçen süre, standart kiralama tekliflerinde çoğu zaman 'nakliye dahildir' gibi tek satırlık bir ifadeyle geçiştirilir. Biz bu yaklaşımı yeterli bulmuyoruz. Plus paketimizde nakliye, kendi başına bir hizmet kalemi olarak ele alınır: sevkiyat sırasında oluşabilecek hasarlara karşı sigorta kapsamı, teslimat penceresinin netliği ve bir gecikme durumunda işletmenizin ne kadar bekleyeceğinin önceden bilinmesi bu paketin parçasıdır. Amacımız, makinenin kendisi kadar makinenin sahaya ulaşma sürecini de güvence altına almak — çünkü bir platformun teknik özellikleri ne kadar iyi olursa olsun, zamanında ve hasarsız gelmezse iş takviminizi korumaz.",
+            "Makineyi hangi kapıdan getireceğiz, nerede indireceğiz ve kim teslim alacak? Nakliye teklifinde bu üç sorunun cevabı yer almalı. Plus paketini değerlendiriyorsanız yükleme, taşıma ve boşaltma sırasındaki sigorta koşullarını ve istisnaları yazılı isteyin.",
         maddeler: [
             {
                 baslik: "Nakliye sırasında hasar riski nereden gelir",
@@ -812,7 +812,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:forklift-istifleme-kiralama": {
         h1: "Forklift ve İstifleme Kiralama: Plus Paketle Bakımlı Filo",
         giris:
-            "Forklift kiralaması, platform kiralamasına göre çoğu zaman daha yoğun ve sürekli kullanım anlamına gelir — bir depo ya da üretim tesisinde forklift günün büyük bölümünde, bazen vardiya boyunca çalışır. Bu yoğun kullanım profili, bakımın önemini platform kiralamasına göre bir kademe daha öne çıkarır: bir forkliftin lastiği veya hidrolik sistemi yoğun kullanımda daha hızlı yıpranır ve bakımsız bir makinenin arızalanma olasılığı artar. Plus paketimiz forklift kiralamasında bu gerçeği merkeze alır — periyodik bakım kontrolü, arızaya karşı sigorta kapsamı ve arıza anında hızlı değişim garantisi standart teklifin parçasıdır; amacımız, işletmenizin istifleme-yük taşıma operasyonunun bir makine arızası yüzünden durmasını engellemek.",
+            "Üretim hattını bir vardiya boyunca besleyecek forklift ile arada bir kamyon boşaltacak forkliftin kullanım düzeni farklıdır. En ağır paleti, kaldırma yüksekliğini ve vardiya süresini paylaşın. Bakım için makinenin ne zaman durabileceğini ve arıza halinde kime ulaşacağınızı da konuşun.",
         maddeler: [
             {
                 baslik: "Yoğun kullanımda bakımın rolü platform kiralamasından farklı",
@@ -909,7 +909,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:eklemli-platform-boom-kiralama": {
         h1: "Eklemli Platform (Boom) Kiralama: Plus Paketle Genişletilmiş Sigorta",
         giris:
-            "Eklemli platformlar (boom), engel aşma ve yatay-dikey erişimi aynı anda sunma yeteneğiyle diğer sınıflardan ayrılır — bir yapının önündeki bir engeli (örneğin bir su birikintisi, bir çit ya da bir başka yapı elemanı) aşıp hedefe erişebilme özelliği, bu sınıfı özellikle cephe ve dış mekân işlerinde vazgeçilmez kılar. Ama bu esneklik, makinenin daha yüksek noktalara ve daha karmaşık konumlandırmalara ulaşması anlamına da gelir, bu da hem sigorta ihtiyacını hem bakım hassasiyetini standart makaslı platforma göre artırır. Plus paketimizde eklemli platform kiralaması, bu artan riski karşılayacak şekilde genişletilmiş sigorta kapsamı, düzenli bakım takibi ve arıza anında hızlı değişim garantisiyle sunulur.",
+            "Çatı kenarı, boru hattı veya başka bir engel doğrudan yaklaşmayı önlüyorsa eklemli platformu değerlendirin. Engelin yüksekliğini, makinenin duracağı yeri ve sepetin erişmesi gereken noktayı krokide gösterin. Seçilen modelin erişimini ve Plus paketinin o işe ait sigorta koşullarını yazılı kontrol edin.",
         maddeler: [
             {
                 baslik: "Yükseklik ve engel aşma neden sigortayı öne çıkarır",
@@ -1006,7 +1006,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:ic-mekan-depo-platform-kiralama": {
         h1: "İç Mekân ve Depo İçi Platform Kiralama: Plus Paketle Kesintisiz Bakım",
         giris:
-            "Depo içi ve iç mekân işlerinde platform, genellikle uzun süreli ve tekrarlayan bir kullanım örüntüsüne girer — tesisat bakımı, tavan işleri, raf üstü müdahaleler haftalarca sürebilir ve makine bu süre boyunca aynı sahada kalır. Bu uzun süreli kalış, kısa süreli dış saha işlerine göre farklı bir bakım mantığı gerektirir: makine sahadan hiç çıkmadan periyodik kontrolün yapılabilmesi ve arıza anında operasyonu durdurmadan hızlı müdahale edilmesi önem kazanır. Plus paketimiz iç mekân/depo içi kiralamada bu ihtiyaca göre kurgulanır — sahada kalan makineye yerinde bakım kontrolü, iz bırakmama garantisi ve arıza durumunda hızlı değişim standart teklifin parçasıdır.",
+            "Depoda haftalarca kalacak bir platformu seçerken en dar koridoru raflar doluyken ölçün. Makinenin nerede şarj olacağını ve bakım için hangi saatlerde ayrılabileceğini belirleyin. Planlanan teslimat, bakım ve arıza desteğini teklif üzerinden netleştirin.",
         maddeler: [
             {
                 baslik: "Uzun süreli sahada kalışın bakım gereksinimi",
@@ -1102,7 +1102,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:celik-konstruksiyon-montaj-platformu": {
         h1: "Çelik Konstrüksiyon Montaj Platformu: Plus Paketle Şantiye Güvencesi",
         giris:
-            "Çelik konstrüksiyon montajı, genellikle haftalar süren ve birden fazla aşamadan (kolon dikimi, kiriş montajı, kaplama) oluşan bir şantiye sürecidir; bu süreçte platform, montaj takviminin bel kemiğidir — bir aşamanın gecikmesi sonraki tüm aşamaları etkiler. Bu yüzden çelik konstrüksiyon işlerinde plus paketimiz, standart bakım-sigorta-değişim garantisinin ötesinde şantiye takvimini koruma odaklı kurgulanır: montaj aşamalarına göre makine planlaması, sahada kalan makinenin düzenli kontrolü ve bir arıza durumunda montaj takviminin aksamaması için önceliklendirilmiş hızlı değişim bu paketin parçasıdır.",
+            "Kolon dikimi, kiriş montajı ve kaplama aynı erişimi gerektirmeyebilir. Her aşama için gereken yüksekliği, kurulum alanını ve aynı anda çalışacak ekipleri yazın. Bir makine gecikirse hangi aşamanın aksayacağını belirleyip bakım ve değişim koşullarını teklifte buna göre konuşun.",
         maddeler: [
             {
                 baslik: "Montaj aşamalarına göre makine planlaması",
@@ -1199,7 +1199,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:tarim-silo-platform-kiralama": {
         h1: "Tarım ve Silo Sahası Platform Kiralama: Plus Paketle Uzak Saha Güvencesi",
         giris:
-            "Tarımsal ve silo sahaları, genellikle şehir merkezine göre daha uzak konumlanır ve zemin koşulları (toprak, çakıl, düzensiz yüzey) şehir içi sahalara göre daha zorludur. Bu iki özellik bir araya geldiğinde, bir arıza senaryosu şehir içindeki bir işe göre çok daha ciddi bir sorun hâline gelir — uzak bir sahada bekleyen bir makine, işletmenin tarımsal takvimini (hasat öncesi/sonrası bakım gibi mevsimsel işleri) doğrudan etkiler. Plus paketimiz bu senaryoyu merkeze alır: uzak sahalarda hızlı değişim garantisinin önceliklendirilmesi, zorlu zemine uygun makine seçimi ve mevsimsel yoğun dönemlerde önceden planlanmış bakım kontrolü bu paketin temelini oluşturur.",
+            "Uzak bir silo sahasına platform göndermeden önce son giriş yolunu ve boşaltma yerini tarif edin. Yağmurda değişen zemin koşullarını ve işin hasat takvimindeki yerini belirtin. Bir arıza halinde destek ekibinin sahaya nasıl ulaşacağını önceden netleştirin.",
         maddeler: [
             {
                 baslik: "Uzak sahada arızanın maliyeti neden daha yüksek",
@@ -1296,7 +1296,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:enerji-aydinlatma-bakim-platformu": {
         h1: "Enerji ve Aydınlatma Bakım Platformu: Plus Paketle Genişletilmiş Sigorta",
         giris:
-            "Enerji ve aydınlatma bakım işleri (direk, hat, aydınlatma armatürü, tabela bakımı) elektrik unsuru içerdiği için diğer platform kullanım alanlarına göre farklı bir risk profiline sahiptir — makinenin elektrik hattına veya enerjili bir ekipmana yakın çalışması, hem operatör güvenliği hem sigorta kapsamı açısından ek dikkat gerektirir. Plus paketimiz bu işlerde standart bakım-değişim garantisinin yanına, elektrik yakınlığına özel genişletilmiş sigorta kapsamı ve enerjili hat/ekipman yakınında çalışma protokolünü ekler; amacımız, enerji ve aydınlatma bakımının kendine özgü risklerini işletmenizin üzerinden alıp önceden planlanmış bir sürece dönüştürmek.",
+            "Direk, armatür veya tabela bakımında önce iş noktalarını ve yaklaşma yolunu işaretleyin. Yakında enerjili hat veya ekipman varsa bunu talepte açıkça belirtin. Çalışma yöntemi ve güvenlik mesafesini yetkili saha ekibi doğruladıktan sonra model ve sigorta koşullarını yazılı değerlendirin.",
         maddeler: [
             {
                 baslik: "Enerjili hat yakınında çalışmanın getirdiği ek risk",
@@ -1393,7 +1393,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:operatorlu-platform-kiralama": {
         h1: "Operatörlü Platform Kiralama: Plus Paketle Tam Güvenceli Hizmet",
         giris:
-            "Operatörlü kiralama zaten bir güvence unsuru taşır — makineyi deneyimli bir operatör kullanır, işletmenin kendi personeline belge yükü binmez. Ama biz bunu yeterli bulmuyoruz: operatörlü kiralamanın gerçek değeri, operatörün yanına bakım, sigorta ve arıza garantisinin de eklenmesiyle ortaya çıkar. Plus paketimiz, işte tam bu bütünleşik yaklaşımı sunuyor — operatörlü platform kiralaması bu sitede en çok işlediğimiz konudur, çünkü işletmelerin büyük kısmı için 'kimin kullanacağı' sorusu 'hangi makine' sorusundan önce gelir ve bu soruya verilen cevap, aslında bir hizmet paketi seçimidir. Bu sayfa, operatörlü kiralamanın plus paketle nasıl bütünleştiğini, maliyet yapısını, sorumluluk sınırlarını ve günlük operasyonun nasıl işlediğini detaylı anlatıyor.",
+            "Operatörlü platform isterken işi, çalışma saatlerini ve saha giriş koşullarını birlikte bildirin. Operatörün hangi işleri üstleneceğini, hangi belgelerin gerekeceğini ve Plus paketindeki bakım, sigorta ve arıza desteğinin nasıl teklif edildiğini yazılı netleştirin.",
         maddeler: [
             {
                 baslik: "Operatörlü kiralamanın plus paketle bütünleşmesi",
@@ -1490,7 +1490,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:cok-noktali-rota-bakim-platformu": {
         h1: "Çok Noktalı Rota Bakım Platformu: Plus Paketle Rota Güvencesi",
         giris:
-            "Çok noktalı bir bakım rotasında (OSB içi çoklu tesis, zincir mağaza aydınlatması, bölgesel tabela bakımı gibi) risk, tek bir işten farklı şekilde birikir — bir noktada yaşanan bir arıza, yalnızca o noktayı değil, rotanın geri kalanındaki tüm takvimi etkiler. Standart bir kiralamada bu risk işletmenin üzerinde kalır; plus paketimiz ise rota işlerine özel olarak kurgulanmıştır — bir noktadaki arızanın rotanın tamamını aksatmaması için önceliklendirilmiş hızlı değişim, rota boyunca taşınan makinenin düzenli bakım takibi ve çok noktalı işlerde sigorta kapsamının her durak için geçerli olması bu paketin temelini oluşturur. Bu sayfa, rota işlerinde plus paketin nasıl işlediğini, rota planlamasıyla nasıl bütünleştiğini ve büyük rotalarda risk yönetiminin nasıl kurulduğunu detaylı anlatıyor — operatörlü kiralamayla birlikte sitemizin en çok işlediğimiz iki ana konusundan biridir.",
+            "Bir platform gün içinde birden fazla tesise uğrayacaksa durakları, giriş saatlerini ve sahadaki irtibat kişilerini sırayla yazın. İlk durak uzarsa hangi işin başka güne kalabileceğini önceden belirleyin. Makine veya operatör değişikliğinde izlenecek yolu da teklife ekleyin.",
         maddeler: [
             {
                 baslik: "Rota işlerinde riskin nasıl biriktiği",
@@ -1593,7 +1593,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:zor-zemin-arazi-platform-kiralama": {
         h1: "Zor Zemin / Arazi Platform Kiralama: Plus Paketle Artan Risk Güvencesi",
         giris:
-            "Zorlu zemin ve arazi koşullarında (engebeli, hazırlıksız, düzensiz yüzey) çalışan bir platform, standart bir beton zeminde çalışan makineye göre çok daha yüksek bir mekanik strese maruz kalır — süspansiyon, şase ve lastik sistemleri sürekli dengesiz yüzeye uyum sağlamaya çalışır ve bu, arıza olasılığını artıran bir faktördür. Plus paketimiz bu artan riski merkeze alarak kurgulanmıştır: zorlu zemine özel makine seçimi, standart işlere göre sıklaştırılmış bakım kontrolü ve arıza durumunda önceliklendirilmiş hızlı değişim garantisi, bu sınıftaki kiralamaların standart parçasıdır. Amacımız, zorlu zeminin getirdiği ek riski önceden öngörüp işletmenizin üzerinden almak.",
+            "Arazi tipi platform seçerken makinenin gideceği yol ile yükseleceği zemini ayrı inceleyin. Rampa, çukur ve yumuşak bölgelerin fotoğraflarını paylaşın. Önerilen modelin sürüş ve yükseltilmiş çalışma sınırlarıyla arıza ve kurtarma koşullarını yazılı kontrol edin.",
         maddeler: [
             {
                 baslik: "Zorlu zeminin makine üzerindeki mekanik etkisi",
@@ -1690,7 +1690,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:makasli-platform-kiralama": {
         h1: "Akülü Makaslı Platform Kiralama: Filo Büyüklüğü ve Başabaş Noktası Kararı",
         giris:
-            "Akülü makaslı platform kiralaması bize geldiğinde işletmelerin çoğu tek bir makineye ihtiyaç duyduğunu düşünerek arar, ama görüşme ilerledikçe asıl sorunun 'bir makine mi, yoksa küçük bir filo mu' olduğu ortaya çıkar. Bir işletmenin farklı sahalarda ya da farklı vardiyalarda aynı anda birden fazla yüksekte çalışma ihtiyacı varsa, tek makineyi sırayla taşımak hem zaman kaybettirir hem de işlerin birbirini beklemesine yol açar; bu noktada soru artık 'kiralamalı mıyım' değil, 'kaç makine kiralamalıyım ve bu makinelerin her biri ne kadar kullanım saatinde kendini amorti ediyor' sorusuna dönüşür. Biz bu kararı verirken işletmenin eşzamanlı iş sayısını, her sahanın kullanım yoğunluğunu ve mevcut bir filo varsa onun doluluk oranını birlikte değerlendiriyoruz; amacımız gereğinden fazla makineyi sahada boş tutmanızı değil, gerçek ihtiyacınıza denk gelen filo büyüklüğüne ulaşmanızı sağlamak. Bu sayfada, satın alma-kiralama karşılaştırmasından farklı olarak, kiralama kararı verildikten sonraki ikinci adımı — kaç makine ve hangi kullanım-saati eşiğinde ek makinenin mantıklı olduğunu — ele alıyoruz.",
+            "Tek makaslı platformun yetip yetmeyeceğini aynı saate denk gelen işler belirler. Ekiplerin hangi gün ve nerede çalışacağını yazın. Makineyi sahalar arasında taşımanın maliyetini ve ekiplerin bekleme süresini, ikinci bir makine kiralamakla karşılaştırın.",
         maddeler: [
             {
                 baslik: "Tek makine mi, küçük filo mu: eşzamanlı iş sayısı belirleyici",
@@ -1788,7 +1788,7 @@ export const PLUSPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
     "hizmet:manlift-kiralama": {
         h1: "Manlift Kiralama: Akülü Makaslı Dışındaki Sınıflarda Satın Alma Neden Daha Zor Amorti Olur",
         giris:
-            "Manlift, sahada tek bir makine türünü değil; makaslı, eklemli (artikülasyonlu), teleskopik ve sepetli/örümcek gibi birbirinden farklı erişim özelliklerine sahip birçok sınıfı kapsayan şemsiye bir terim. Biz akülü makaslı platform konusunda satış perspektifini de değerlendirirken, diğer manlift sınıflarında durumun farklı işlediğini görüyoruz: eklemli ve teleskopik platformlar genellikle daha yüksek çalışma yüksekliğine, daha güçlü motor sistemine ve daha karmaşık hidrolik-mekanik yapıya sahip olduğu için ilk yatırım maliyeti akülü makaslıya göre belirgin şekilde daha yüksek bir seviyede kalıyor. Bu maliyet farkı, satın alma kararının kendini amorti etmesi için gereken kullanım yoğunluğu eşiğini de yukarı çekiyor — yani bir işletmenin bu sınıfları satın alarak kâr etmesi için, akülü makaslıya göre çok daha sık ve düzenli kullanması gerekiyor. Gerçekte ise eklemli/teleskopik/örümcek sınıflarına duyulan ihtiyaç, çoğu işletmede akülü makaslıya göre daha seyrek ve daha proje bazlı ortaya çıkıyor (örneğin belirli bir cephe işi, özel bir montaj ya da dar bir erişim noktası); bu iki eğilim bir araya gelince, bu sınıflarda kiralama çoğu işletme için satın almadan daha mantıklı bir seçenek olarak öne çıkıyor. Bu sayfada bu dengeyi ve manlift kiralama kararını nasıl değerlendirdiğimizi anlatıyoruz.",
+            "Makaslı, eklemli, teleskopik ve örümcek platformlar farklı erişim işleri için kullanılır. Önce yıl boyunca hangi işlerin aynı makineyle yapılabildiğini belirleyin. Özel erişim gereken işlerde kiralama bedelini, satın alacağınız makinenin bakım ve boşta kalma giderleriyle birlikte düşünün.",
         maddeler: [
             {
                 baslik: "Eklemli ve teleskopik sınıfların ilk yatırım maliyeti neden daha yüksek",

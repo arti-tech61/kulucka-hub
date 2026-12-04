@@ -317,6 +317,8 @@ export function cevapTeslimat(site: SiteIcerik, baglam: string): string {
  * elle yazılmasıdır (bkz. CLAUDE.md Kural 2).
  */
 export function cesitle(site: SiteIcerik, tuz: string, cekirdek: string): string {
+    if (site.host === "plusplatform.com.tr") return cekirdek;
+
     const on = varyantSec(site, `cesit-on-${tuz}`, [
         "",
         "Kısaca: ",
