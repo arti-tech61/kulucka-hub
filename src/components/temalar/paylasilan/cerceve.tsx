@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { headers } from "next/headers";
 import { ikinciTelefon } from "@/lib/siteler";
 import { hostAltSayfalari } from "@/lib/alt-sayfalar";
 import { bolgeSayfalari } from "@/lib/bolge-sayfalari";
@@ -17,7 +18,10 @@ export function olusturCerceve(config: PaylasilanTemaConfig): TemaModulu["Cercev
     const fontSans = config.fontSans ?? "Manrope";
     const fontHref = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(fontDisplay)}:wght@500;600;700;900&family=${encodeURIComponent(fontSans)}:wght@400;500;600;700&display=swap`;
 
-    return function Cerceve({ site, aktif = "", children }: Parameters<TemaModulu["Cerceve"]>[0]) {
+    return async function Cerceve({ site, aktif = "", children }: Parameters<TemaModulu["Cerceve"]>[0]) {
+        const englishPath = site.host === "plusplatform.com.tr"
+            ? (await headers()).get("x-plusplatform-english-path")
+            : null;
         return (
             <div className="paylasilan-tema flex min-h-screen flex-col bg-bg font-sans text-fg" data-tema-host={site.host}>
                 <PaylasilanTemaStil renkler={config.renkler} host={site.host} />
@@ -89,6 +93,11 @@ export function olusturCerceve(config: PaylasilanTemaConfig): TemaModulu["Cercev
                             <a href="/iletisim" className="rounded-[8px] bg-accent px-4 py-2.5 text-sm font-bold text-accent-fg transition-colors hover:bg-accent-hover md:px-5 md:py-3 md:text-base">
                                 Teklif Alın
                             </a>
+                            {englishPath?.startsWith("/en/") && (
+                                <a href={englishPath} hrefLang="en" lang="en" aria-label="English" className="rounded-[8px] px-3 py-2 font-semibold text-muted transition-colors hover:bg-elevated hover:text-fg">
+                                    EN
+                                </a>
+                            )}
                             <MobilMenu nav={navBaslik} aktif={aktif} />
                         </div>
                     </div>
