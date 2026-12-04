@@ -62,8 +62,9 @@ export default async function BlogListesi() {
                     <p className="text-xs font-black uppercase tracking-[0.2em] text-accent">Bilgi &amp; rehber</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-fg sm:text-5xl">{site.h1} Blog</h1>
                     <p className="mt-4 text-lg leading-relaxed text-muted">
-                        Makine seçimi, saha uygulaması, güvenlik ve maliyet üzerine sahadan derlenmiş rehberler.
-                        Amaç doğru soruları sormanızı sağlamak; model, kapasite ve fiyat yazılı teklifte doğrulanır.
+                        {host === "plusplatform.com.tr"
+                            ? "Makine seçmek, sahayı ölçmek veya kiralama tekliflerini karşılaştırmak için işinize uyan yazıyla başlayın. Teslimat ve teslim alma hazırlıkları için de kontrol adımları var."
+                            : "Makine seçimi, saha uygulaması, güvenlik ve maliyet üzerine sahadan derlenmiş rehberler. Amaç doğru soruları sormanızı sağlamak; model, kapasite ve fiyat yazılı teklifte doğrulanır."}
                     </p>
                 </header>
 

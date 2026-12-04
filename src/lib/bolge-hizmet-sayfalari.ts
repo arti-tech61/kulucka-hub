@@ -79,6 +79,15 @@ function gercekEslesenKonular(site: SiteIcerik): HizmetKonusu[] {
     );
 }
 
+const plusPlatformGirisleri: Readonly<Record<string, string>> = {
+    "eskisehir-merkez/makasli-platform-kiralama": "Eskişehir merkezde bir mağaza, depo veya atölyeye makaslı platform getirecekseniz kapının net açıklığını ve son dönüşü ölçün. Çalışma yüksekliğini, zemin türünü ve şarj koşullarını gönderin. Modeli ve teslimat saatini yazılı teklifte birlikte kontrol edelim.",
+    "eskisehir-merkez/nakliye-teslimat-hizmeti": "Eskişehir merkezde sevkiyattan önce aracın hangi sokaktan ve kapıdan gireceğini, nerede boşaltma yapacağını ve ne zaman kabul edileceğini yazın. Aracı karşılayacak kişiyi de bildirin. Nakliye ve varsa operatör bedelini teklifte ayrı kontrol edin.",
+    "odunpazari/makasli-platform-kiralama": "Odunpazarı’nda bir bakım işi için makine seçerken önce işin yüksekliğini, zemin türünü ve kiralama günlerini yazın. Gereğinden büyük bir modelin sahaya nasıl gireceği de sorun olabilir. Operatör gerekiyorsa talebe ekleyin.",
+    "odunpazari/nakliye-teslimat-hizmeti": "Odunpazarı’nda aynı sahaya birkaç makine gelecekse teslim sırasını ve her makinenin nerede indirileceğini belirtin. Tek araç için bile dönüş alanını, kapı ölçüsünü ve boşaltma zeminini önceden kontrol edin.",
+    "tepebasi/makasli-platform-kiralama": "Tepebaşı’ndaki iş için üç bilgiyi birlikte gönderin: çalışılacak noktanın yüksekliği, zeminin taşıma sınırı ve makinenin geçeceği en dar açıklık. Kat değişimi varsa asansör veya rampa ölçüsünü de ekleyin.",
+    "tepebasi/nakliye-teslimat-hizmeti": "Tepebaşı’nda teslimatı bir iş yerinin giriş saatlerine uydurmanız gerekiyorsa kabul ve geri alma aralıklarını ayrı yazın. Nakliye tarihini kesinleştirmeden önce aracın ve makinenin boşaltma noktasına sığdığını kontrol edin.",
+};
+
 function uret(site: SiteIcerik, bolgeAdi: string, konu: HizmetKonusu, i: number): BolgeHizmetSayfasi {
     const bSlug = slugla(bolgeAdi);
     const hSlug = konu.slug;
@@ -116,7 +125,7 @@ function uret(site: SiteIcerik, bolgeAdi: string, konu: HizmetKonusu, i: number)
             `${bolgeAdi} İçin ${konuAd}`,
             `${konuAd} — ${bolgeAdi} ve Çevresi`,
         ]),
-        giris: kur(site, t("giris"),
+        giris: (site.host === "plusplatform.com.tr" ? plusPlatformGirisleri[`${bSlug}/${hSlug}`] : undefined) ?? kur(site, t("giris"),
             eslesenHizmet
                 ? [
                     `${bolgeAdi} bölgesinde ${eslesenHizmet.toLocaleLowerCase("tr-TR")} kapsamındaki talepleri düzenli olarak karşılıyoruz.`,

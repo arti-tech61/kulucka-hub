@@ -43,7 +43,11 @@ function nakliyeSayfasi(site: SiteIcerik): AltSayfa {
         baslik: `${bolge} — Hızlı Nakliye ve Teslimat Avantajı`,
         aciklama: `${ifade} makaslı platform, eklemli platform ve forklift kiralamada nakliye süresi, araç tipi ve teslimat planlaması nasıl işler?`,
         h1: `${bolge} — Nakliye ve Hızlı Teslimat Avantajı`,
-        paragraflar: [
+        paragraflar: site.host === "plusplatform.com.tr" ? [
+            "Acil teslimatta önce istenen makinenin ve aracın müsaitliğini sorun. Odunpazarı, Eskişehir merkez, Tepebaşı, Eskişehir OSB, Bilecik veya Kütahya’daki açık adresi, giriş saatini ve boşaltma yerini paylaşın.",
+            "Nakliye bedeli mesafeye, araç tipine ve makine ölçülerine göre değişir. Dar kapı, kısıtlı dönüş veya araç giriş saati varsa teklifte belirtin. Gidiş ve dönüş ücretini ayrı görün.",
+            "Aynı gün veya ertesi gün teslimat mümkünse saati yazılı teyit edin. Ekibi sahaya çağırmadan önce makineyi, boşaltma düzenini ve teslim alacak kişiyi netleştirin.",
+        ] : [
             `${ifade.charAt(0).toUpperCase()}${ifade.slice(1)}ki sahalara yakın konumlanmamız, ${bolge} ve çevresindeki işlerde teslimat süresini kısaltıyor. ${hizmet(site, 0)} gibi zaman baskılı işlerde, aracın sahaya ulaşma süresi genellikle işin başlama tarihini belirleyen kritik kalemlerden biridir.`,
             `Nakliye bedeli mesafeye, araç tipine ve makine ölçüsüne göre değişir; bu kalem yazılı teklifte her zaman ayrı satır olarak gösterilir, fiyata gizli şekilde eklenmez. ${site.uzmanlik} kapsamındaki işlerde saha girişi dar veya erişimi kısıtlıysa, bu bilgi teklif öncesinde paylaşıldığında uygun araç ve makine ölçüsü birlikte planlanır.`,
             `${bolgeler.length > 1 ? `${bolgeler.slice(0, -1).join(", ")} ve ${bolgeler[bolgeler.length - 1]}` : bolge} firmalarına aynı gün veya ertesi gün teslimat, araç ve makine uygunluğuna göre değerlendirilir; acil ihtiyaçlarda öncelikli planlama yapılabilir.`,
@@ -91,7 +95,11 @@ function uzunSureliFiyatSayfasi(site: SiteIcerik): AltSayfa {
         baslik: `${bolge} — Uzun Süreli Kiralama Fiyat Avantajı`,
         aciklama: `${ifade} aylık ve uzun süreli platform/forklift kiralamada birim maliyet, ödeme planı ve bakım kapsamı nasıl işler?`,
         h1: `${bolge} — Uzun Süreli Kiralamada Fiyat Avantajı`,
-        paragraflar: [
+        paragraflar: site.host === "plusplatform.com.tr" ? [
+            "Birden fazla ay sürecek işte aylık kiralamayı, kısa sözleşmeleri tekrar tekrar uzatmanın toplam maliyetiyle karşılaştırın. Satıcılara aynı başlangıç ve tahmini bitiş tarihlerini verin.",
+            "Makine sahada kalacaksa bakım saatini, periyodik kontrol belgesini ve arıza halinde ikame koşullarını sorun. Hangi hizmetlerin dahil olduğu yazılı teklifte yer alsın.",
+            "Şirketiniz fatura karşılığı veya dönemsel ödeme istiyorsa bunu teklif talebine ekleyin. İş uzarsa, erken biterse ya da başka makine gerekirse toplam bedelin nasıl değişeceğini sorun.",
+        ] : [
             `Kiralama süresi uzadıkça günlük birim maliyet genellikle düşer; bu yüzden ${hizmet(site, 1)} gibi birden fazla ay sürecek işlerde aylık kiralama, günlük veya haftalık kiralamaya göre toplamda daha ekonomik olabilir.`,
             `${ifade.charAt(0).toUpperCase()}${ifade.slice(1)} uzun süreli kiralanan makineler için periyodik bakım, arıza durumunda ikame makine garantisi ve periyodik kontrol belgesi süreci sözleşme kapsamına dahil edilebilir; bu da işletmenin bakım yükünü azaltır.`,
             `${site.uzmanlik} kapsamındaki kurumsal müşteriler için fatura karşılığı ödeme ve esnek ödeme planı seçenekleri değerlendirilir; kesin oran, talep edilen süre ve makine sınıfına göre yazılı teklifte netleşir.`,

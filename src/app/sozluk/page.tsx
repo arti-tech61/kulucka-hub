@@ -103,7 +103,9 @@ export default async function SozlukSayfasi() {
                     ])}
                 </h1>
                 <p className="mt-5 text-lg leading-relaxed text-muted">
-                    {varyantSec(site, "sozluk-giris", [
+                    {host === "plusplatform.com.tr"
+                        ? "Teklifte gördüğünüz çalışma yüksekliği, erişim ve kapasite terimlerini burada karşılaştırın. Tanımı okuduktan sonra ilgili değeri kiralayacağınız modelin belgesinden doğrulayın."
+                        : varyantSec(site, "sozluk-giris", [
                         `Teklif alırken ve makine seçerken karşınıza çıkacak ${TERIMLER.length} teknik terimi, sahadaki pratik karşılıklarıyla birlikte topladık. En sık yapılan hatalar da her terimin altında not edildi.`,
                         `Yükseltici platform kiralamanın kendine özgü bir terminolojisi var ve bu terimlerin bir kısmı yanlış anlaşıldığında doğrudan yanlış makine seçimine yol açıyor. ${TERIMLER.length} terimi, ${bolge} sahalarındaki karşılıklarıyla açıkladık.`,
                         `Bu sözlük, ${bolge} bölgesindeki işlerde en çok sorulan ${TERIMLER.length} teknik terimi kapsıyor. Her terimde tanımın yanı sıra "neden önemli" ve varsa "sık yapılan hata" başlıkları da var.`,
