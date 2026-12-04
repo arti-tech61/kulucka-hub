@@ -16,6 +16,7 @@ import { hostBloglari } from "./blog";
 import { paylasilanBlogYazilari } from "./paylasilan-blog";
 import { anahtarKelimeSayfalari } from "./anahtar-kelime-sayfalari";
 import { bolgeselBloglar } from "./bolgesel-blog";
+import { plusPlatformBlogMetni } from "./bespoke/plusplatform-blog-tr";
 
 /**
  * Domainin tüm blog yazıları — bespoke + şablon, slug bazında tekilleştirilmiş.
@@ -35,5 +36,5 @@ export function tumBloglar(site: SiteIcerik): BlogYazisi[] {
     ekle(bolgeselBloglar(site));        // bölgeye özgü anahtar kelimeler
     ekle(paylasilanBlogYazilari(site)); // genel konular
     ekle(anahtarKelimeSayfalari(site)); // temel arama terimleri
-    return out;
+    return site.host === "plusplatform.com.tr" ? out.map(plusPlatformBlogMetni) : out;
 }
