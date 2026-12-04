@@ -1847,8 +1847,8 @@ export const siteler: SiteIcerik[] = [
         aciklama: "Eskişehir Odunpazarı merkezli PLUS Platform; THJZ-8, THJZ-12 ve THJZ-14 akülü makaslı platform modellerinin Türkiye geneli satışını ve kiralamasını yapar. 7/24 satış, teknik destek ve yedek parça hizmeti.",
         h1: "PLUS Platform — THJZ Akülü Makaslı Platform Satış ve Kiralama",
         paragraflar: [
-            "PLUS Platform, Eskişehir Odunpazarı'ndaki merkezinden Türkiye geneline kendi markalı THJZ serisi akülü makaslı platformların satışını yapıyor. THJZ-8, THJZ-12 ve THJZ-14 modelleri iç mekân bakım, montaj ve depo işlerinde sık tercih edilen, sessiz ve emisyonsuz akülü makine sınıfını temsil ediyor.",
-            "Satışın yanı sıra aynı makine parkuru üzerinden kısa ve uzun süreli kiralama hizmeti de sunuluyor; müşteriler önce kiralayıp deneyimledikleri modeli sonradan satın alma seçeneğini de değerlendirebiliyor. 7/24 satış hattı, teknik destek ve yedek parça tedariki aynı ekip tarafından yürütülüyor.",
+            "Odunpazarı’ndaki ekibimizle THJZ-8, THJZ-12 ve THJZ-14 akülü makaslı platformları için satış ve kiralama taleplerini değerlendiriyoruz. Depo, atölye veya tesis bakımında hangi modeli seçeceğinizi belirlemek için çalışma yüksekliğini, geçiş ölçülerini ve platforma binecek yükü paylaşın.",
+            "Bir modeli satın almadan önce sahada denemek istiyorsanız kısa süreli kiralama koşullarını sorun. Düzenli kullanım için satın alma ve uzun süreli kiralama seçeneklerini karşılaştırırken teslimat, bakım ve yedek parça koşullarını yazılı teklifte netleştirin.",
         ],
         hizmetler: [
             "THJZ Akülü Makaslı Platform satışı (THJZ-8, THJZ-12, THJZ-14 modelleri)",

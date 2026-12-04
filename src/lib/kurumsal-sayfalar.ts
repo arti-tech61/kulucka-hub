@@ -85,7 +85,11 @@ export function kurumsalSayfalar(site: SiteIcerik): KurumsalSayfa[] {
             aciklama: kelimeSiniriKisalt(`${site.h1} için ihtiyaçları eksiksiz tarif etme, seçenekleri karşılaştırma ve yazılı kapsam kontrolü rehberi.`, 160),
             h1: bilgiSitesi ? "Doğru Bilgi Talebi Nasıl Hazırlanır?" : "Doğru Kiralama Teklifi Nasıl Hazırlanır?",
             indexlenebilir: true,
-            paragraflar: [
+            paragraflar: site.host === "plusplatform.com.tr" ? [
+                "Teklif isterken önce ne yapacağınızı ve işin nasıl bir sahada yapılacağını anlatın. İş noktasını yerden ölçün. Makine doğrudan altına giremiyorsa aradaki engeli ve yatay mesafeyi de yazın.",
+                "Saha girişinden çalışma noktasına kadar en dar kapıyı ve dönüşleri ölçün. Zemin türünü ve platforma binecek kişi, alet ve malzeme yükünü ekleyin. Kroki veya fotoğraf varsa ölçüleri üzerinde işaretleyin.",
+                "Teklifte modelin, teslim ve toplama tarihlerinin, nakliyenin ve varsa operatörün ayrı yazıldığını kontrol edin. Kiralamayı uzatmanız veya iptal etmeniz gerekirse hangi koşulların geçerli olacağını sorun.",
+            ] : [
                 `Doğru yanıtın ilk koşulu ihtiyacın ölçülebilir biçimde tarif edilmesidir. ${site.uzmanlik} kapsamındaki taleplerde yalnız hizmet adını yazmak yeterli değildir.`,
                 bilgiSitesi
                     ? "Kullanıcının rolü, mevcut belge veya deneyim düzeyi, uygulama alanı ve cevaplanması istenen soru belirtilmelidir. Mevzuat ve yetkilendirme şartları tarihe göre değişebildiği için kaynak tarihi kontrol edilmelidir."

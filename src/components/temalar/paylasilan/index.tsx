@@ -148,7 +148,9 @@ export function olusturPaylasilanTema(config: PaylasilanTemaConfig): TemaModulu 
             <div>
                 <div className="mx-auto max-w-7xl px-6 pt-10 md:px-8">
                     <h1 className="font-display text-[36px] font-bold text-fg md:text-[44px]">İletişim</h1>
-                    <p className="mt-3 text-muted">{site.bolge} bölgesinde saha bilgilerinizi paylaşın, yazılı teklif hazırlayalım.</p>
+                    <p className="mt-3 text-muted">{site.host === "plusplatform.com.tr"
+                        ? "Kiralama veya satın alma talebiniz için işin yapılacağı yeri, çalışma yüksekliğini ve tarihleri paylaşın. Satış ve kiralama koşullarını yazılı teklifte birlikte netleştirelim."
+                        : `${site.bolge} bölgesinde saha bilgilerinizi paylaşın, yazılı teklif hazırlayalım.`}</p>
                 </div>
                 <IletisimKarti site={site} />
             </div>
