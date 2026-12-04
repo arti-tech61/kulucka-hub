@@ -1,3 +1,4 @@
+import { katalogAciklamasi } from "@/lib/bespoke/plusplatform-katalog-tr";
 import Image from "next/image";
 import { tumBloglar } from "@/lib/tum-bloglar";
 import Link from "next/link";
@@ -130,7 +131,9 @@ export function UrunlerBolumu({ site, tumunuGoster = false }: { site: SiteIcerik
                 <h2 className="font-display text-[32px] font-bold text-fg md:text-[40px]">
                     {bolgeIlk} Kiralık Makine Parkuru
                 </h2>
-                <p className="mt-3 text-muted">Makaslı platform, eklemli platform ve forklift — {site.uzmanlik} için doğru sınıfı birlikte belirliyoruz.</p>
+                <p className="mt-3 text-muted">{site.host === "plusplatform.com.tr"
+                    ? "Çalışma yüksekliği, yatay erişim veya taşıyacağınız yükle başlayın. Uygun sınıfları karşılaştırıp kesin modeli ve teslimatı yazılı teklifte doğrulayın."
+                    : `Makaslı platform, eklemli platform ve forklift — ${site.uzmanlik} için doğru sınıfı birlikte belirliyoruz.`}</p>
             </div>
             <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
                 {gosterilecekler.map((urun) => (
@@ -149,7 +152,7 @@ export function UrunlerBolumu({ site, tumunuGoster = false }: { site: SiteIcerik
                         </div>
                         <div className="p-6">
                             <h3 className={`font-display text-[22px] font-bold text-fg ${KART_METIN}`}>{urun.ad} Kiralama</h3>
-                            <p className={`mt-2 leading-6 text-muted ${KART_METIN_SOLUK}`}>{urun.aciklamaSablonu(site)}</p>
+                            <p className={`mt-2 leading-6 text-muted ${KART_METIN_SOLUK}`}>{katalogAciklamasi(site, urun)}</p>
                             <div className={`mt-4 flex flex-wrap gap-4 text-sm text-muted ${KART_METIN_SOLUK}`}>
                                 {urun.ozellikler.map(([etiket, deger]) => (
                                     <span key={etiket}>

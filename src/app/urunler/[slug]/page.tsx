@@ -1,3 +1,4 @@
+import { katalogAciklamasi } from "@/lib/bespoke/plusplatform-katalog-tr";
 import Link from "next/link";
 import Image from "next/image";
 import { headers } from "next/headers";
@@ -49,7 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     if (!site || !urun || !(host in paylasilanTemaKonfigleri)) return {};
     const bolgeIlk = site.bolge.split(",")[0].trim();
     const baslik = kelimeSiniriKisalt(`${urun.ad} Kiralama | ${bolgeIlk}`, 60);
-    const aciklama = urun.aciklamaSablonu(site);
+    const aciklama = katalogAciklamasi(site, urun);
     const canonical = `https://${host}/urunler/${slug}`;
     return {
         title: baslik,
@@ -86,7 +87,7 @@ export default async function UrunDetaySayfasi({ params }: { params: Promise<{ s
         "@context": "https://schema.org",
         "@type": "Product",
         name: urun.ad,
-        description: urun.aciklamaSablonu(site),
+        description: katalogAciklamasi(site, urun),
         image: `https://${host}${urun.gorsel}`,
         brand: { "@type": "Organization", name: site.anaSite.ad },
         offers: {
@@ -120,7 +121,7 @@ export default async function UrunDetaySayfasi({ params }: { params: Promise<{ s
                     <div>
                         <p className="text-xs font-black uppercase tracking-[0.22em] text-accent">{bolgeIlk} · {bilgi?.baslik ?? "Kiralık Makine"}</p>
                         <h1 className="mt-3 text-4xl font-black tracking-tight text-fg sm:text-5xl">{urun.ad} Kiralama</h1>
-                        <p className="mt-5 text-lg leading-relaxed text-muted">{urun.aciklamaSablonu(site)}</p>
+                        <p className="mt-5 text-lg leading-relaxed text-muted">{katalogAciklamasi(site, urun)}</p>
 
                         <div className="mt-6 flex flex-wrap gap-4">
                             {urun.ozellikler.map(([etiket, deger]) => (
