@@ -1,3 +1,4 @@
+import { markaNotlari } from "./bespoke/plusplatform-rehber-tr";
 // ═══════════════════════════════════════════════════════════════════════════
 // ⛔ KOPYA İÇERİK YASAĞI — GEÇİLMEZ KURAL
 //
@@ -147,6 +148,7 @@ export function markaSayfasiUret(site: SiteIcerik, profil: MarkaProfili): MarkaS
     const uzm = uzmanlikIfade(site);
     const aralik = metrajAraligi(makineler);
     const adet = makineler.length;
+    const plusPlatformNotu = site.host === "plusplatform.com.tr" ? markaNotlari[profil.marka] : undefined;
     const t = (alan: string) => `marka-${profil.slug}-${alan}`;
     const sinifAdlari = [...new Set(makineler.map((m) => m.kategoriAdi))].join(", ").toLocaleLowerCase("tr-TR");
 
@@ -170,7 +172,7 @@ export function markaSayfasiUret(site: SiteIcerik, profil: MarkaProfili): MarkaS
             `${profil.marka} Platform Kiralama — ${bolge}`,
             `Kiralık ${profil.marka} Makineler | ${bolge}`,
         ]),
-        giris: kur(site, t("giris"),
+        giris: plusPlatformNotu ?? kur(site, t("giris"),
             [
                 `Filomuzda ${profil.marka} markasından ${adet} makine bulunuyor; çalışma yüksekliği aralığı ${aralik}.`,
                 `${profil.marka} markasından filomuzda ${adet} model var ve bunlar ${aralik} aralığını kapsıyor.`,

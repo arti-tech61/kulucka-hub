@@ -94,7 +94,9 @@ export default async function YukseklikHubSayfasi() {
                     ])}
                 </h1>
                 <p className="mt-5 text-lg leading-relaxed text-muted">
-                    {varyantSec(site, "yuks-hub-giris", [
+                    {host === "plusplatform.com.tr"
+                        ? "İşin yapılacağı noktayı yerden ölçün. Katalogdaki çalışma yüksekliği, platform tabanının üstündeki yaklaşık ulaşma payını da içerir. Aşağıdaki sınıfları karşılaştırın, ardından seçtiğiniz modelin taban yüksekliğini, yatay erişimini ve kapasitesini doğrulayın."
+                        : varyantSec(site, "yuks-hub-giris", [
                         `Platform seçiminde en sık yapılan hata, katalogdaki "çalışma yüksekliği" değerinin sepet yüksekliği sanılmasıdır. Çalışma yüksekliği, sepet tabanına ortalama uzanma mesafesi olan ~2 metre eklenerek bulunur. Aşağıdaki sınıflarda bu ayrım her metraj için ayrıca gösteriliyor.`,
                         `Hedefinizin yerden yüksekliğini biliyorsanız doğru sınıfı bulmak kolaydır: aradığınız değere ~2 metre ekleyin, çıkan sayı ihtiyacınız olan çalışma yüksekliğidir. ${bolge} bölgesine kiraladığımız sınıflar aşağıda.`,
                         `${uzmanlikIfade(site)} kapsamındaki işlerde metraj seçimi maliyeti doğrudan etkiliyor — gereğinden büyük makine hem pahalı hem de sahaya girmesi zor oluyor. Aşağıdaki bantlardan hedefinize en yakınını seçin.`,

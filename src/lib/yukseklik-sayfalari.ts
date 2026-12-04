@@ -1,3 +1,4 @@
+import { yukseklikNotlari } from "./bespoke/plusplatform-rehber-tr";
 // ═══════════════════════════════════════════════════════════════════════════
 // ⛔ KOPYA İÇERİK YASAĞI — GEÇİLMEZ KURAL
 //
@@ -116,6 +117,7 @@ function uret(site: SiteIcerik, metraj: number): YukseklikSayfasi | undefined {
     const is = METRAJ_ISLERI[metraj];
     const t = (alan: string) => `yuks-${metraj}-${alan}`;
     const enYakin = makineler[0];
+    const plusPlatformNotu = site.host === "plusplatform.com.tr" ? yukseklikNotlari[metraj] : undefined;
 
     return {
         slug: slugla(metraj),
@@ -140,7 +142,7 @@ function uret(site: SiteIcerik, metraj: number): YukseklikSayfasi | undefined {
             `${metraj} Metre Çalışma Yüksekliği — ${bolge}`,
             `${bolge} İçin ${metraj} Metre Kiralık Platform`,
         ]),
-        giris: kur(site, t("giris"),
+        giris: plusPlatformNotu ?? kur(site, t("giris"),
             [
                 `${metraj} metre çalışma yüksekliği, sepet tabanının ${metraj - 2} metrede olması demektir — yaklaşık ${is.yapi}.`,
                 `Bu sınıfta sepet tabanı ${metraj - 2} metreye çıkar; üzerine bir kişinin uzanma mesafesi eklenerek ${metraj} metre çalışma yüksekliği elde edilir.`,
@@ -159,6 +161,8 @@ function uret(site: SiteIcerik, metraj: number): YukseklikSayfasi | undefined {
         ),
         uyari: tam
             ? undefined
+            : plusPlatformNotu
+            ? `Bu yükseklik için katalogdaki en yakın seçenek ${enYakin.ad} (${enYakin.yukseklik.toFixed(2)} m). Uygunluğu kesinleştirmeden önce modelin ağırlığını, taşıma ölçülerini ve gerekli sepet erişimini kontrol edin.`
             : varyantSec(site, t("uyari"), [
                 `Filomuzda tam ${metraj} metre etiketli makine bulunmuyor. Bu yüksekliğe ulaşmak için bir üst sınıf öneriyoruz: ${enYakin.ad} (${enYakin.yukseklik.toFixed(2)} m). Aradaki fark sahada sorun yaratmaz — üst sınıf makine hedefe rahatlıkla ulaşır; dikkat edilecek nokta makinenin ölçüleri ve ağırlığının sahaya uygunluğudur.`,
                 `Dürüst olmak gerekirse filomuzda tam ${metraj} metrelik bir model yok. En yakın seçenek ${enYakin.ad} (${enYakin.yukseklik.toFixed(2)} m) — hedefinize ulaşır, ancak ${enYakin.agirlik.toLocaleString("tr-TR")} kg ağırlığı ve ölçüleri sahaya uygun mu, teslimat öncesi birlikte kontrol ediyoruz.`,
@@ -175,7 +179,9 @@ function uret(site: SiteIcerik, metraj: number): YukseklikSayfasi | undefined {
             },
             {
                 baslik: varyantSec(site, t("m2b"), ["Yükseklik nasıl hesaplanır?", "Çalışma yüksekliği ne demek?", "Metraj okuma"]),
-                metin: varyantSec(site, t("m2m"), [
+                metin: plusPlatformNotu
+                    ? `Bu rehberde ${metraj} m çalışma yüksekliği sınıfı için yaklaşık ${metraj - 2} m platform tabanı gösterilir. Kesin taban yüksekliğini modelin teknik belgesinden doğrulayın. Yatay erişim gerekiyorsa çalışma diyagramını da kontrol edin.`
+                    : varyantSec(site, t("m2m"), [
                     `Çalışma yüksekliği, sepet tabanı yüksekliğine ortalama uzanma mesafesi olan ~2 metre eklenerek bulunur. ${metraj} m sınıfta sepet ${metraj - 2} metreye çıkar. Hedefiniz ${metraj - 2} metredeyse bu sınıf yeterlidir; ${metraj} metredeyse bir üst sınıfa bakmak gerekebilir.`,
                     `Katalogdaki ${metraj} m değeri sepetin yüksekliği değildir. Sepet ${metraj - 2} metreye çıkar, kalan ~2 metre sepette duran kişinin uzanma payıdır. Bu ayrım atlandığında sahada "makine ulaşmıyor" durumu yaşanır.`,
                     `${metraj} metre = ${metraj - 2} metre sepet yüksekliği + ~2 metre uzanma payı. Hedef noktanın gerçek yüksekliğini ölçüp bu formüle koyduğunuzda doğru sınıf net çıkar.`,

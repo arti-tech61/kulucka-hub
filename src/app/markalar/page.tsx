@@ -95,7 +95,9 @@ export default async function MarkalarSayfasi() {
                     ])}
                 </h1>
                 <p className="mt-5 text-lg leading-relaxed text-muted">
-                    {varyantSec(site, "markalar-giris", [
+                    {host === "plusplatform.com.tr"
+                        ? "Kiralık platformları markaya göre inceleyin. Aynı iş için iki makineyi karşılaştırırken çalışma yüksekliğine, sepet yüküne, geçiş genişliğine ve zemine bakın. Kesin modeli ve tarihleri yazılı teklifte doğrulayın."
+                        : varyantSec(site, "markalar-giris", [
                         `Filomuzda ${o.markaSayisi} markadan ${o.toplamMakine} makine bulunuyor; çalışma yüksekliği aralığı ${o.enDusuk.toFixed(2)} m ile ${o.enYuksek.toFixed(2)} m arasında. ${uzmanlikIfade(site)} kapsamındaki işlerde hangi sınıfın uygun olduğunu saha bilgisiyle birlikte belirliyoruz.`,
                         `${bolge} ve çevresine kiraladığımız filo ${o.markaSayisi} markadan oluşuyor. Pratikte belirleyici olan marka değil metraj ve kapasite; ${o.enDusuk.toFixed(2)}–${o.enYuksek.toFixed(2)} m aralığında işinize uyan sınıfı öneriyoruz.`,
                         `Toplam ${o.toplamMakine} makinelik filomuz ${o.markaSayisi} üreticiyi kapsıyor. Bu sayfalar bayilik sayfası değildir — yalnızca kiraladığımız kendi makinelerimizi tanıtır.`,
