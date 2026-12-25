@@ -1,5 +1,4 @@
 import { headers } from "next/headers";
-import Script from "next/script";
 import type { Metadata } from "next";
 import { hostIcinSite, siteler } from "@/lib/siteler";
 import { hostIcinHaberSitesi } from "@/lib/haber-config";
@@ -198,24 +197,7 @@ export default async function Sayfa() {
         <TicariCerceve site={site}>
         <main>
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-            {site.gaId && (<>
-              <Script src={`https://www.googletagmanager.com/gtag/js?id=${site.gaId}`} strategy="afterInteractive" />
-              <Script id="ga" strategy="afterInteractive">{`
-                window.dataLayer = window.dataLayer || [];
-                function gtag(){dataLayer.push(arguments);}
-                gtag('js', new Date());
-                gtag('config', '${site.gaId}');
-                document.addEventListener('click', function (e) {
-                  var a = e.target && e.target.closest ? e.target.closest('a') : null;
-                  if (!a || !a.href) return;
-                  if (a.href.indexOf('tel:') === 0) gtag('event', 'telefon_tiklamasi');
-                  else if (a.href.indexOf('wa.me') !== -1 || a.href.indexOf('api.whatsapp.com') !== -1) gtag('event', 'whatsapp_tiklamasi');
-                }, true);
-                document.addEventListener('submit', function (e) {
-                  if (e.target && e.target.tagName === 'FORM') gtag('event', 'generate_lead');
-                }, true);
-              `}</Script>
-            </>)}
+            <GaEtiketi gaId={site.gaId} />
 
             <section className="relative overflow-hidden bg-slate-950 text-white">
                 <div className="absolute left-1/3 top-0 size-[34rem] rounded-full bg-blue-600/15 blur-3xl" />

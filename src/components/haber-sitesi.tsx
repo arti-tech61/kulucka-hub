@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Script from "next/script";
+import { GaEtiketi } from "@/components/ga";
 import type { HaberSitesi } from "@/lib/haber-config";
 
 const renkler = {
@@ -13,22 +13,7 @@ export function HaberCerceve({ site, children }: { site: HaberSitesi; children: 
     const renk = renkler[site.renk];
     return (
         <div className="bg-slate-50">
-            <Script src={`https://www.googletagmanager.com/gtag/js?id=${site.gaId}`} strategy="afterInteractive" />
-            <Script id="ga-haber" strategy="afterInteractive">{`
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', '${site.gaId}');
-              document.addEventListener('click', function (e) {
-                var a = e.target && e.target.closest ? e.target.closest('a') : null;
-                if (!a || !a.href) return;
-                if (a.href.indexOf('tel:') === 0) gtag('event', 'telefon_tiklamasi');
-                else if (a.href.indexOf('wa.me') !== -1 || a.href.indexOf('api.whatsapp.com') !== -1) gtag('event', 'whatsapp_tiklamasi');
-              }, true);
-              document.addEventListener('submit', function (e) {
-                if (e.target && e.target.tagName === 'FORM') gtag('event', 'generate_lead');
-              }, true);
-            `}</Script>
+            <GaEtiketi gaId={site.gaId} />
             <header className="border-b border-slate-200 bg-white">
                 <div className="mx-auto flex max-w-4xl items-center justify-between px-6 py-5">
                     <Link href="/" className="text-2xl font-extrabold tracking-tight">

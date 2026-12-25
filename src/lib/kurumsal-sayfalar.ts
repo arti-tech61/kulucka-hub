@@ -14,7 +14,7 @@
 // ═══════════════════════════════════════════════════════════════════════════
 import type { SiteIcerik } from "@/lib/siteler";
 import type { AltSayfa } from "@/lib/alt-sayfalar";
-import { cesitle } from "@/lib/varyant";
+import { cesitle, ilkBolge, varyantSec } from "@/lib/varyant";
 
 export interface KurumsalSayfa extends AltSayfa {
     indexlenebilir: boolean;
@@ -111,7 +111,13 @@ export function kurumsalSayfalar(site: SiteIcerik): KurumsalSayfa[] {
             indexlenebilir: false,
             paragraflar: [
                 `${site.host} üzerinde iletişim kurduğunuzda paylaştığınız ad, telefon, e-posta ve talep ayrıntıları; talebinizi yanıtlamak, uygunluk değerlendirmek ve hizmet sürecini yürütmek amacıyla işlenebilir.`,
-                "Site performansı ve kullanımını ölçmek için sınırlı analitik veriler kullanılabilir. Zorunlu olmayan veriler reklam amacıyla üçüncü taraflara satılmaz. Teknik hizmet sağlayıcılar yalnız hizmetin gerektirdiği ölçüde veri işleyebilir.",
+                varyantSec(site, "gizlilik-cerez", [
+                    `${ilkBolge(site)} sayfalarımızın ne kadar okunduğunu Google Analytics ile ölçüyoruz. Bunun için gereken çerez, siz pencerede Kabul et demeden yazılmaz. Fikriniz değişirse sayfanın en altındaki Çerez tercihleri düğmesi pencereyi yeniden açar.`,
+                    `Bu sitede tek ölçüm aracı Google Analytics'tir ve izninize bağlıdır. Reddettiğinizde ${site.host} aynı biçimde çalışır, varsa eski ölçüm çerezleri silinir. Seçim kaydı yalnız kendi tarayıcınızda durur.`,
+                    `Çerez penceresi neden çıkıyor? Çünkü hangi ${ilkBolge(site)} içeriğinin işe yaradığını görmek istiyoruz, bunu da ancak onayınızla yapabiliriz. Kararınızı altbilginin hemen altından istediğiniz an çevirebilirsiniz; reklam çerezi hiç kullanılmaz.`,
+                    `İki seçeneğiniz var: kabul ederseniz ziyaretiniz Google Analytics istatistiklerine eklenir, reddederseniz ${site.host} adına ölçüm çerezi oluşmaz. Her iki durumda da formlar, telefon ve WhatsApp bağlantıları eksiksiz kullanılabilir.`,
+                    `Reklam ve yeniden pazarlama izni kapalıdır, değiştirilemez. Açılıp kapanabilen tek izin kullanım ölçümüdür: ${ilkBolge(site)} ziyaretçileri ilk girişte sorulan bu izni daha sonra Çerez tercihleri üzerinden geri alabilir.`,
+                ]),
                 `Verinizle ilgili erişim, düzeltme veya silme talebinizi ${site.eposta} adresine iletebilirsiniz. Yasal saklama yükümlülükleri ve devam eden sözleşme süreçleri kapsamındaki istisnalar ayrıca değerlendirilir.`,
             ],
         },
