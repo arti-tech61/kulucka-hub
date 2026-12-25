@@ -111,7 +111,7 @@ export function kurumsalSayfalar(site: SiteIcerik): KurumsalSayfa[] {
             indexlenebilir: false,
             paragraflar: [
                 `${site.host} üzerinde iletişim kurduğunuzda paylaştığınız ad, telefon, e-posta ve talep ayrıntıları; talebinizi yanıtlamak, uygunluk değerlendirmek ve hizmet sürecini yürütmek amacıyla işlenebilir.`,
-                "Site performansı ve kullanımını ölçmek için sınırlı analitik veriler kullanılabilir. Zorunlu olmayan veriler reklam amacıyla üçüncü taraflara satılmaz. Teknik hizmet sağlayıcılar yalnız hizmetin gerektirdiği ölçüde veri işleyebilir.",
+                "Site kullanımını ölçmek için Google Analytics çerezi yalnız onay verirseniz yazılır; seçiminizi sayfanın altındaki Çerez tercihleri düğmesinden değiştirebilirsiniz. Zorunlu olmayan veriler reklam amacıyla üçüncü taraflara satılmaz. Teknik hizmet sağlayıcılar yalnız hizmetin gerektirdiği ölçüde veri işleyebilir.",
                 `Verinizle ilgili erişim, düzeltme veya silme talebinizi ${site.eposta} adresine iletebilirsiniz. Yasal saklama yükümlülükleri ve devam eden sözleşme süreçleri kapsamındaki istisnalar ayrıca değerlendirilir.`,
             ],
         },

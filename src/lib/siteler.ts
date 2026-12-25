@@ -26,8 +26,8 @@ export const siteler: SiteIcerik[] = [
         aciklama: "Bolu merkez ve Gerede'de makaslı platform, eklemli platform, forklift ve vinç kiralama. TEM otoyol hattı boyunca hızlı sevkiyat, günlük-haftalık kiralama seçenekleri.",
         h1: "Bolu ve Gerede'de Platform, Vinç ve Forklift Kiralama",
         paragraflar: [
-            "Bolu merkez ve Gerede ilçesinde sanayi, inşaat ve lojistik firmalarına yönelik makaslı platform, eklemli platform, forklift ve mobil vinç kiralama hizmeti sunuyoruz. TEM otoyolunun Bolu geçişi üzerinde konumlanan depo ve fabrika sahalarına, Gerede Organize Sanayi Bölgesi'ndeki tekstil ve deri atölyelerine, aynı gün araç sevkiyatı yapıyoruz.",
-            "Bolu Dağı tüneli çevresindeki bakım ve tabela çalışmalarından, Gerede'deki deri sanayi tesislerinin çatı ve cephe işlerine kadar geniş bir yelpazede hizmet veriyoruz. TEM otoyol hattı üzerindeki firmaların ihtiyaç duyduğu yüksek erişim ekipmanlarını, saatlik, günlük ve aylık kiralama seçenekleriyle, operatörlü veya operatörsüz teslim edebiliyoruz.",
+            "Bolu merkez ve Gerede ilçesinde sanayi, inşaat ve lojistik firmalarına yönelik makaslı platform, eklemli platform, forklift ve mobil vinç kiralama hizmeti sunuyoruz. TEM otoyolunun Bolu geçişi üzerinde konumlanan depo ve fabrika sahalarına, Gerede Organize Sanayi Bölgesi'ndeki tekstil ve deri atölyelerine planlı araç sevkiyatı yapıyoruz.",
+            "Bolu Dağı tüneli çevresindeki bakım ve tabela çalışmalarından, Gerede'deki deri sanayi tesislerinin çatı ve cephe işlerine kadar geniş bir yelpazede hizmet veriyoruz. TEM otoyol hattı üzerindeki firmaların ihtiyaç duyduğu yüksek erişim ekipmanlarını, aylık ve yıllık kiralama seçenekleriyle, operatörlü veya operatörsüz teslim edebiliyoruz.",
         ],
         hizmetler: [
             "Bolu merkez sanayi sitesi çatı ve cephe bakım işleri",
@@ -102,7 +102,7 @@ export const siteler: SiteIcerik[] = [
         h1: "Bozüyük Seramik Fabrikaları İçin Manlift Kiralama",
         paragraflar: [
             "Bozüyük OSB'de yer alan Kale Seramik ve çevresindeki fırın-pişirim tesislerinde çatı bakımı, aydınlatma değişimi ve baca temizliği gibi işler yüksek erişim gerektirir. Eklemli manliftlerimiz dar aralıklı hat üstü çalışma alanlarına girebilecek kompakt gövdeye sahiptir ve fabrika içi sıcak hat güzergâhlarında güvenli mesafeden çalışmaya izin verir.",
-            "Seramik üretim hatlarının kesintisiz çalışması gerektiğinden, montaj ve söküm işlemlerini vardiya aralarında tamamlıyoruz. Bozüyük merkez ve OSB içi fabrikalara aynı gün sevkiyat, operatörlü veya operatörsüz kiralama seçenekleri ve ISG uyumlu ekipman kontrol raporları sunuyoruz.",
+            "Seramik üretim hatlarının kesintisiz çalışması gerektiğinden, montaj ve söküm işlemlerini vardiya aralarında tamamlıyoruz. Bozüyük merkez ve OSB içi fabrikalara planlı sevkiyat, operatörlü veya operatörsüz kiralama seçenekleri ve ISG uyumlu ekipman kontrol raporları sunuyoruz.",
         ],
         hizmetler: [
             "Eklemli (articulated) manlift kiralama",
@@ -110,7 +110,7 @@ export const siteler: SiteIcerik[] = [
             "Fırın üstü ve baca çevresi yüksek erişim",
             "Vardiya arası hızlı kurulum/söküm",
             "Operatörlü çalışma imkânı",
-            "OSB içi aynı gün sevkiyat",
+            "OSB içi planlı sevkiyat",
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "Bozüyük OSB ve Seramik Sanayi Bölgesi, Bilecik, Bilecik OSB, Söğüt, Pazaryeri, Eskişehir OSB (çevre ili), İnegöl OSB (Bursa çevre ili), Bozüyük Küçük Sanayi Sitesi, Kütahya (çevre ili)",
@@ -152,7 +152,7 @@ export const siteler: SiteIcerik[] = [
         h1: "TEM Otoyolu Bozüyük Çıkışı Lojistik ve Metal Sanayi Manlift",
         paragraflar: [
             "TEM otoyolu Bozüyük çıkışı çevresinde yoğunlaşan lojistik depo ve dağıtım merkezleri, yüksek raf sistemlerinin kurulumu ve periyodik bakımında manlift kullanır. Depo içi dar koridor genişliklerine uygun dar gövdeli modellerimiz, palet raflarının en üst katına kadar güvenli erişim sağlar.",
-            "Bölgedeki metal işleme ve çelik konstrüksiyon atölyelerinde ise çatı aydınlatması, vinç ray bakımı ve cephe kaynak işleri için daha yüksek kapasiteli teleskopik manliftler tercih ediliyor. TEM bağlantısı sayesinde Bozüyük dışından gelen talepleri de aynı gün karşılayabiliyoruz.",
+            "Bölgedeki metal işleme ve çelik konstrüksiyon atölyelerinde ise çatı aydınlatması, vinç ray bakımı ve cephe kaynak işleri için daha yüksek kapasiteli teleskopik manliftler tercih ediliyor. TEM bağlantısı sayesinde Bozüyük dışından gelen talepler de sevkiyat planına alınıyor.",
         ],
         hizmetler: [
             "Dar koridor tipi depo içi manlift",
@@ -160,7 +160,7 @@ export const siteler: SiteIcerik[] = [
             "Teleskopik manlift (çelik konstrüksiyon işleri)",
             "Vinç ray ve çatı aydınlatma bakımı",
             "TEM çıkışı hızlı sevkiyat",
-            "Lojistik merkezlere aynı gün ekipman ulaştırma",
+            "Lojistik merkezlere planlı ekipman sevkiyatı",
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "TEM Otoyolu Bozüyük Çıkışı, Lojistik ve Metal Sanayi Bölgesi, Bilecik OSB, Söğüt, Pazaryeri, Eskişehir OSB (çevre ili), İnegöl OSB (Bursa çevre ili), Sakarya (çevre ili), Osmaneli OSB",
@@ -201,7 +201,7 @@ export const siteler: SiteIcerik[] = [
         aciklama: "Bozüyük'te depo, sevkiyat ve yükleme alanları için forklift ve platform kiralama. Palet taşıma, raf istifleme ve TIR yükleme işlerinde hızlı ekipman desteği.",
         h1: "Bozüyük Depo ve Sevkiyat İşleri İçin Forklift-Platform Kiralama",
         paragraflar: [
-            "Bozüyük'ün TEM otoyoluna yakınlığı, bölgeyi seramik ve cam üretiminin yanı sıra yoğun bir sevkiyat merkezine dönüştürdü. Depo sahalarında palet istifleme, TIR yükleme rampası ve konteyner sevkiyatı için dizel ve elektrikli forklift filomuzu, saatlik ve günlük kiralama seçenekleriyle sunuyoruz.",
+            "Bozüyük'ün TEM otoyoluna yakınlığı, bölgeyi seramik ve cam üretiminin yanı sıra yoğun bir sevkiyat merkezine dönüştürdü. Depo sahalarında palet istifleme, TIR yükleme rampası ve konteyner sevkiyatı için dizel ve elektrikli forklift filomuzu, aylık ve yıllık kiralama seçenekleriyle sunuyoruz.",
             "Yükleme rampalarındaki yüksek raf bakımı ve depo aydınlatma işleri için forklift kiralamaya ek olarak makas platform desteği de sağlıyoruz. Sezonluk sevkiyat yoğunluğunda filo büyütme ve kısa süreli ek ekipman taleplerini aynı gün karşılıyoruz.",
         ],
         hizmetler: [
@@ -210,7 +210,7 @@ export const siteler: SiteIcerik[] = [
             "TIR yükleme rampası ekipman desteği",
             "Palet istifleme ve raf çalışması",
             "Depo aydınlatma bakımı için makas platform",
-            "Sezonluk filo büyütme, aynı gün ek ekipman",
+            "Sezonluk filo büyütme ve ek ekipman planı",
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "Bozüyük Depo ve Lojistik Sevkiyat Bölgesi, Bilecik, Bilecik OSB, Söğüt, Pazaryeri, Eskişehir OSB (çevre ili), İnegöl OSB (Bursa çevre ili), Bozüyük Küçük Sanayi Sitesi, Sakarya (çevre ili)",
@@ -248,7 +248,7 @@ export const siteler: SiteIcerik[] = [
         host: "canakkaleplatform.tr",
         gaId: "G-T830143FM0",
         baslik: "Çanakkale Platform Kiralama | Biga OSB ve Liman Bölgesi Sepetli Platform",
-        aciklama: "Çanakkale'de makas tip ve eklemli platform kiralama. Biga Organize Sanayi Bölgesi fabrikaları, Çanakkale Limanı ve liman lojistik tesisleri için sahaya aynı gün sevkiyat.",
+        aciklama: "Çanakkale'de makas tip ve eklemli platform kiralama. Biga Organize Sanayi Bölgesi fabrikaları, Çanakkale Limanı ve liman lojistik tesisleri için sahaya planlı sevkiyat.",
         h1: "Çanakkale'de Platform Kiralama — Biga OSB ve Liman Bölgesine Özel Hizmet",
         paragraflar: [
             "Çanakkale sanayisinin ağırlık merkezi Biga Organize Sanayi Bölgesi'nde metal işleme, gıda ve ambalaj fabrikalarının çatı, cephe ve depo rafı bakımları için makas tip platform kiralıyoruz. Fabrika içi dar koridorlarda manevra kabiliyeti yüksek elektrikli modelleri, açık sahada ise dizel eklemli platformları tercih ediyoruz.",
@@ -298,7 +298,7 @@ export const siteler: SiteIcerik[] = [
         host: "kutahyaplatform.com.tr",
         gaId: "G-ZERSP5EDDL",
         baslik: "Kütahya Platform Kiralama | Merkez Seramik ve Çini Fabrikaları",
-        aciklama: "Kütahya merkez seramik ve çini fabrikalarında fırın, depo ve üretim hattı bakımı için sepetli platform kiralama. Aynı gün sevkiyat, operatörlü hizmet.",
+        aciklama: "Kütahya merkez seramik ve çini fabrikalarında fırın, depo ve üretim hattı bakımı için sepetli platform kiralama. Planlı sevkiyat, operatör seçeneği.",
         h1: "Kütahya Merkez Seramik ve Çini Fabrikaları için Platform Kiralama",
         paragraflar: [
             "Kütahya'nın yüzyıllık çini ve seramik üretim geleneğini sürdüren merkez fabrikalarında fırın hattı bakımı, sırlama tesisi çatı kontrolü ve yüksek raf istifleme işleri için elektrikli makaslı platformlar kiralıyoruz. Toz partikülüne dayanıklı filtre sistemli modellerimiz üretim durmadan çalışmaya izin verir.",
@@ -398,7 +398,7 @@ export const siteler: SiteIcerik[] = [
         host: "eskisehirmanlift.xyz",
         gaId: "G-G8G7PSYNER",
         baslik: "Eskişehir Manlift Kiralama | OSB Sanayi Tesisleri Bakım Hizmeti",
-        aciklama: "Eskişehir Organize Sanayi Bölgesi fabrikalarına özel manlift kiralama. Makas tip ve eklemli manlift, aynı gün sahaya sevkiyat, operatörlü hizmet.",
+        aciklama: "Eskişehir Organize Sanayi Bölgesi fabrikalarına özel manlift kiralama. Makas tip ve eklemli manlift, planlı sevkiyat, operatör seçeneği.",
         h1: "Eskişehir OSB için Manlift Kiralama — Sanayi Bakımına Özel",
         paragraflar: [
             "Eskişehir Organize Sanayi Bölgesi'ndeki metal, makine ve otomotiv yan sanayi fabrikalarında çatı çelik konstrüksiyon kontrolü, vinç ray bakımı ve depo raf istifleme işleri için elektrikli makas tip manlift kiralıyoruz. Fabrika içi dar koridorlarda manevra kabiliyeti yüksek modellerimizle üretim hattını aksatmadan çalışıyoruz.",
@@ -427,7 +427,7 @@ export const siteler: SiteIcerik[] = [
         h1: "Eskişehir Havacılık-Savunma Sanayi ve Sivrihisar için Platform Kiralama",
         paragraflar: [
             "Genel merkezimizin bulunduğu Eskişehir'de havacılık ve savunma sanayi üretim tesislerinde hangar çatı bakımı, montaj hattı üstü kontrol ve yüksek raf düzenleme işleri için hassas manevra kabiliyetli elektrikli platformlar kiralıyoruz. Tesis güvenlik protokollerine uygun kimlik ve giriş prosedürlerine hakim operatör kadromuz sahada hızlı devreye girer.",
-            "Sivrihisar bölgesindeki tarım makineleri ve un fabrikalarında silo, depo ve çatı bakımı için orta ölçekli teleskopik platformlar sunuyoruz. Merkez ofisimize yakınlığı sayesinde Sivrihisar hattında aynı gün sevkiyat ve arıza durumunda hızlı yedek ekipman değişimi garanti ediyoruz.",
+            "Sivrihisar bölgesindeki tarım makineleri ve un fabrikalarında silo, depo ve çatı bakımı için orta ölçekli teleskopik platformlar sunuyoruz. Merkez ofisimize yakınlığı sayesinde Sivrihisar hattına sevkiyatı planlıyor, arıza halinde izlenecek adımları teklifte yazıyoruz.",
         ],
         hizmetler: [
             "Havacılık-savunma sanayi hangar çatı bakım platformu",
@@ -435,7 +435,7 @@ export const siteler: SiteIcerik[] = [
             "Tesis güvenlik protokolüne uygun yetkilendirilmiş operatör",
             "Sivrihisar un fabrikası ve silo bakım platformu",
             "Tarım makineleri atölyesi depo-çatı bakım hizmeti",
-            "Genel merkez yakınlığı ile aynı gün sevkiyat garantisi",
+            "Merkeze yakın konumla kısa sevkiyat mesafesi",
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "Eskişehir, Sivrihisar, Odunpazarı, Tepebaşı, Eskişehir 2. OSB, Bozüyük OSB (Bilecik çevre ili), Polatlı (Ankara çevre ili), OSB Havacılık Kümesi, Sivrihisar OSB, Mihalıççık",
@@ -718,7 +718,7 @@ export const siteler: SiteIcerik[] = [
             "Dizel, LPG, elektrikli ve triplex seçeneklerin kapasite, ataşman, operatör ve süre uygunluğu güncel stok üzerinden kontrol edilir. Periyodik kontrol ve saha giriş belgeleri sözleşme öncesinde teyit edilir.",
             "Teslimat tarihi ve nakliye bedeli, makine uygunluğu ile mesafe doğrulandıktan sonra yazılı teklifte belirtilir.",
         ],
-        hizmetler: ["1,5-3 ton elektrikli forkliftler (depo içi)", "3-5 ton dizel/LPG forkliftler", "7-10 ton ağır hizmet forkliftleri", "Operatörlü saatlik yükleme-boşaltma", "Aylık sözleşmeli uzun dönem kiralama"],
+        hizmetler: ["1,5-3 ton elektrikli forkliftler (depo içi)", "3-5 ton dizel/LPG forkliftler", "7-10 ton ağır hizmet forkliftleri", "Operatörlü yükleme-boşaltma", "Aylık sözleşmeli uzun dönem kiralama"],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "İzmir ve çevresi, Bergama OSB, Menemen Deri OSB, Tire OSB, Manisa OSB (çevre ili), Aydın OSB (çevre ili), Kemalpaşa OSB, Torbalı, Çiğli Atatürk OSB, Bornova",
         telefon: "+905321728943",
@@ -844,7 +844,7 @@ export const siteler: SiteIcerik[] = [
     {
         host: "manisaforklift.com",
         gaId: "G-754SNQKTY7",
-        baslik: "Manisa Forklift Kiralama | OSB İçi Saatlik ve Aylık Kiralama",
+        baslik: "Manisa Forklift Kiralama | OSB İçin Aylık ve Yıllık",
         aciklama: "Manisa'da forklift kiralama için yük ağırlığı, yük merkezi, kaldırma yüksekliği, zemin ve süreye göre kapasite seçimi ve teklif.",
         h1: "Manisa Forklift Kiralama",
         paragraflar: [
@@ -852,7 +852,7 @@ export const siteler: SiteIcerik[] = [
             "Kapalı üretim alanları için elektrikli ve triplex, açık saha ile rampa işleri için dizel veya LPG seçeneklerinin uygunluğu güncel stok üzerinden kontrol edilir.",
             "Makine bakım kaydı, periyodik kontrol, operatör ve teslimat koşulları talebe göre incelenir ve sözleşme öncesinde yazılı olarak teyit edilir.",
         ],
-        hizmetler: ["1,5-3 ton elektrikli forkliftler (depo içi)", "3-5 ton dizel/LPG forkliftler", "7-10 ton ağır hizmet forkliftleri", "Saatlik yükleme-boşaltma operasyonu", "Aylık sözleşmeli tedarik"],
+        hizmetler: ["1,5-3 ton elektrikli forkliftler (depo içi)", "3-5 ton dizel/LPG forkliftler", "7-10 ton ağır hizmet forkliftleri", "Yükleme-boşaltma operasyonu", "Aylık sözleşmeli tedarik"],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "Manisa OSB, Turgutlu, Akhisar, Turgutlu OSB, Akhisar OSB, Salihli OSB, İzmir Kemalpaşa OSB (çevre ili), Uşak OSB (çevre ili)",
         telefon: "+905321728943",
@@ -948,7 +948,7 @@ export const siteler: SiteIcerik[] = [
         host: "ankara-platform.com",
         gaId: "G-MKEQ450VJJ",
         baslik: "Ankara Platform Kiralama | OSTİM İvedik Sincan Makine Kiralama",
-        aciklama: "OSTİM, İvedik OSB, Sincan ve Etimesgut'ta makaslı, eklemli, teleskopik platform ve dikey personel yükseltici kiralama. Ankara sanayi hattına aynı gün sevkiyat.",
+        aciklama: "OSTİM, İvedik OSB, Sincan ve Etimesgut'ta makaslı, eklemli, teleskopik platform ve dikey personel yükseltici kiralama. Ankara sanayi hattına planlı sevkiyat.",
         h1: "Ankara Sanayi Hattında Platform ve Yüksekte Çalışma Ekipmanı Kiralama",
         paragraflar: [
             "OSTİM Organize Sanayi Bölgesi'ndeki metal işleme ve makine imalat atölyelerinden, İvedik OSB'deki mobilya ve metal doğrama fabrikalarına, Sincan Organize Sanayi Bölgesi'nde MKE ve TCDD tesisleri çevresindeki yan sanayi işletmelerine kadar Ankara'nın en yoğun sanayi hattına makaslı platform, eklemli platform, teleskopik platform ve dikey personel yükseltici kiralıyoruz. Etimesgut'ta savunma sanayi yan sanayicilerinin dar atölye içlerinde, Başkent OSB'de yeni kurulan fabrikaların çatı ve cephe montaj işlerinde saha koşuluna uygun makine seçimiyle çalışıyoruz.",
@@ -960,7 +960,7 @@ export const siteler: SiteIcerik[] = [
             "Sincan Organize Sanayi Bölgesi'nde MKE ve TCDD çevresi yan sanayi tesislerine eklemli platform",
             "Etimesgut savunma sanayi yan sanayicilerinde dar atölye içi dikey personel yükseltici",
             "Başkent OSB yeni fabrika inşaatlarında çelik konstrüksiyon çatı montaj platformu",
-            "Ankara sanayi hattı genelinde aynı gün teslim makaslı ve teleskopik platform kiralama",
+            "Ankara sanayi hattı genelinde planlı teslimle makaslı ve teleskopik platform kiralama",
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "OSTİM, İvedik, Sincan, Etimesgut, Başkent OSB, Ankara Anadolu OSB, Temelli OSB, Kazan, Polatlı, Kırıkkale OSB (çevre ili), Akyurt, Gölbaşı, Pursaklar, Çubuk, Polatlı OSB",
@@ -977,7 +977,7 @@ export const siteler: SiteIcerik[] = [
         h1: "Ankara Batı Hattında Eklemli ve Teleskopik Manlift Kiralama",
         paragraflar: [
             "Ankara'nın batı ve güney hattında — Sincan Organize Sanayi Bölgesi, Etimesgut, Kazan, Temelli, Polatlı ve Akyurt çevresinde — eklemli ve teleskopik manlift kiralama hizmeti veriyoruz. Polatlı'daki TCDD lojistik köyü ve çevresindeki tarım makineleri depolarının çatı ve cephe işlerinde, Akyurt'taki e-ticaret ve kargo şirketlerine ait büyük ölçekli lojistik depoların dış cephe aydınlatma ve çatı membran bakımında, açık sahaya uygun dizel teleskopik manliftler kullanıyoruz.",
-            "Kazan ilçesindeki ilaç fabrikalarının dış cephe boya ve bakım işlerinde, hassas üretim ortamına yakın çalışılan noktalarda kırılan kol yapısıyla engel aşan eklemli manliftler tercih ediliyor. Temelli'nin açık ve düzensiz zeminli sanayi parsellerinde geniş lastik tekerlekli arazi tipi manliftlerle çalışırken, Sincan OSB ve Etimesgut'taki yan sanayi tesislerinin üretim hattı üstü tesisat montajında kompakt eklemli modeller sahaya giriyor. Polatlı-Sincan-Ankara merkez hattı üzerinden aynı gün sevkiyat yapabiliyoruz.",
+            "Kazan ilçesindeki ilaç fabrikalarının dış cephe boya ve bakım işlerinde, hassas üretim ortamına yakın çalışılan noktalarda kırılan kol yapısıyla engel aşan eklemli manliftler tercih ediliyor. Temelli'nin açık ve düzensiz zeminli sanayi parsellerinde geniş lastik tekerlekli arazi tipi manliftlerle çalışırken, Sincan OSB ve Etimesgut'taki yan sanayi tesislerinin üretim hattı üstü tesisat montajında kompakt eklemli modeller sahaya giriyor. Polatlı-Sincan-Ankara merkez hattı üzerinden planlı sevkiyat yapabiliyoruz.",
         ],
         hizmetler: [
             "Polatlı TCDD lojistik köyü çevresinde depo çatı ve cephe bakımı için teleskopik manlift",
@@ -1039,8 +1039,8 @@ export const siteler: SiteIcerik[] = [
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "Nilüfer, DOSAB, Hasanağa OSB, Osmangazi, Yıldırım, İnegöl OSB, Gemlik sanayi bölgesi, Bilecik OSB (çevre ili), Yalova (çevre ili), NOSAB, Bursa OSB, Beşevler Küçük Sanayi Sitesi",
-        telefon: "+905321728943",
-        telefonGosterim: "0532 172 89 43",
+        telefon: "+905318837416",
+        telefonGosterim: "0531 883 74 16",
         eposta: "kiralama@artiplatform.com.tr",
         uzmanlik: "Bursa organize sanayi bölgelerinde cephe ve çatı erişimine özel eklemli-teleskopik manlift kiralama",
     },
@@ -1064,8 +1064,8 @@ export const siteler: SiteIcerik[] = [
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "İnegöl, Kestel, Gürsu, Gemlik, Mudanya, DOSAB, İnegöl OSB, Gemlik sanayi bölgesi, Bilecik OSB (çevre ili), Yalova (çevre ili), Kestel OSB, Yenişehir, Orhangazi, Gemlik Serbest Bölgesi",
-        telefon: "+905321728943",
-        telefonGosterim: "0532 172 89 43",
+        telefon: "+905318837416",
+        telefonGosterim: "0531 883 74 16",
         eposta: "kiralama@artiplatform.com.tr",
         uzmanlik: "Mobilya ve otomotiv yan sanayine uzun süreli, periyodik bakımlı manlift kiralama sözleşmeleri",
     },
@@ -1202,14 +1202,14 @@ export const siteler: SiteIcerik[] = [
         h1: "Konak ve Alsancak Şehir Merkezinde Saatlik Platform Kiralama",
         paragraflar: [
             "Konak'taki tarihi çarşı ve iş merkezlerine, Alsancak'taki mağaza ve restoran işletmelerine, Karşıyaka ve Bayraklı'daki cadde üzeri ticari binalara tabela montajı, cephe boyama, dış aydıntma ve klima dış ünite montajı için saatlik ve yarım günlük platform kiralama hizmeti veriyoruz. Şehir merkezindeki işletmelerin çoğu iş saatlerinde müşteri trafiğini kesmeden çalışma talep ettiği için, akşam saatleri ve hafta sonu esnek çalışma programı sunuyoruz.",
-            "Alsancak'taki restoran ve kafe cephelerinin tabela değişimi genellikle birkaç saatlik kısa işler olduğundan, dakika bazlı değil saatlik ücretlendirme modeliyle işletmelere maliyet avantajı sağlıyoruz. Konak Kemeraltı çevresindeki dar sokaklarda ve Karşıyaka çarşı bölgesinde kompakt gövdeli platformlarla, Bayraklı'daki yeni açılan mağazaların açılış öncesi hızlı montaj ihtiyaçlarında ise aynı gün teslimat ile hizmet veriyoruz.",
+            "Alsancak'taki restoran ve kafe cephelerinin tabela değişimi genellikle birkaç saatlik kısa işler olduğundan, dakika bazlı değil saatlik ücretlendirme modeliyle işletmelere maliyet avantajı sağlıyoruz. Konak Kemeraltı çevresindeki dar sokaklarda ve Karşıyaka çarşı bölgesinde kompakt gövdeli platformlarla, Bayraklı'daki yeni açılan mağazaların açılış öncesi hızlı montaj ihtiyaçlarında ise önceden planlanan teslimatla hizmet veriyoruz.",
         ],
         hizmetler: [
             "Alsancak restoran ve mağaza cephelerinde saatlik tabela montaj platformu",
             "Konak Kemeraltı çevresi dar sokaklarda kompakt cephe bakım platformu",
             "Karşıyaka ve Bayraklı cadde üzeri dükkanlarda dış aydınlatma montajı",
             "Şehir merkezi işletmelerinde klima dış ünite montaj ve bakım desteği",
-            "Yeni açılan mağazalarda açılış öncesi aynı gün tabela montaj teslimatı",
+            "Yeni açılan mağazalarda açılış öncesi tabela montajı için planlı teslimat",
             "Akşam ve hafta sonu esnek saatli kısa süreli platform kiralama",
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
@@ -1235,7 +1235,7 @@ export const siteler: SiteIcerik[] = [
             "Muttalip lojistik depo tesislerinde teleskopik menzil ile çatı erişimi",
             "OSB fabrika çatı çelik konstrüksiyon kontrol ve bakım işleri",
             "Vardiyalı üretim programına uygun planlı manlift tahsisi",
-            "Eskişehir OSB'ye aynı gün operatörlü manlift sevkiyatı",
+            "Eskişehir OSB'ye operatörlü manlift sevkiyatı",
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "Eskişehir OSB, Odunpazarı, Muttalip, Tepebaşı, Eskişehir 2. OSB, Bozüyük OSB (Bilecik çevre ili), Polatlı (Ankara çevre ili), Eskişehir Küçük Sanayi Sitesi, Beylikova OSB, Kütahya (çevre ili)",
@@ -1497,12 +1497,12 @@ export const siteler: SiteIcerik[] = [
     {
         host: "manliftkirala.net",
         gaId: "G-B3D6QVFPMF",
-        baslik: "Ankara Manlift Kiralama | Sincan-Ostim Sanayi Bölgesi",
+        baslik: "Manlift Kirala: Ankara Sincan, OSTİM ve İvedik",
         aciklama: "Ankara Sincan ve Ostim sanayi bölgelerindeki fabrika ve atölyelere manlift kiralama. Hat üstü bakım ve çatı işleri için hızlı sevkiyat.",
         h1: "Ankara Sincan-Ostim Sanayi Bölgesi Manlift Kiralama",
         paragraflar: [
             "Sincan ve Ostim'deki metal işleme, makine imalat ve otomotiv yan sanayi atölyelerinin üretim hattı üstü bakım, vinç ray kontrolü ve çatı işleri için manlift kiralama hizmeti veriyoruz. Bölgedeki küçük atölyelerin dar iç alanlarına uygun kompakt gövdeli makineleri öncelikli tutuyoruz.",
-            "Sanayi bölgesindeki yeni yatırım tesislerinin inşaat ve montaj döneminde de düzenli manlift sevkiyatı sağlıyoruz. Çok sayıda atölyenin yakın konumda olması nedeniyle günlük rotamızı optimize ederek aynı gün birden fazla teslimat yapabiliyoruz.",
+            "Sanayi bölgesindeki yeni yatırım tesislerinin inşaat ve montaj döneminde de düzenli manlift sevkiyatı sağlıyoruz. Çok sayıda atölyenin yakın konumda olması nedeniyle birden fazla teslimatı tek rotada birleştirebiliyoruz.",
         ],
         hizmetler: [
             "Sincan sanayi bölgesi atölye hat üstü bakımı",
@@ -1510,7 +1510,7 @@ export const siteler: SiteIcerik[] = [
             "Vinç ray sistemi kontrolü için yüksek erişim",
             "Yeni yatırım tesisi inşaat/montaj dönemi desteği",
             "Dar atölye içi için kompakt gövde makine",
-            "Sincan-Ostim hattında aynı gün çoklu teslimat",
+            "Sincan-Ostim hattında birleştirilmiş teslimat planı",
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "Sincan, Ostim, Ostim OSB, Başkent OSB, İvedik OSB, Ankara merkez, Şaşmaz Sanayi Sitesi, Etimesgut Küçük Sanayi Sitesi, Siteler Mobilya Sanayi Bölgesi, Yenimahalle",
@@ -1602,14 +1602,14 @@ export const siteler: SiteIcerik[] = [
         h1: "Kayseri Mobilya ve Tekstil Sanayi Manlift Kiralama",
         paragraflar: [
             "Kayseri'nin Türkiye genelinde tanınan mobilya sanayindeki üretim tesislerinin hat üstü bakım, aydınlatma montajı ve depo raf erişimi için manlift kiralama hizmeti veriyoruz. Mobilya fabrikalarının geniş depolama alanlarında yüksek erişimli makineleri tercih ediyoruz.",
-            "Bölgedeki tekstil ve hazır giyim tesislerinde de düzenli manlift sevkiyatı sağlıyoruz. Kayseri OSB'nin geniş sanayi ağı nedeniyle aynı gün birden fazla tesise teslimat yapabiliyoruz.",
+            "Bölgedeki tekstil ve hazır giyim tesislerinde de düzenli manlift sevkiyatı sağlıyoruz. Kayseri OSB'nin geniş sanayi ağı nedeniyle birden fazla tesisin teslimatını tek planda birleştiriyoruz.",
         ],
         hizmetler: [
             "Mobilya fabrikası üretim hattı ve depo raf bakımı",
             "Tekstil ve hazır giyim tesisi aydınlatma montajı",
             "Kayseri OSB geniş sanayi ağında hızlı sevkiyat",
             "Depo yüksek raf erişimi için elektrikli platform",
-            "Aynı gün çoklu tesis teslimatı",
+            "Birden fazla tesise tek teslimat planı",
             "Kayseri merkez ve OSB'lerde haftalık/aylık kiralama",
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
@@ -1677,14 +1677,14 @@ export const siteler: SiteIcerik[] = [
         h1: "Adana Tekstil ve Tarım Sanayi Manlift Kiralama",
         paragraflar: [
             "Adana'nın güçlü tekstil ve tarım makineleri sanayindeki fabrikaların üretim hattı üstü bakım, silo erişimi ve çatı işleri için manlift kiralama hizmeti sunuyoruz. Çukurova'nın sıcak iklim koşullarına uygun, klimalı kabin seçenekli makineleri tercih ediyoruz.",
-            "Bölgedeki lojistik depolarda da yüksek raf erişimi için düzenli manlift sevkiyatı yapıyoruz. Adana OSB'nin geniş sanayi ağında aynı gün birden fazla tesise teslimat yapabiliyoruz.",
+            "Bölgedeki lojistik depolarda da yüksek raf erişimi için düzenli manlift sevkiyatı yapıyoruz. Adana OSB'nin geniş sanayi ağında birden fazla tesisin teslimatını tek planda birleştiriyoruz.",
         ],
         hizmetler: [
             "Tekstil fabrikası üretim hattı bakımı",
             "Tarım makineleri sanayi silo ve depo erişimi",
             "Sıcak iklime uygun klimalı kabin seçeneği",
             "Lojistik depo yüksek raf erişimi",
-            "Adana OSB'de aynı gün çoklu teslimat",
+            "Adana OSB'de birleştirilmiş teslimat planı",
             "Adana merkez ve OSB'lerde haftalık kiralama",
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
@@ -1704,12 +1704,12 @@ export const siteler: SiteIcerik[] = [
         // ağırlık veren gerçek repo içeriğinden taşındı.
         host: "istanbuldaplatform.com",
         gaId: "G-ZKDS0TXJVE",
-        baslik: "Artı Platform İstanbul | Maliyet Hesaplama ile Manlift, Forklift Kiralama",
-        aciklama: "İkitelli OSB merkezli, İstanbul'un tamamına manlift, makaslı/eklemli platform, forklift ve telehandler kiralama. Vaka çalışmaları ve maliyet hesaplama desteğiyle kurumsal proje odaklı hizmet.",
+        baslik: "İstanbul Manlift ve Forklift Kiralama | Maliyet Hesabı",
+        aciklama: "İstanbul'un tamamına manlift, makaslı/eklemli platform, forklift ve telehandler kiralama. Vaka çalışmaları ve maliyet hesaplama desteğiyle kurumsal proje odaklı hizmet.",
         h1: "İstanbul Manlift, Platform ve Forklift Kiralama — Maliyet Hesaplama Destekli",
         paragraflar: [
-            "Artı Platform İstanbul, İkitelli OSB merkezli filosuyla Başakşehir, Esenler ve çevresindeki üretim tesisleri ile lojistik depolarına manlift, makaslı/eklemli platform, forklift ve telehandler kiralama hizmeti veriyor. Kurumsal projelerde saha bilgisine dayalı maliyet hesaplama desteği sunuyor.",
-            "İkitelli OSB'nin yoğun üretim tesisi yapısı ve çevresindeki lojistik depo hacmi, filonun en yoğun çalıştığı alanlardan biri. Aynı zamanda Tuzla ve Gebze hub'larıyla İstanbul'un tamamına ve Doğu Marmara koridoruna sevkiyat yapılıyor.",
+            "Artı Platform İstanbul, İkitelli OSB, Başakşehir, Esenler ve çevresindeki üretim tesisleri ile lojistik depolarına manlift, makaslı/eklemli platform, forklift ve telehandler kiralama hizmeti veriyor. Kurumsal projelerde saha bilgisine dayalı maliyet hesaplama desteği sunuyor.",
+            "İkitelli OSB'nin yoğun üretim tesisi yapısı ve çevresindeki lojistik depo hacmi, filonun en yoğun çalıştığı alanlardan biri. Tuzla, Gebze ve Doğu Marmara koridoruna da adrese göre planlanan sevkiyat yapılıyor.",
         ],
         hizmetler: [
             "İkitelli OSB üretim tesisi bakım ve plafon işleri için platform",
@@ -1723,19 +1723,19 @@ export const siteler: SiteIcerik[] = [
         bolge: "İkitelli, Başakşehir, Esenler, Bağcılar, Mahmutbey, Tuzla, Gebze (çevre bölge), Esenyurt, Beylikdüzü OSB, Hadımköy, Küçükçekmece",
         telefon: "+905321728943",
         telefonGosterim: "0532 172 89 43",
-        eposta: "info@istanbuldaplatform.com",
-        uzmanlik: "İkitelli OSB merkezli kurumsal proje odaklı manlift, platform, forklift ve telehandler kiralama",
+        eposta: "kiralama@artiplatform.com.tr",
+        uzmanlik: "Kurumsal proje odaklı manlift, platform, forklift ve telehandler kiralama",
     },
     {
         // İstanbul grubu Faz 2 — kurumsal/endüstriyel proje odaklı domain, uzun
         // dönem kontrat ve mühendislik desteği vurgusuyla farklılaştırıldı.
         host: "istanbulplatforms.com",
         gaId: "G-Y8MF75Q5VB",
-        baslik: "İstanbul Platforms | Endüstriyel Manlift ve Forklift Tedariki",
-        aciklama: "İkitelli OSB'de endüstriyel platform, manlift, forklift ve vinç tedariki. Kurumsal projelerde uzun dönem kontrat ve mühendislik desteğiyle İstanbul ve Marmara geneli hizmet.",
+        baslik: "İstanbul Forklift ve Platform Kiralama | Uzun Dönem",
+        aciklama: "İkitelli OSB ve çevresi için endüstriyel platform, manlift, forklift ve vinç tedariki. Kurumsal projelerde uzun dönem kontrat ve mühendislik desteğiyle İstanbul ve Marmara geneli hizmet.",
         h1: "İstanbul Endüstriyel Platform, Manlift ve Forklift Tedariki",
         paragraflar: [
-            "İstanbul Platforms, İkitelli Organize Sanayi Bölgesi merkezli filosuyla endüstriyel tesislere manlift, makaslı/eklemli platform, forklift ve vinç tedariki sağlıyor. Kurumsal projelerde uzun dönem kontrat ve mühendislik desteği sunan bir tedarik modeliyle çalışıyor.",
+            "İstanbul Platforms, İkitelli Organize Sanayi Bölgesi ve İstanbul genelindeki endüstriyel tesislere manlift, makaslı/eklemli platform, forklift ve vinç tedariki sağlıyor. Kurumsal projelerde uzun dönem kontrat ve mühendislik desteği sunan bir tedarik modeliyle çalışıyor.",
             "İstanbul ve Marmara genelindeki büyük ölçekli üretim tesisleri ve lojistik operasyonları için, tekil kiralamanın ötesinde sürekli filo tahsisi ve periyodik bakım planlaması içeren kontratlar kuruyor.",
         ],
         hizmetler: [
@@ -1750,7 +1750,7 @@ export const siteler: SiteIcerik[] = [
         bolge: "İkitelli OSB, Başakşehir, İstanbul geneli, Marmara bölgesi, Dudullu OSB, Silivri, Ambarlı Liman, İstanbul Deri OSB",
         telefon: "+905321728943",
         telefonGosterim: "0532 172 89 43",
-        eposta: "info@istanbulplatforms.com",
+        eposta: "kiralama@artiplatform.com.tr",
         uzmanlik: "İstanbul ve Marmara'da kurumsal projeler için uzun dönem kontratlı endüstriyel platform tedariki",
     },
     {
@@ -1759,11 +1759,11 @@ export const siteler: SiteIcerik[] = [
         host: "istanbulplatformkiralama.net",
         gaId: "G-5SVVJNLXJJ",
         baslik: "İstanbul Platform Kiralama | Tuzla Tersane ve OSB Odaklı",
-        aciklama: "Tuzla Organize Sanayi Bölgesi merkezli manlift, forklift ve vinç kiralama. Tersane bölgesi ve OSB sahalarına özel saha bilgisiyle İstanbul geneline hizmet.",
-        h1: "Tuzla Merkezli İstanbul Manlift, Forklift ve Vinç Kiralama",
+        aciklama: "Tuzla Organize Sanayi Bölgesi için manlift, forklift ve vinç kiralama. Tersane bölgesi ve OSB sahalarına özel saha bilgisiyle İstanbul geneline hizmet.",
+        h1: "Tuzla ve İstanbul Manlift, Forklift ve Vinç Kiralama",
         paragraflar: [
-            "İstanbul Platform Kiralama, Tuzla Organize Sanayi Bölgesi merkezli filosuyla tersane kümesi, OSB ve Aydınlı endüstri bölgesindeki yoğun operasyon hacmine özel hizmet veriyor. Tersane sahalarındaki tuzlu hava koşulu ve sınırlı zemin alanına uygun makine seçimi konusunda saha deneyimine sahip.",
-            "Anadolu Yakası'ndaki Kadıköy, Üsküdar ve Maltepe hattına da Tuzla hub'ından hizmet veriliyor; güvenlik kontrollü tersane girişlerinde giriş kaydı ve refakat planlaması süreç bilgisiyle destekleniyor.",
+            "İstanbul Platform Kiralama, tersane kümesi, OSB ve Aydınlı endüstri bölgesindeki yoğun operasyon hacmine özel hizmet veriyor. Tersane sahalarındaki tuzlu hava koşulu ve sınırlı zemin alanına uygun makine seçimi konusunda saha deneyimine sahip.",
+            "Anadolu Yakası'ndaki Kadıköy, Üsküdar ve Maltepe hattına da hizmet veriliyor; güvenlik kontrollü tersane girişlerinde giriş kaydı ve refakat planlaması süreç bilgisiyle destekleniyor.",
         ],
         hizmetler: [
             "Tuzla tersane kümesi bakım, kaynak ve montaj operasyonları için platform",
@@ -1792,7 +1792,7 @@ export const siteler: SiteIcerik[] = [
         h1: "İstanbul Manlift, Forklift ve Vinç Kiralama Rehberi",
         paragraflar: [
             "İstanbul Platform, Avrupa Yakası'ndaki İkitelli, Esenyurt, Başakşehir ve Hadımköy hattı ile Anadolu Yakası'ndaki Tuzla, Gebze, Pendik ve Kartal hattına manlift, forklift ve vinç kiralama hizmeti veriyor. Fiyatlandırmayı etkileyen unsurları ve doğru makine seçimini şeffaf rehberlerle anlatıyor.",
-            "3 şubeden (İkitelli, Tuzla, Gebze) bölgeye en yakın noktadan sevkiyat yaparak nakliye maliyetini düşürüyor, arıza durumunda ikame makine garantisiyle operasyon sürekliliğini destekliyor.",
+            "Sevkiyat, teslim adresine ve makine müsaitliğine göre planlanır; nakliye bedeli ile arıza halinde izlenecek adımlar teklifte ayrı ayrı yazılır.",
         ],
         hizmetler: [
             "Avrupa Yakası (İkitelli, Esenyurt, Başakşehir, Hadımköy) sevkiyatı",
@@ -1800,27 +1800,27 @@ export const siteler: SiteIcerik[] = [
             "Akülü ve dizel makaslı platform (8-22m çalışma yüksekliği)",
             "Dar koridor ve bölgesel depo forklift kiralaması",
             "Mobil ve hiyap vinç kiralama",
-            "Arıza durumunda 4 saat içinde ikame makine garantisi",
+            "Arıza ve ikame koşullarının sözleşmede yazılması",
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "İkitelli, Esenyurt, Başakşehir, Hadımköy, Tuzla, Gebze, Pendik, Kartal, Beylikdüzü, Avcılar, Ümraniye, Kağıthane",
         telefon: "+905321728943",
         telefonGosterim: "0532 172 89 43",
-        eposta: "info@istanbul-platform.com",
+        eposta: "kiralama@artiplatform.com.tr",
         uzmanlik: "İstanbul Avrupa ve Anadolu yakasında fiyat şeffaflığı odaklı manlift, forklift ve vinç kiralama",
     },
     {
         host: "platformistanbul.net",
         gaId: "G-1X287SLMBF",
         baslik: "Artı Platform İstanbul | Manlift, Forklift, Telehandler Kiralama",
-        aciklama: "İstanbul'un tamamına ve Doğu Marmara koridoruna İkitelli, Tuzla ve Gebze hub'larından manlift, makaslı/eklemli platform, forklift ve telehandler kiralama. Bölgeye en yakın hub'dan hızlı sevkiyat.",
+        aciklama: "İstanbul'un tamamına ve Doğu Marmara koridoruna manlift, makaslı/eklemli platform, forklift ve telehandler kiralama. Sevkiyat, adrese ve müsaitliğe göre planlanır.",
         h1: "İstanbul Manlift, Platform, Forklift ve Telehandler Kiralama",
         paragraflar: [
-            "Artı Platform İstanbul, filoyu tek bir merkezden değil üç bölgesel hub'dan yönetiyor: Avrupa Yakası için İkitelli, Anadolu Yakası için Tuzla, Doğu Marmara için Gebze. Bu yapı sayesinde talep coğrafi olarak en yakın hub'dan karşılanıyor ve bölgeye göre değişen ortalama sevkiyat süreleri net şekilde paylaşılıyor.",
-            "İkitelli OSB'deki üretim tesisleri, Tuzla tersane kümesi ve OSB'si, Gebze GOSB/TOSB otomotiv ve ağır sanayi bölgesi — her hub kendi çevresindeki sanayi yapısına göre farklılaşmış makine parkuru ve saha bilgisiyle hizmet veriyor.",
+            "Artı Platform İstanbul, talepleri üç hatta ayırarak planlıyor: Avrupa Yakası için İkitelli, Anadolu Yakası için Tuzla, Doğu Marmara için Gebze. Köprü geçişi, trafik ve rampa saatleri hatta göre değiştiği için teslim günü ve saati teklif aşamasında adrese göre yazılıyor.",
+            "İkitelli OSB'deki üretim tesisleri, Tuzla tersane kümesi ve OSB'si, Gebze GOSB/TOSB otomotiv ve ağır sanayi bölgesi farklı makine ve giriş koşulları ister; makine seçimi bu koşullara göre yapılıyor.",
         ],
         hizmetler: [
-            "İkitelli, Tuzla, Gebze hub'larından bölgeye özel sevkiyat",
+            "İkitelli, Tuzla ve Gebze hatlarına göre sevkiyat planı",
             "Manlift: makaslı, eklemli ve teleskopik platform (6-28m çalışma yüksekliği)",
             "Forklift: elektrikli, dizel, LPG (1.5-18 ton kapasite)",
             "Telehandler: çatal/sepet/kova ataşmanlı, 4-21 ton kapasite",
@@ -1831,8 +1831,8 @@ export const siteler: SiteIcerik[] = [
         bolge: "İkitelli, Başakşehir, Tuzla, Pendik, Gebze, GOSB, TOSB, Dilovası, Mahmutbey, İstanbul geneli, Esenyurt, Dudullu OSB, Arnavutköy, Çatalca",
         telefon: "+905321728943",
         telefonGosterim: "0532 172 89 43",
-        eposta: "filo@platformistanbul.net",
-        uzmanlik: "İstanbul'da bölgesel hub modeliyle manlift, platform, forklift ve telehandler kiralama",
+        eposta: "kiralama@artiplatform.com.tr",
+        uzmanlik: "İstanbul'un iki yakasında manlift, platform, forklift ve telehandler kiralama",
     },
     {
         // plusplatform.com.tr — Artı Platform grubunun kendi "PLUS" markalı akülü
@@ -1844,7 +1844,7 @@ export const siteler: SiteIcerik[] = [
         host: "plusplatform.com.tr",
         gaId: "G-XY8R5PRHTN",
         baslik: "PLUS Platform | THJZ Akülü Makaslı Platform Satış ve Kiralama",
-        aciklama: "Eskişehir Odunpazarı merkezli PLUS Platform; THJZ-8, THJZ-12 ve THJZ-14 akülü makaslı platform modellerinin Türkiye geneli satışını ve kiralamasını yapar. 7/24 satış, teknik destek ve yedek parça hizmeti.",
+        aciklama: "Eskişehir Odunpazarı merkezli PLUS Platform; THJZ-8, THJZ-12 ve THJZ-14 akülü makaslı platform modellerinin Türkiye geneli satışını ve kiralamasını yapar. Satış, teknik destek ve yedek parça hizmeti.",
         h1: "PLUS Platform — THJZ Akülü Makaslı Platform Satış ve Kiralama",
         paragraflar: [
             "Odunpazarı’ndaki ekibimizle THJZ-8, THJZ-12 ve THJZ-14 akülü makaslı platformları için satış ve kiralama taleplerini değerlendiriyoruz. Depo, atölye veya tesis bakımında hangi modeli seçeceğinizi belirlemek için çalışma yüksekliğini, geçiş ölçülerini ve platforma binecek yükü paylaşın.",
@@ -1854,7 +1854,7 @@ export const siteler: SiteIcerik[] = [
             "THJZ Akülü Makaslı Platform satışı (THJZ-8, THJZ-12, THJZ-14 modelleri)",
             "Akülü makaslı platform kiralama — satın almadan önce deneme imkânı",
             "Türkiye geneli sevkiyat ve teslimat",
-            "7/24 teknik destek ve yedek parça tedariki",
+            "Teknik destek ve yedek parça tedariki",
             "Kurumsal filo satışı için özel fiyatlandırma",
             "Satış sonrası bakım ve periyodik kontrol desteği",
         ],
@@ -1923,7 +1923,7 @@ export const siteler: SiteIcerik[] = [
     {
         host: "balikesirplatform.org",
         gaId: "G-VP97808GKJ",
-        baslik: "Balıkesir Susurluk-Gönen Gıda ve Zeytinyağı Sanayi Platform Kiralama",
+        baslik: "Balıkesir Platform Kiralama | Susurluk ve Gönen",
         aciklama: "Balıkesir Susurluk ve Gönen'deki zeytinyağı, süt ve gıda işleme fabrikalarına platform kiralama. Üretim hattı ve depo bakımı için hızlı sevkiyat.",
         h1: "Balıkesir Susurluk-Gönen Gıda Sanayi Platform Kiralama",
         paragraflar: [
@@ -2023,7 +2023,7 @@ export const siteler: SiteIcerik[] = [
     {
         host: "bursaeklemliplatform.net",
         gaId: "G-G2GWJ9HCJJ",
-        baslik: "Bursa Yüksek Bina ve AVM Cephesi Eklemli Platform Kiralama",
+        baslik: "Bursa Eklemli Platform Kiralama | Yüksek Bina, AVM",
         aciklama: "Bursa şehir merkezindeki yüksek bina, AVM ve iş merkezi cephe işlerine eklemli platform kiralama. Engel aşma gerektiren yüksek erişim işleri için hızlı sevkiyat.",
         h1: "Bursa Yüksek Bina ve AVM Cephesi Eklemli Platform Kiralama",
         paragraflar: [
@@ -2040,15 +2040,15 @@ export const siteler: SiteIcerik[] = [
         ],
         anaSite: { ad: "Artı Platform", url: "https://www.artiplatform.com.tr" },
         bolge: "Osmangazi, Nilüfer merkez, Yıldırım, Bursa şehir merkezi, Kestel (çevre ilçe), Görükle, Mudanya, Gemlik",
-        telefon: "+905321728943",
-        telefonGosterim: "0532 172 89 43",
+        telefon: "+905318837416",
+        telefonGosterim: "0531 883 74 16",
         eposta: "kiralama@artiplatform.com.tr",
         uzmanlik: "Bursa şehir merkezinde yüksek bina ve AVM cephesi için eklemli platform kiralama",
     },
     {
         host: "eskisehirplatform.net",
         gaId: "G-PTRRNXPE5M",
-        baslik: "Eskişehir Havacılık ve Savunma Sanayi Platform Kiralama",
+        baslik: "Eskişehir Platform Kiralama | Havacılık ve Savunma",
         aciklama: "Eskişehir'deki havacılık, savunma sanayi ve seramik fabrikalarına platform kiralama. Hangar bakımı ve üretim hattı erişimi için hızlı sevkiyat.",
         h1: "Eskişehir Havacılık ve Savunma Sanayi Platform Kiralama",
         paragraflar: [
@@ -2073,9 +2073,9 @@ export const siteler: SiteIcerik[] = [
     {
         host: "istanbuleklemliplatform.com",
         gaId: "G-HEQJNZ0CX5",
-        baslik: "İstanbul Gökdelen ve Liman Tesisi Eklemli Platform Kiralama",
+        baslik: "İstanbul Eklemli Platform Kiralama | Gökdelen ve Liman",
         aciklama: "İstanbul'daki gökdelen, iş merkezi ve liman tesislerine eklemli platform kiralama. Yüksek erişim ve engel aşma gerektiren cephe işleri için hızlı sevkiyat.",
-        h1: "İstanbul Gökdelen ve Liman Tesisi Eklemli Platform Kiralama",
+        h1: "İstanbul Eklemli Platform Kiralama: Gökdelen ve Liman Tesisleri",
         paragraflar: [
             "İstanbul'daki gökdelen, plaza ve iş merkezi projelerinin dış cephe bakımı, cam temizliği ve tabela montajı gibi yüksek erişim gerektiren işleri için eklemli platform kiralama hizmeti veriyoruz. Çok katlı yapılarda 34-43 metre çalışma yüksekliğine sahip geniş erişimli modelleri değerlendiriyoruz.",
             "İstanbul limanlarındaki vinç ray sistemi ve konteyner sahası bakım işlerinde de eklemli platformun engel aşma özelliği tercih ediliyor. Şehir içi yoğun trafiğe göre gece veya erken saat teslimat seçenekleri sunuyoruz.",
@@ -2236,7 +2236,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "boluplatform.net": {
         yer: "Bolu merkez sanayi sitesi, Gerede Organize Sanayi Bölgesi ve TEM otoyolu Bolu geçişi çevresindeki fabrika ve depo tesisleri",
         isler: "çatı-cephe bakımı, depo içi istifleme, tabela ve aydınlatma bakımı, sanayi tesisi yükleme-boşaltma",
-        rota: "TEM otoyolu Bolu-Gerede bağlantısı üzerinden aynı gün sevkiyat",
+        rota: "TEM otoyolu Bolu-Gerede bağlantısı üzerinden planlı sevkiyat",
         kritik: "Bolu Dağı çevresinde kışın buzlanma ve yoğun sis, sevkiyat saatlerinin sabah erken saatlere kaydırılmasını gerektirir",
         zemin: "sanayi sitesi asfalt/beton saha zemini, Gerede OSB'de düzenli fabrika içi zemin",
         olcu: "8-16 metre çalışma yüksekliği aralığında, standart depo ve fabrika kapı geçiş ölçülerine uygun",
@@ -2281,7 +2281,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "bozuyukmanlift.xyz": {
         yer: "TEM otoyolu Bozüyük çıkışı lojistik depoları ve metal işleme/çelik konstrüksiyon atölyeleri",
         isler: "Yüksek raf sistemi kurulum-bakımı, vinç ray bakımı, çatı aydınlatma ve cephe kaynak işleri",
-        rota: "TEM otoyolu bağlantısı üzerinden Bozüyük dışı taleplere aynı gün sevkiyat",
+        rota: "TEM otoyolu bağlantısı üzerinden Bozüyük dışı taleplere planlı sevkiyat",
         kritik: "Dar depo koridorlarında manevra kabiliyeti, yüksek kapasiteli işlerde teleskopik model gerekliliği",
         zemin: "Depo içi düz beton zemin, atölye içi sanayi betonu",
         olcu: "Dar gövdeli manlift ile raf üstü erişim, teleskopik manlift ile 18-25 metre çalışma yüksekliği",
@@ -2299,8 +2299,8 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "bozuyukplatform.org": {
         yer: "Bozüyük depo, sevkiyat merkezleri ve TIR yükleme rampaları",
         isler: "Palet istifleme, raf çalışması, TIR/konteyner yükleme, depo aydınlatma bakımı",
-        rota: "TEM otoyoluna yakın depo bölgelerine saatlik/günlük kiralama sevkiyatı",
-        kritik: "Sezonluk sevkiyat yoğunluğunda aynı gün filo büyütme ihtiyacı",
+        rota: "TEM otoyoluna yakın depo bölgelerine planlı kiralama sevkiyatı",
+        kritik: "Sezonluk sevkiyat yoğunluğunda filo büyütme ihtiyacı",
         zemin: "Depo betonu, yükleme rampası eğimli zemin",
         olcu: "Forklift ile 3-5 ton kaldırma kapasitesi, makas platformla 10-12 metre erişim",
         makine: "Dizel forklift, elektrikli forklift, makas platform",
@@ -2317,7 +2317,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "canakkaleplatform.tr": {
         yer: "Biga Organize Sanayi Bölgesi ve Çanakkale Limanı çevresi",
         isler: "fabrika çatı-cephe bakımı, depo rafı istifleme, liman antrepo ve rıhtım yüksekte bakım, aydınlatma değişimi, vinç ray kontrolü",
-        rota: "Çanakkale merkez - Biga OSB - liman bölgesi arası aynı gün sevkiyat",
+        rota: "Çanakkale merkez - Biga OSB - liman bölgesi arası planlı sevkiyat",
         kritik: "deniz tuzuna dayanıklı ekipman ve liman güvenlik prosedürüne uygun operatör belgelendirmesi",
         zemin: "fabrika içi düz beton zemin ve liman rıhtımı sert zemin",
         olcu: "18-22 metre erişimli teleskopik ve makas tip platform",
@@ -2371,7 +2371,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "eskisehirmanlift.xyz": {
         yer: "Eskişehir Organize Sanayi Bölgesi fabrikaları",
         isler: "çelik konstrüksiyon kontrolü, vinç ray bakımı, depo raf istifleme, dış cephe aydınlatma değişimi, açık saha depolama bakımı",
-        rota: "Eskişehir merkez - OSB tesisleri arası aynı gün sevkiyat",
+        rota: "Eskişehir merkez - OSB tesisleri arası planlı sevkiyat",
         kritik: "fabrika içi dar koridora uygun manevra kabiliyeti yüksek ekipman, vardiyalı üretime uygun esnek kiralama süresi",
         zemin: "fabrika içi düz beton zemin, açık saha depolama alanı",
         olcu: "16-20 metre erişimli eklemli manlift",
@@ -2380,7 +2380,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "eskisehirplatform.org": {
         yer: "Eskişehir havacılık-savunma sanayi tesisleri ve Sivrihisar bölgesi",
         isler: "hangar çatı bakımı, montaj hattı üstü kontrol, yüksek raf düzenleme, silo ve un fabrikası çatı-depo bakımı",
-        rota: "Eskişehir genel merkez - havacılık sanayi tesisleri - Sivrihisar arası aynı gün sevkiyat",
+        rota: "Eskişehir genel merkez - havacılık sanayi tesisleri - Sivrihisar arası planlı sevkiyat",
         kritik: "tesis güvenlik protokolüne uygun yetkilendirilmiş operatör, merkez yakınlığı sayesinde hızlı yedek ekipman değişimi",
         zemin: "hangar içi düz endüstriyel zemin, un fabrikası silo sahası",
         olcu: "orta-yüksek erişimli teleskopik platform",
@@ -2389,7 +2389,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "afyonplatform.com.tr": {
         yer: "İscehisar mermer ocakları, Ömer ve Gazlıgöl termal otelleri, Afyon merkez süt/kaymak fabrikaları",
         isler: "termal otel cephe ve iç mekan bakımı, mermer atölyesi çelik konstrüksiyon montajı, süt fabrikası depo raf erişimi",
-        rota: "Afyon merkez - İscehisar 25 km, Afyon merkez - Ömer/Gazlıgöl 20 km, aynı gün sevkiyat",
+        rota: "Afyon merkez - İscehisar 25 km, Afyon merkez - Ömer/Gazlıgöl 20 km, planlı sevkiyat",
         kritik: "termal otel açık alan zemin eğimi ve mermer tozu nedeniyle lastik tekerlekli ekipman tercihi",
         zemin: "mermer ocağı taşlı-engebeli zemin, otel bahçesi beton/parke karışık zemin",
         olcu: "12-18 metre çalışma yüksekliği, otel cephesi ve mermer atölye tavanı için yeterli",
@@ -2398,7 +2398,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "ankaraeklemliplatform.com": {
         yer: "OSTİM sanayi sitesi, İvedik OSB ağır sanayi, Sincan OSB otomotiv yan sanayi",
         isler: "dar koridorda dönüşlü erişim, vinç ulaşamayan köşe bakımı, hat üstü aydınlatma montajı",
-        rota: "OSTİM - İvedik 8 km, OSTİM - Sincan OSB 20 km, aynı gün içi çoklu sevkiyat",
+        rota: "OSTİM - İvedik 8 km, OSTİM - Sincan OSB 20 km, birleştirilmiş sevkiyat",
         kritik: "dar sanayi sitesi koridorlarında dönüş açısı gereken eklemli kol tercihi zorunlu",
         zemin: "atölye içi düz beton zemin, dış alan asfalt/parke",
         olcu: "16-22 metre çalışma yüksekliği ve yatay erişim mesafesi, engel aşma kabiliyeti",
@@ -2471,7 +2471,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "ankara-platform.com": {
         yer: "OSTİM ve İvedik OSB sanayi siteleri, Sincan OSB'deki MKE ve TCDD çevresi tesisler, Etimesgut yan sanayi atölyeleri, Başkent OSB'deki yeni fabrika inşaatları",
         isler: "metal işleme atölyesi bakımı, mobilya ve metal doğrama fabrikası çatı-cephe işleri, üretim hattı üstü tesisat montajı, yeni fabrika çelik konstrüksiyon çatı işleri",
-        rota: "OSTİM-İvedik hattından Sincan ve Etimesgut'a, Başkent OSB'ye Ankara çevre yolu üzerinden aynı gün sevkiyat",
+        rota: "OSTİM-İvedik hattından Sincan ve Etimesgut'a, Başkent OSB'ye Ankara çevre yolu üzerinden planlı sevkiyat",
         kritik: "OSTİM ve İvedik'in dar sokak aralarında standart araçlar zor manevra yapıyor, kompakt gövdeli makine tercihi öne çıkıyor",
         zemin: "sanayi sitesi dar sokak asfaltı, OSB'lerde geniş beton fabrika sahası, inşaat halindeki Başkent OSB parsellerinde düzensiz zemin",
         olcu: "sanayi sitesi dar geçişlere uygun kompakt gövde, fabrika sahalarında 10-18 metre çalışma yüksekliği",
@@ -2669,7 +2669,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "manliftkirala.net": {
         yer: "Ankara Sincan-Ostim sanayi bölgesi atölyeleri",
         isler: "üretim hattı üstü bakım, vinç ray kontrolü, çatı işleri",
-        rota: "Sincan-Ostim hattında aynı gün çoklu teslimat rotası",
+        rota: "Sincan-Ostim hattında birleştirilmiş teslimat rotası",
         kritik: "Dar atölye içi geçitlerde kompakt gövde makine gerekli",
         zemin: "Atölye beton zemini, dar iç alan",
         olcu: "10-20 metre çalışma yüksekliği",
@@ -2705,7 +2705,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "manliftkiralama.online": {
         yer: "Kayseri mobilya ve tekstil sanayi tesisleri",
         isler: "üretim hattı ve depo raf bakımı, aydınlatma montajı",
-        rota: "Kayseri OSB'de aynı gün çoklu tesis teslimatı",
+        rota: "Kayseri OSB'de birleştirilmiş tesis teslimatı",
         kritik: "Geniş depolama alanlarında yüksek erişimli makine tercih edilmeli",
         zemin: "Fabrika ve depo beton zemini",
         olcu: "12-22 metre çalışma yüksekliği",
@@ -2732,7 +2732,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "manliftkiralama.xyz": {
         yer: "Adana tekstil fabrikaları, tarım makineleri sanayi, lojistik depolar",
         isler: "üretim hattı bakımı, silo erişimi, depo raf erişimi",
-        rota: "Adana OSB'de aynı gün çoklu tesis teslimatı",
+        rota: "Adana OSB'de birleştirilmiş tesis teslimatı",
         kritik: "Sıcak iklim koşullarına uygun, klimalı kabin seçeneği tercih edilmeli",
         zemin: "Fabrika ve depo beton zemini",
         olcu: "12-22 metre çalışma yüksekliği",
@@ -2915,15 +2915,18 @@ export function hostIcinSite(host: string): SiteIcerik | undefined {
     return siteler.find((s) => s.host === temiz);
 }
 
-// Artı Platform'un iki sabit hattı. Her site tek birini `telefon` alanında
+// Artı Platform'un şube hatları (Eskişehir, İzmir, Bursa). Her site tek birini `telefon` alanında
 // birincil olarak kullanır; bu fonksiyon diğerini ikincil hat olarak döner
 // (yalnızca gerçek Artı Platform siteleri için — haber siteleri, Simya Reklam
 // ve bilgi yayınları (Platform Akademisi) kendi iletişim kanallarını kullanır).
 const ARTI_HAT_A = { telefon: "+905305518961", gosterim: "0530 551 89 61" };
 const ARTI_HAT_B = { telefon: "+905321728943", gosterim: "0532 172 89 43" };
+const ARTI_HAT_BURSA = { telefon: "+905318837416", gosterim: "0531 883 74 16" };
 
 export function ikinciTelefon(site: SiteIcerik): { telefon: string; telefonGosterim: string } | undefined {
     if (site.telefon === ARTI_HAT_A.telefon) return { telefon: ARTI_HAT_B.telefon, telefonGosterim: ARTI_HAT_B.gosterim };
+    // Bursa siteleri Bursa şubesini, ikincil hat olarak genel merkezi gösterir.
+    if (site.telefon === ARTI_HAT_BURSA.telefon) return { telefon: ARTI_HAT_A.telefon, telefonGosterim: ARTI_HAT_A.gosterim };
     if (site.telefon === ARTI_HAT_B.telefon) return { telefon: ARTI_HAT_A.telefon, telefonGosterim: ARTI_HAT_A.gosterim };
     return undefined;
 }
