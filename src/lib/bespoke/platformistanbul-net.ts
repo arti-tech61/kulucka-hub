@@ -895,67 +895,6 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             "Elle yazıldı — 2026-08-12. Mahmutbey'in TEM kavşağı konumu ve lojistik-tekstil ağırlıklı doku kamuya açık bilgidir; yıllık ritim anlaşması, gece bölge planı ve ortak alan koordinasyonu firma pratiğidir.",
     },
 
-    "bolge:dudullu-osb": {
-        h1: "Dudullu OSB'de Platform ve Manlift Kiralama: Sevkiyat ve Rota Planı",
-        giris:
-            "Dudullu, Anadolu yakasının iç kesiminde, Tuzla'daki sanayi-tersane hattından belirli bir mesafede yer alır ve aradaki bağlantı, Tuzla'nın kıyı aksından OSB'nin iç sanayi dokusuna geçişi içerir — bu geçiş, kıyı yoluyla iç yol ağının kesiştiği noktalarda kendine özgü bir trafik davranışı taşır. Bu sayfa, Tuzla'dan Dudullu OSB'ye giden tek bir sevkiyatın rotasının nasıl planlandığını, hangi saatlerin avantajlı olduğunu ve teslim sözünün nasıl korunduğunu anlatır.",
-        maddeler: [
-            {
-                baslik: "Tuzla'dan Dudullu'ya güzergâh seçimi",
-                metin:
-                    "İkisi arasındaki seçim, o günkü trafik yoğunluğuna göre sevkiyat sabahı yapılır — sabit bir 'her zaman bu rota' kuralı yoktur, çünkü iki rotanın da darboğaz noktaları gün içinde yer değiştirebilir.",
-            },
-            {
-                baslik: "OSB'nin vardiya girişleriyle çakışmayan teslim saati",
-                metin:
-                    "Dudullu OSB'nin iç yolları, vardiya giriş-çıkış saatlerinde kendi trafiğini üretir; bu saatlere denk gelen bir teslimat, OSB'nin ana kapısından çıkışta beklemeye girer ve teslim süresi güzergâhtan değil bu son yüz metreden uzar. Sevkiyat planımız bu yüzden vardiya geçiş saatlerini teslim penceresinin dışında tutar — makine ya vardiya başlamadan önce OSB içine girer ya da geçiş yoğunluğu bittikten sonra. Bu ince ayar, Tuzla'dan çıkışın hızlı olmasının OSB kapısında boşa gitmesini önler.",
-            },
-            {
-                baslik: "OSB içi birden fazla tesise tek turda sevkiyat",
-                metin:
-                    "Dudullu OSB'nin planlı iç yol ağı, aynı güne denk gelen birden fazla teslimatın tek turda birleşmesini kolaylaştırır: OSB kapısından bir kez giren araç, farklı parsellerdeki birkaç tesise sırayla uğrayabilir. Bu, kapı önü bekleme ve giriş prosedürünün yalnız bir kez yaşanması anlamına gelir — her tesis için ayrı bir OSB girişi yapılmaz. Aynı hafta içinde OSB'de birden fazla tesisten talep geldiğinde, sevkiyat ekibi bunları otomatik olarak aynı tura yerleştirmeye çalışır.",
-            },
-        ],
-        ekBolumler: [
-            {
-                baslik: "OSB kapısı: rotanın görünmeyen son adımı",
-                paragraflar: [
-                    "Dudullu OSB'ye giden her sevkiyatın gerçek darboğazı çoğu zaman açık yolda değil, OSB'nin kendi giriş kapısındadır — ziyaretçi-araç kaydı, güvenlik kontrolü ve iç yönlendirme, güzergâhın en hızlı geçtiği kısmından sonra ek süre ekleyebilir. Sevkiyat ekibimiz bu son adımı ayrı bir aşama olarak planlar: OSB'ye giriş için gereken bilgiler (araç plakası, sürücü kimliği, varsa tesis onayı) sevkiyat başlamadan önce hazırlanır ki kapıda beklenen süre en aza insin.",
-                    "Bu hazırlık, ilk sevkiyattan sonra hızlanır — OSB'nin kendi kayıt formatı bir kez tanındığında, sonraki teslimatlar için aynı süreç daha az sürtünmeyle işler.",
-                ],
-            },
-        ],
-        sss: [
-            {
-                soru: "Vardiya değişim saatimizde teslimat alırsak sorun olur mu?",
-                cevap:
-                    "Bu saatlerde teslimat almanızı önermeyiz ve teklifimiz zaten bu saatleri dışarıda bırakır — vardiya giriş-çıkış saatlerinde OSB'nin ana kapısı kendi trafiğini üretir ve makineniz güzergâhta değil kapı önünde bekler. Sevkiyat penceresi, vardiya geçişinden önceki veya sonraki sakin dilime yerleştirilir. Vardiya saatlerinizi bildirirseniz, bu dilimler teklifte otomatik olarak dışlanır.",
-            },
-            {
-                soru: "OSB içinde iki ayrı parselimiz var, ikisine de aynı gün mü teslimat yapılır?",
-                cevap:
-                    "Genellikle evet ve bu bizim de tercih ettiğimiz senaryodur — OSB kapısından bir kez giren araç, iki parseli sırayla dolaşabilir ve giriş prosedürü tek seferde yaşanır. İki talebi aynı hafta, mümkünse aynı gün bildirirseniz, sevkiyat ekibi bunları tek tura yerleştirmeye çalışır. Parseller arası mesafe ve sıralama, OSB'nin iç yol haritasına göre planlanır.",
-            },
-            {
-                soru: "OSB'ye giriş için önceden bir kayıt yaptırmamız gerekiyor mu?",
-                cevap:
-                    "Tesisinizin kendi giriş prosedürüne bağlıdır ve bu bilgiyi keşif aşamasında sizden alırız. Araç plakası, sürücü kimlik bilgisi ve varsa tesis onay numarası gibi gerekli veriler sevkiyattan önce hazırlanır ki kapıda ek bekleme çıkmasın. İlk sevkiyattan sonra bu süreç bizim tarafımızda kayıtlı kalır ve sonraki teslimatlarda tekrar sıfırdan sorulmaz.",
-            },
-            {
-                soru: "Tersanede yoğun bir dönem varsa bizim sevkiyatımız gecikir mi?",
-                cevap:
-                    "Böyle bir durumda size gerçekçi bir teslim penceresi verilir ve olası gecikme önceden söylenir — son ana kadar beklenmez. Düzenli talebiniz varsa, aylık ihtiyaç takviminizi önceden paylaşmanız, park planlamasında önceliklenmenizi kolaylaştırır.",
-            },
-            {
-                soru: "Acil bir arıza çıkarsa Tuzla'dan Dudullu'ya ne kadar sürede makine gelir?",
-                cevap:
-                    "Kesin bir rakam vermeyiz çünkü o anki park durumu ve OSB giriş yoğunluğu belirleyicidir, ama Tuzla'nın Anadolu yakası içindeki konumu, İkitelli veya Gebze'den gelecek bir alternatife göre yapısal olarak daha hızlıdır. Talebiniz alındığında önce Tuzla park durumu kontrol edilir ve size net bir varış saati söylenir; bu saat verilirken güzergâh ve OSB kapısı birlikte hesaba katılır, yalnızca yol süresi değil.",
-            },
-        ],
-        kaynak:
-            "Elle yazıldı — 2026-08-13. Dudullu OSB'nin Ümraniye'deki konumu ve Tuzla'nın Anadolu yakası sanayi-tersane hattındaki yeri kamuya açık bilgidir; rota seçimi, vardiya penceresi ve OSB giriş hazırlığı firma pratiğidir.",
-    },
-
     "bolge:arnavutkoy": {
         h1: "Arnavutköy'de Havalimanı Lojistik Aksına Platform Kiralama",
         giris:

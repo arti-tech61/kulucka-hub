@@ -601,7 +601,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "İstanbul'da teslim ve saha kabul süreci",
                     paragraflar: [
                         "Makaslı platform teslimatında saha girişi, kapı genişliği ve zemin taşıma kapasitesi önceden kontrol edilmelidir. İkitelli, Tuzla ve Gebze merkezlerimizden sevk edilen makineler, teslimde seri numarası ve periyodik kontrol belgesiyle birlikte sahaya ulaştırılır.",
-                        "",
                     ],
                 },
             ],
@@ -647,12 +646,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                         "İç mekân ve dış mekân ayrımı da fiyatı etkiler: iç mekân işlerinde akülü model, dış sahada dizel model gerekebilir ve bu ekipman değişimi fiyatı doğrudan değiştirir.",
                     ],
                 },
-                {
-                    baslik: "5. Sigorta, bakım ve ek hizmetler",
-                    paragraflar: [
-                        "",
-                    ],
-                },
             ],
             sss: [
                 { soru: "En ucuz manlift hangisidir?", cevap: "En düşük günlük bedel genellikle kompakt akülü makaslı platformlarda görülür; ancak 'en ucuz' değil 'işe uygun' ekipman seçimi toplam maliyeti daha çok etkiler. Yanlış seçilen ekipman ek nakliye veya yeniden kiralama maliyetine yol açabilir." },
@@ -693,7 +686,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Adım 4 — Teslimat ve belge kontrolü",
                     paragraflar: [
                         "Makine sahaya ulaştığında seri numarası, periyodik kontrol belgesi ve (varsa) operatör belgesi teslim tutanağıyla birlikte kontrol edilir. Kullanım süresince arıza durumunda bildirim ve ikame makine koşulları teklifte belirtilen kapsama göre işletilir.",
-                        "",
                     ],
                 },
             ],
@@ -729,12 +721,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Mevsimsel ve proje bazlı filo desteği",
                     paragraflar: [
                         "Market zincirleri, e-ticaret depoları ve üretim tesisleri yoğun dönemlerde (kampanya, envanter sayımı, sezon geçişi) ek forklift ihtiyacı duyar. Aylık+ filo kontratları bu dönemlerde hem maliyet hem operasyonel süreklilik avantajı sağlar.",
-                    ],
-                },
-                {
-                    baslik: "OSB ve sanayi bölgelerinde teslim",
-                    paragraflar: [
-                        "",
                     ],
                 },
             ],
@@ -777,7 +763,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Saha planlaması",
                     paragraflar: [
                         "Eklemli platformun dönme yarıçapı ve kol açılım mesafesi, saha genişliğine göre önceden kontrol edilmelidir. Dar sokak veya sınırlı saha genişliğinde daha kompakt eklemli modeller önerilebilir.",
-                        "",
                     ],
                 },
             ],
@@ -820,7 +805,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Nakliye ve saha hazırlığı",
                     paragraflar: [
                         "Büyük teleskopik modeller ağır ve uzun gövdeli olduğundan nakliye aracı, saha giriş yüksekliği ve zemin taşıma kapasitesi önceden kontrol edilmelidir.",
-                        "",
                     ],
                 },
             ],
@@ -857,7 +841,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Merdivenle taşınabilme özelliği",
                     paragraflar: [
                         "Bazı örümcek platform modelleri katlanabilir yapısı sayesinde dar geçitlerden veya merdivenden manuel olarak sahaya taşınabilir; bu, bina içi avlu veya çatı katı erişimlerinde önemli bir avantajdır.",
-                        "",
                     ],
                 },
             ],
@@ -894,7 +877,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Erişim ve saha giriş kısıtları",
                     paragraflar: [
                         "İç mekân işlerinde kapı genişliği, tavan yüksekliği ve asansör ölçüleri; dış mekân işlerinde ise saha zemini, eğim ve hava koşulları planlamayı etkiler. Her iki durumda da saha ölçüleri teklif öncesi paylaşılmalıdır.",
-                        "",
                     ],
                 },
             ],
@@ -931,7 +913,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Maliyet ve sorumluluk dengesi",
                     paragraflar: [
                         "Operatörlü kiralamada işçilik bedeli kira tutarına eklenir ancak iş güvenliği ve makine kullanım riski büyük ölçüde hizmet sağlayıcı tarafından yönetilir. Operatörsüz kiralamada birim maliyet düşer ancak belge kontrolü ve saha güvenliği kiracının sorumluluğuna geçer.",
-                        "",
                     ],
                 },
             ],
@@ -962,7 +943,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Tersane sahalarında çalışma izinleri",
                     paragraflar: [
                         "Tersane sahalarında genellikle özel giriş izni ve güvenlik eğitimi şartı bulunur. Operatörlü kiralamalarda bu süreç önceden koordine edilerek sahaya giriş gecikmesi önlenir.",
-                        "",
                     ],
                 },
                 {
@@ -974,7 +954,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "OSB içinde forklift ihtiyacı",
                     paragraflar: [
-                        "Tuzla'daki üretim tesislerinde palet taşıma işi 1,5 ile 3 ton arasındaki forkliftlerle görülür. Rulo sac, kalıp veya blok malzeme taşınacaksa yükün ağırlığıyla birlikte çatal ucundan ağırlık merkezine olan mesafe de verilmelidir; aynı forklift uzun yükte daha az taşır.",
+                        "Tuzla'daki üretim tesislerinde palet taşıma işi 1,5 ile 3 ton arasındaki forkliftlerle görülür. Rulo sac, kalıp veya blok malzeme taşınacaksa yükün ağırlığıyla birlikte çatalın dik yüzünden yükün ağırlık merkezine olan mesafe de verilmelidir; aynı forklift uzun yükte daha az taşır.",
                     ],
                 },
             ],

@@ -529,7 +529,7 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
             {
                 baslik: "Acil müdahalede mesafe riskinin azaltılması",
                 metin:
-                    "Sözleşmesiz bir müşterinin Silivri'de acil bir ihtiyacı doğduğunda, en yakın müsait makinenin nereden geleceği belirsizdir ve bu belirsizlik müdahale süresine doğrudan yansır. Kontratlı bir müşteri için durum farklıdır: sözleşme kurulduğunda bölgeye ayrılan kapasite zaten bölgede veya bölgeye yakın konumdadır, bu yüzden acil bir talepte beklenen süre, sözleşmede yazılı taahhüde göre şekillenir ve İkitelli'den her seferinde yeni bir sevkiyat planlanmasını beklemez. Mesafenin süre taahhüdünü zorlaştırdığı doğrudur; ama bu zorluk, kapasiteyi bölgeye önceden yaklaştırarak yönetilebilir hâle getirilir.",
+                    "Sözleşmesiz bir müşterinin Silivri'de acil bir ihtiyacı doğduğunda, en yakın müsait makinenin nereden geleceği belirsizdir ve bu belirsizlik müdahale süresine doğrudan yansır. Kontratlı bir müşteri için durum farklıdır: sözleşme kurulduğunda bölgeye ayrılan kapasite zaten bölgede veya bölgeye yakın konumdadır, bu yüzden acil bir talepte beklenen süre sözleşmede yazılı taahhüde göre şekillenir ve her seferinde yeni bir sevkiyat planlanmasını beklemez. Mesafenin süre taahhüdünü zorlaştırdığı doğrudur; ama bu zorluk, kapasiteyi bölgeye önceden yaklaştırarak yönetilebilir hâle getirilir.",
             },
             {
                 baslik: "Dönem içi kullanım artışında nakliye avantajının büyümesi",
@@ -583,7 +583,7 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
             {
                 soru: "Acil bir arıza veya ek ihtiyaç çıkarsa Silivri'ye ne kadar sürede ulaşırsınız?",
                 cevap:
-                    "Sözleşmesiz bir talepte bu süre, İkitelli'den yeni bir sevkiyat planlanmasına bağlı olduğu için belirsizlik taşır. Kontratlı bir müşteri için durum farklıdır: sözleşme kurulduğunda bölgeye ayrılan kapasite zaten bölgede veya bölgeye yakın bir noktada konumlandırılmıştır, bu yüzden acil bir talepte beklenen süre sözleşmede yazılı taahhüde göre şekillenir ve merkezden yeni bir sevkiyat beklemek zorunda kalmazsınız. Mesafenin süre taahhüdünü zorlaştırdığını gizlemiyoruz; bu zorluğu kapasiteyi önceden bölgeye yaklaştırarak yönetiyoruz ve taahhüt ettiğimiz süreyi buna göre belirliyoruz.",
+                    "Sözleşmesiz bir talepte bu süre, Bursa şubemizden yeni bir sevkiyat planlanmasına bağlı olduğu için belirsizlik taşır. Kontratlı bir müşteri için durum farklıdır: sözleşme kurulduğunda bölgeye ayrılan kapasite zaten bölgede veya bölgeye yakın bir noktada konumlandırılmıştır, bu yüzden acil bir talepte beklenen süre sözleşmede yazılı taahhüde göre şekillenir ve merkezden yeni bir sevkiyat beklemek zorunda kalmazsınız. Mesafenin süre taahhüdünü zorlaştırdığını gizlemiyoruz; bu zorluğu kapasiteyi önceden bölgeye yaklaştırarak yönetiyoruz ve taahhüt ettiğimiz süreyi buna göre belirliyoruz.",
             },
             {
                 soru: "Yılda sadece iki-üç kez ihtiyacımız oluyor, yine de kontrat mantıklı mı?",

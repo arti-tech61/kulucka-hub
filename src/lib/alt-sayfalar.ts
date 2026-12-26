@@ -4105,7 +4105,7 @@ export const altSayfalar: Record<string, AltSayfa[]> = {
         },
         {
             slug: "gebze-platform-kiralama",
-            baslik: "Gebze Platform Kiralama — GOSB ve TOSB Hattına Tuzla'dan Sevkiyat",
+            baslik: "Gebze Platform Kiralama — GOSB ve TOSB Sahaları İçin",
             aciklama: "Gebze, GOSB ve TOSB bölgesine eklemli platform ve manlift kiralama: otomotiv ve ağır sanayi tesislerinde saha prosedürü, Dilovası hattı sevkiyat planı.",
             h1: "Gebze Platform Kiralama",
             paragraflar: [
