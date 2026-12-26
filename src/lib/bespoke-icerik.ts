@@ -74,11 +74,7 @@ import { BALIKESIRPLATFORM_ORG } from "./bespoke/balikesirplatform-org";
 import { AMASYAPLATFORM_COM } from "./bespoke/amasyaplatform-com";
 import { ISTANBULPLATFORMS_COM } from "./bespoke/istanbulplatforms-com";
 import { MANLIFTKIRALA_NET } from "./bespoke/manliftkirala-net";
-import { MANLIFTKIRALAMA_SITE } from "./bespoke/manliftkiralama-site";
-import { MANLIFTKIRALA_STORE } from "./bespoke/manliftkirala-store";
-import { MANLIFTKIRALAMA_ONLINE } from "./bespoke/manliftkiralama-online";
 import { IZMIR_FORKLIFT_COM } from "./bespoke/izmir-forklift-com";
-import { MANLIFTKIRALA_XYZ } from "./bespoke/manliftkirala-xyz";
 import { MANLIFTKIRALAMA_ORG_TR } from "./bespoke/manliftkiralama-org-tr";
 import { BOZUYUKMANLIFT_NET } from "./bespoke/bozuyukmanlift-net";
 import { BOZUYUKMANLIFT_XYZ } from "./bespoke/bozuyukmanlift-xyz";
@@ -236,11 +232,7 @@ export const BESPOKE: Record<string, Record<string, BespokeIcerik>> = {
     "amasyaplatform.com": AMASYAPLATFORM_COM,
     "istanbulplatforms.com": ISTANBULPLATFORMS_COM,
     "manliftkirala.net": MANLIFTKIRALA_NET,
-    "manliftkiralama.site": MANLIFTKIRALAMA_SITE,
-    "manliftkirala.store": MANLIFTKIRALA_STORE,
-    "manliftkiralama.online": MANLIFTKIRALAMA_ONLINE,
     "izmir-forklift.com": IZMIR_FORKLIFT_COM,
-    "manliftkirala.xyz": MANLIFTKIRALA_XYZ,
     "manliftkiralama.org.tr": MANLIFTKIRALAMA_ORG_TR,
     "bozuyukmanlift.net": BOZUYUKMANLIFT_NET,
     "bozuyukmanlift.xyz": BOZUYUKMANLIFT_XYZ,
