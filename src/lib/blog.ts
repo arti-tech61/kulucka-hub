@@ -91,7 +91,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "Kapasite ve yükseklik aralığı",
                     paragraflar: [
-                        "İstanbul filomuzda 8m'den 14m'ye kadar elektrikli makaslı platform seçenekleri bulunur. 8m sınıfı iç mekân tavan ve tesisat işleri, 12-14m sınıfı ise depo rafı üstü ve yüksek tavanlı endüstriyel hacimler için tercih edilir. Sepet kapasitesi genelde 2 kişi + malzeme (300-450 kg) aralığındadır — tam teknik föy için park sayfamızdaki model kartlarına bakabilirsiniz.",
+                        "İstanbul'a sevk ettiğimiz filoda 8m'den 14m'ye kadar elektrikli makaslı platform seçenekleri bulunur. 8m sınıfı iç mekân tavan ve tesisat işleri, 12-14m sınıfı ise depo rafı üstü ve yüksek tavanlı endüstriyel hacimler için tercih edilir. Sepet kapasitesi genelde 2 kişi + malzeme (300-450 kg) aralığındadır — tam teknik föy için park sayfamızdaki model kartlarına bakabilirsiniz.",
                     ],
                 },
                 {
@@ -157,7 +157,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 },
             ],
             sss: [
-                { soru: "Eklemli platform kaç metreye kadar çıkar?", cevap: "İstanbul filomuzda 15m ve 26m sınıfı modeller bulunur; proje ihtiyacına göre daha yüksek kapasiteli modeller için saha mühendisimizle görüşebilirsiniz." },
+                { soru: "Eklemli platform kaç metreye kadar çıkar?", cevap: "İstanbul'a sevk ettiğimiz filoda 15m ve 26m sınıfı modeller bulunur; proje ihtiyacına göre daha yüksek kapasiteli modeller için saha mühendisimizle görüşebilirsiniz." },
                 { soru: "Eklemli platform dar sahaya girer mi?", cevap: "15m sınıfı kompakt modeller dar sahalara uygun tasarlanmıştır; 26m sınıfı modeller ise daha geniş dönüş alanı gerektirir. Saha ölçülerini teklif talebinde belirtmeniz önerilir." },
                 { soru: "Rüzgârlı havada eklemli platform kullanılabilir mi?", cevap: "Üreticinin belirlediği maksimum rüzgâr hızı sınırı içinde kullanılabilir; sahil ve yüksek kat işlerinde bu sınır saha planında dikkate alınır ve gerekirse çalışma ertelenir." },
                 { soru: "Eklemli platform ile kaç metre yatay erişim sağlanır?", cevap: "Modele göre değişir; 26m sınıfı modellerde yatay erişim genelde 15-20m aralığındadır. Kesin ölçü için model bazlı teknik föy paylaşılır." },
@@ -252,7 +252,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             slug: "istanbul-forklift-kiralama",
             kategori: "Forklift",
             baslik: "İstanbul Forklift Kiralama",
-            ozet: "Depo ve üretim hattı operasyonlarında doğru forklift seçimi kapasiteden çok enerji tipi ve zemin koşuluna bağlıdır. İstanbul filomuzdaki elektrikli ve dizel seçenekler bu sayfada.",
+            ozet: "Depo ve üretim hattı operasyonlarında doğru forklift seçimi kapasiteden çok enerji tipi ve zemin koşuluna bağlıdır. İstanbul'a sevk ettiğimiz elektrikli ve dizel seçenekler bu sayfada.",
             gorsel: "/media/isler/is-4.jpg",
             gorselAlt: "İstanbul Forklift Kiralama — Artı Platform saha çalışması",
             tarih: "2026-08-01",
@@ -329,7 +329,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             sss: [
                 { soru: "Telehandler ile forklift arasındaki fark nedir?", cevap: "Forklift sadece dikey kaldırır; telehandler teleskopik kolu sayesinde hem dikey hem yatay (öne doğru) erişim sağlar, bu yüzden engel arkasındaki veya yüksekteki noktalara ulaşabilir." },
                 { soru: "Telehandler ile personel yükseltilebilir mi?", cevap: "Sepet bağlantısı takıldığında ve gerekli sertifikasyon sağlandığında mümkündür; standart çatal konfigürasyonunda personel taşınmaz." },
-                { soru: "En büyük kapasiteli telehandler kaç ton?", cevap: "İstanbul filomuzda 21 tona kadar kapasiteli modeller bulunur; daha yüksek kapasite ihtiyacı için saha mühendisimizle görüşebilirsiniz." },
+                { soru: "En büyük kapasiteli telehandler kaç ton?", cevap: "İstanbul'a sevk ettiğimiz filoda 21 tona kadar kapasiteli modeller bulunur; daha yüksek kapasite ihtiyacı için saha mühendisimizle görüşebilirsiniz." },
                 { soru: "Telehandler operatörü ayrı sertifika gerektirir mi?", cevap: "Evet, teleskopik yükleyici operatörlüğü ayrı bir yetkinlik belgesi gerektirir; operatörlü teslimde bu belge tedarikçi tarafından karşılanır." },
             ],
         },
@@ -1618,7 +1618,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "Artı Platform Avantajları",
                     paragraflar: [
-                        "Tuzla, İkitelli ve Gebze bölgelerindeki geniş filomuzla, nakliye maliyetlerini minimize ediyoruz. Böylece operasyonunuz asla durmaz.",
+                        "Tuzla, İkitelli ve Gebze'ye makineleri Bursa şubemizden sevk ediyoruz. Aylık ve yıllık kiralamada nakliye bedeli döneme yayıldığı için toplam içindeki payı azalır.",
                     ],
                 },
             ],
