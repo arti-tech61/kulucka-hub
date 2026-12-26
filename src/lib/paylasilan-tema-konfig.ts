@@ -50,11 +50,6 @@ export const paylasilanTemaKonfigleri: Record<string, PaylasilanTemaConfig> = {
         logoUrl: "/media/logolar/15.png",
         renkler: { primary: "#0a1525", primaryLight: "#16233a", accent: "#cc501a", accentHover: "#ad4315", accentFg: "#ffffff", bg: "#ffffff", fg: "#0a1525", muted: "#6b7280", elevated: "#f3f4f6", border: "#e5e7eb" },
     },
-    "manliftkirala.online": {
-        markaAdi: "Bursa Manlift Kirala",
-        logoUrl: "/media/logolar/17.png",
-        renkler: { primary: "#0a1525", primaryLight: "#16233a", accent: "#516df3", accentHover: "#3a54e0", accentFg: "#ffffff", bg: "#ffffff", fg: "#0a1525", muted: "#6b7280", elevated: "#f3f4f6", border: "#e5e7eb" },
-    },
     "manliftkirala.store": {
         markaAdi: "Konya Manlift Kirala",
         logoUrl: "/media/logolar/20.png",
@@ -79,11 +74,6 @@ export const paylasilanTemaKonfigleri: Record<string, PaylasilanTemaConfig> = {
         markaAdi: "Samsun Manlift Kiralama",
         logoUrl: "/media/logolar/8.png",
         renkler: { primary: "#0a1525", primaryLight: "#16233a", accent: "#3c5f98", accentHover: "#31507f", accentFg: "#ffffff", bg: "#ffffff", fg: "#0a1525", muted: "#6b7280", elevated: "#f3f4f6", border: "#e5e7eb" },
-    },
-    "manliftkiralama.xyz": {
-        markaAdi: "Adana Manlift Kiralama",
-        logoUrl: "/media/logolar/10.png",
-        renkler: { primary: "#0a1525", primaryLight: "#16233a", accent: "#cd1bd2", accentHover: "#ac16b0", accentFg: "#ffffff", bg: "#ffffff", fg: "#0a1525", muted: "#6b7280", elevated: "#f3f4f6", border: "#e5e7eb" },
     },
     // Aşağıdaki 10 domain eski 3. parti hosting'den (İsimtescil paylaşımlı hosting)
     // kuluçka-hub'a taşındı — bkz. siteler.ts'teki aynı bloktaki not.
