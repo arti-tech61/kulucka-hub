@@ -74,13 +74,11 @@
 | 37 | 3 | 10.9 | `bursaeklemliplatform.net` | Bursa | Osmangazi | 5 ilçe / 0 OSB | Bursa şehir merkezinde yüksek bina ve AVM cephesi için eklemli platfor |
 | 38 | 3 | 10.7 | `afyonplatform.com.tr` | Afyonkarahisar | Afyonkarahisar merkez | 10 ilçe / 3 OSB | Termal otel bakımı, mermer ocağı ve mermer fabrikası yüksekte çalışma  |
 | 39 | 3 | 10.5 | `muglaplatform.com.tr` | Muğla | Muğla | 8 ilçe / 3 OSB | Bodrum-Marmaris otel ve turizm tesisleri platform kiralama |
-| 40 | 3 | 10.1 | `manliftkirala.store` | Konya | Selçuklu | 6 ilçe / 2 OSB | Konya Selçuklu-Karatay sanayi bölgesinde tarım makineleri ve gıda sana |
 | 41 | 3 | 10.0 | `canakkaleplatform.tr` | Çanakkale | Çanakkale | 8 ilçe / 3 OSB | Biga OSB fabrika bakımı ve liman lojistiği için sepetli platform kiral |
 | 42 | 3 | 10.0 | `usakplatform.com` | Uşak | Uşak merkez | 8 ilçe / 4 OSB | Halı, tekstil ve deri sanayi fabrikalarında yüksekte çalışma ekipmanı |
 | 43 | 3 | 9.9 | `eskisehirmanlift.xyz` | Eskişehir | Eskişehir | 7 ilçe / 3 OSB | Eskişehir OSB sanayi tesisleri için manlift kiralama |
 | 44 | 3 | 9.9 | `eskisehirplatform.net` | Eskişehir | Eskişehir OSB | 5 ilçe / 2 OSB | Eskişehir havacılık, savunma ve seramik sanayinde platform kiralama |
 | 45 | 3 | 9.8 | `plusplatform.com.tr` | Eskişehir | Odunpazarı | 6 ilçe / 1 OSB | THJZ akülü makaslı platform satışı ve kiralaması |
-| 46 | 3 | 9.6 | `manliftkiralama.online` | Kayseri | Kayseri OSB | 6 ilçe / 2 OSB | Kayseri mobilya ve tekstil sanayinde manlift kiralama |
 | 47 | 3 | 9.4 | `eskisehirplatform.org` | Eskişehir | Eskişehir | 7 ilçe / 2 OSB | Eskişehir havacılık-savunma sanayi ve Sivrihisar bölgesi platform kira |
 | 48 | 3 | 9.3 | `afyonmanliftkiralama.net` | Afyonkarahisar | Afyonkarahisar OSB | 6 ilçe / 3 OSB | Afyon OSB fabrika ve lojistik depoları için manlift kiralama |
 | 50 | 3 | 9.1 | `bozuyukmanlift.com` | Bilecik | Bozüyük OSB ve Seramik Sanayi Bölgesi | 7 ilçe / 4 OSB | Seramik fabrikalarında çatı ve yüksek bakım işlerine özel eklemli manl |
@@ -88,7 +86,6 @@
 | 52 | 3 | 9.1 | `bozuyukplatform.net.tr` | Bilecik | Bozüyük Organize Sanayi Bölgesi | 7 ilçe / 4 OSB | Bozüyük OSB'deki tüm sektörlere genel platform kiralama ve bakım deste |
 | 53 | 3 | 9.1 | `canakkaleplatform.com` | Çanakkale | Çanakkale | 7 ilçe / 2 OSB | enerji, liman, metal ve seramik sahaları |
 | 54 | 3 | 9.1 | `afyonmanlift.com` | Afyonkarahisar | Emirdağ | 7 ilçe / 2 OSB | Afyon Emirdağ-Sinanpaşa hattında tarım sanayi ve gıda tesisleri için m |
-| 55 | 3 | 9.1 | `manliftkirala.xyz` | Denizli | Denizli OSB | 6 ilçe / 2 OSB | Denizli tekstil ve mermer sanayinde manlift kiralama |
 | 56 | 3 | 9.0 | `bilecikplatform.com.tr` | Bilecik | Bilecik merkez | 8 ilçe / 3 OSB | Osmaneli OSB depo/lojistik ve Söğüt orman ürünleri sanayi bakım ekipma |
 | 57 | 3 | 8.9 | `muglaplatform.xyz` | Muğla | Muğla | 7 ilçe / 3 OSB | Milas-Yatağan maden ve enerji tesisleri platform kiralama |
 | 58 | 3 | 8.8 | `boluplatform.net` | Bolu | Bolu Merkez | 9 ilçe / 2 OSB | TEM otoyol hattı sanayi tesislerine hızlı platform ve vinç sevkiyatı |
@@ -99,7 +96,6 @@
 | 63 | 4 | 8.6 | `bilecikplatform.com` | Bilecik | Bilecik | 7 ilçe / 3 OSB | seramik, metal işleme ve depo projeleri |
 | 64 | 4 | 8.5 | `boluplatform.com.tr` | Bolu | Abant | 8 ilçe / 2 OSB | Turizm tesisleri için sezonluk çatı ve cephe bakım platformu kiralama |
 | 65 | 4 | 8.5 | `boluplatform.com` | Bolu | Bolu | 8 ilçe / 2 OSB | orman ürünleri, TEM otoyol tesisleri, turizm işletmeleri (Abant, Karta |
-| 66 | 4 | 8.3 | `manliftkiralama.site` | Samsun | Samsun liman bölgesi | 5 ilçe / 2 OSB | Samsun liman ve gıda sanayinde manlift kiralama |
 | 67 | 4 | 8.1 | `balikesirplatform.org` | Balıkesir | Susurluk | 6 ilçe / 1 OSB | Balıkesir Susurluk-Gönen gıda ve zeytinyağı sanayinde platform kiralam |
 | 68 | 4 | 8.0 | `afyonplatform.net` | Afyonkarahisar | Afyonkarahisar merkez | 5 ilçe / 1 OSB | Afyon şehir merkezinde inşaat ve bina cephesi işleri için platform kir |
 | 69 | 4 | 8.0 | `afyonplatformkiralama.com` | Afyonkarahisar | Afyonkarahisar merkez | 5 ilçe / 1 OSB | Afyon enerji tesisleri ve tarım sanayi için platform kiralama |
@@ -157,12 +153,8 @@
 | `platformakademisi.com` | **1/1** | 0 | 0 | ✅ TAMAM — operatör eğitim akademisi |
 | `bozuyukplatform.com.tr` | **6/6** | 0 | 0 | ✅ TAMAM — üç sektörlü arıza müdahalesi |
 | `manliftkiralama.org.tr` | **5/5** | 0 | 0 | ✅ TAMAM — Gaziantep halı-gıda sanayisi (ilk Gaziantep) |
-| `manliftkirala.xyz` | **6/6** | 0 | 0 | ✅ TAMAM — Denizli vardiya/iş gücü planlaması |
 | `izmir-forklift.com` | **6/6** | 0 | 0 | ✅ TAMAM — liman/hava kargo elleçlemesi |
 | `manliftkirala.net` | **6/6** | 0 | 0 | ✅ TAMAM — Ankara atölye bakım rutini |
-| `manliftkiralama.site` | **5/5** | 0 | 0 | ✅ TAMAM — Samsun liman/nem-yağış (ilk Samsun) |
-| `manliftkirala.store` | **6/6** | 0 | 0 | ✅ TAMAM — Konya imalatçı ateylesi |
-| `manliftkiralama.online` | **6/6** | 0 | 0 | ✅ TAMAM — Kayseri mobilya-tekstil (ilk Kayseri) |
 | `muglaplatform.xyz` | **7/7** | 0 | 0 | ✅ TAMAM — maden-enerji (Yatağan/Milas) |
 | `eskisehirmanlift.xyz` | **7/7** | 0 | 0 | ✅ TAMAM — ilk kiralama rehberi |
 | `eskisehirplatformkiralama.net` | **8/8** | 0 | 0 | ✅ TAMAM — kent içi iç mekân |

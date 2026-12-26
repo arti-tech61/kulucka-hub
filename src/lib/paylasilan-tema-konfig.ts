@@ -50,30 +50,10 @@ export const paylasilanTemaKonfigleri: Record<string, PaylasilanTemaConfig> = {
         logoUrl: "/media/logolar/15.png",
         renkler: { primary: "#0a1525", primaryLight: "#16233a", accent: "#cc501a", accentHover: "#ad4315", accentFg: "#ffffff", bg: "#ffffff", fg: "#0a1525", muted: "#6b7280", elevated: "#f3f4f6", border: "#e5e7eb" },
     },
-    "manliftkirala.store": {
-        markaAdi: "Konya Manlift Kirala",
-        logoUrl: "/media/logolar/20.png",
-        renkler: { primary: "#0a1525", primaryLight: "#16233a", accent: "#c3a100", accentHover: "#a68800", accentFg: "#0a1525", bg: "#ffffff", fg: "#0a1525", muted: "#6b7280", elevated: "#f3f4f6", border: "#e5e7eb" },
-    },
-    "manliftkirala.xyz": {
-        markaAdi: "Denizli Manlift Kirala",
-        logoUrl: "/media/logolar/4.png",
-        renkler: { primary: "#0a1525", primaryLight: "#16233a", accent: "#81bf04", accentHover: "#6ca303", accentFg: "#0a1525", bg: "#ffffff", fg: "#0a1525", muted: "#6b7280", elevated: "#f3f4f6", border: "#e5e7eb" },
-    },
-    "manliftkiralama.online": {
-        markaAdi: "Kayseri Manlift Kiralama",
-        logoUrl: "/media/logolar/3.png",
-        renkler: { primary: "#0a1525", primaryLight: "#16233a", accent: "#9d5525", accentHover: "#84461e", accentFg: "#ffffff", bg: "#ffffff", fg: "#0a1525", muted: "#6b7280", elevated: "#f3f4f6", border: "#e5e7eb" },
-    },
     "manliftkiralama.org.tr": {
         markaAdi: "Gaziantep Manlift Kiralama",
         logoUrl: "/media/logolar/5.png",
         renkler: { primary: "#0a1525", primaryLight: "#16233a", accent: "#00a9b0", accentHover: "#008d93", accentFg: "#ffffff", bg: "#ffffff", fg: "#0a1525", muted: "#6b7280", elevated: "#f3f4f6", border: "#e5e7eb" },
-    },
-    "manliftkiralama.site": {
-        markaAdi: "Samsun Manlift Kiralama",
-        logoUrl: "/media/logolar/8.png",
-        renkler: { primary: "#0a1525", primaryLight: "#16233a", accent: "#3c5f98", accentHover: "#31507f", accentFg: "#ffffff", bg: "#ffffff", fg: "#0a1525", muted: "#6b7280", elevated: "#f3f4f6", border: "#e5e7eb" },
     },
     // Aşağıdaki 10 domain eski 3. parti hosting'den (İsimtescil paylaşımlı hosting)
     // kuluçka-hub'a taşındı — bkz. siteler.ts'teki aynı bloktaki not.
