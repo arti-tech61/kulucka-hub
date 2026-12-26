@@ -2741,7 +2741,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "istanbuldaplatform.com": {
         yer: "İkitelli OSB üretim tesisleri, Mahmutbey lojistik depoları, Başakşehir ticari yapılar",
         isler: "maliyet hesaplama destekli kiralama, plafon/raf bakımı, kurumsal proje desteği",
-        rota: "İkitelli hub'dan Başakşehir-Esenler-Bağcılar-Mahmutbey hattına sevkiyat",
+        rota: "Bursa şubesinden Başakşehir-Esenler-Bağcılar-Mahmutbey hattına planlı sevkiyat",
         kritik: "Kurumsal projelerde saha bilgisine dayalı maliyet hesaplaması önceden yapılmalı",
         zemin: "OSB üretim tesisi zemini, lojistik depo zemini",
         olcu: "6-28 metre çalışma yüksekliği (manlift), 1.5-18 ton (forklift)",
@@ -2759,7 +2759,7 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "istanbulplatformkiralama.net": {
         yer: "Tuzla tersane kümesi, Tuzla OSB, Aydınlı endüstri bölgesi",
         isler: "tersane bakım/kaynak/montaj operasyonları, güvenlik kontrollü saha girişi",
-        rota: "Tuzla hub'dan Kadıköy-Üsküdar-Maltepe-Pendik-Kartal hattına sevkiyat",
+        rota: "Bursa şubesinden Kadıköy-Üsküdar-Maltepe-Pendik-Kartal hattına planlı sevkiyat",
         kritik: "Tersane sahalarında tuzlu hava koşuluna dayanıklı makine ve güvenlik kaydı gerekli",
         zemin: "Tersane sahası, OSB üretim zemini",
         olcu: "6-28 metre çalışma yüksekliği, tersane işlerine uygun kompakt sınıflar",
@@ -2768,16 +2768,16 @@ const ticariSeoProfilleri: Record<string, TicariSeoProfili> = {
     "istanbul-platform.com": {
         yer: "İkitelli-Esenyurt-Başakşehir-Hadımköy (Avrupa), Tuzla-Gebze-Pendik-Kartal (Anadolu)",
         isler: "fiyat şeffaflığı odaklı kiralama, bölgesel depo forklift, mobil/hiyap vinç",
-        rota: "3 şubeden (İkitelli, Tuzla, Gebze) bölgeye en yakın sevkiyat",
+        rota: "Bursa şubesinden iki yakaya adres bazında planlı sevkiyat",
         kritik: "Teklifte makine/nakliye/operatör/sigorta kalemleri ayrı ayrı yazılı olmalı",
         zemin: "Şehir içi ve OSB karışık zemin",
         olcu: "8-22 metre çalışma yüksekliği (makaslı platform)",
         makine: "Manlift, Forklift veya Vinç",
     },
     "platformistanbul.net": {
-        yer: "İkitelli OSB (Avrupa Yakası hub), Tuzla tersane/OSB (Anadolu Yakası hub), Gebze GOSB/TOSB (Doğu Marmara hub)",
+        yer: "İkitelli OSB (Avrupa Yakası), Tuzla tersane/OSB (Anadolu Yakası), Gebze GOSB/TOSB (Doğu Marmara)",
         isler: "manlift/platform/forklift/telehandler kiralama, tersane ve otomotiv sanayi saha desteği",
-        rota: "Talebe göre bölgeye en yakın hub'dan (İkitelli/Tuzla/Gebze) sevkiyat",
+        rota: "Bursa şubesinden İkitelli, Tuzla ve Gebze sanayi hatlarına planlı sevkiyat",
         kritik: "Tersane ve OSB sahalarında güvenlik kontrollü giriş prosedürü önceden netleştirilmeli",
         zemin: "Tersane sahası, OSB üretim tesisi, açık şantiye zemini",
         olcu: "6-28 metre çalışma yüksekliği (manlift), 1.5-18 ton (forklift), 4-21 ton (telehandler)",

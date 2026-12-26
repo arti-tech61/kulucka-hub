@@ -521,7 +521,7 @@ export const ISTANBULPLATFORMKIRALAMA_NET: Record<string, BespokeIcerik> = {
     "bolge:maltepe": {
         h1: "Maltepe'de Platform ve Manlift Kiralama",
         giris:
-            "Maltepe, Anadolu yakasının kent ağırlıklı ilçelerindendir ama sanayi hafızası silinmiş değildir: iç kesimlerde küçük sanayi siteleri ve servis-bakım işletmeleri çalışmayı sürdürür, sahil ise dolgu alanıyla İstanbul'un en geniş kamusal etkinlik sahalarından birine dönüşmüştür. E-5 ve sahil yolu arasında sıkışan yoğun konut dokusu, ekipman talebinin ana kaynağıdır: yaşlanan bina stoğunun cephe ve çatı ihtiyaçları, site yönetimlerinin dönemsel bakım kalemleri, cadde esnafının tabela ve vitrin işleri. Tersane merkezli iş ağımız içinde Maltepe, kent hizmet halkasının ilçesidir — Tuzla'daki ağır sanayi parkının kompakt ve akülü ucunu bu tür kent işleri çalıştırır ve iki ucun aynı elden yönetilmesi, makine doluluğunu her iki taraf için de ekonomik kılar. Bu sayfada Maltepe'nin üç iş alanını ayrı ayrı ele alıyoruz: konut dokusu, küçük sanayi ve sahil etkinlik alanı.",
+            "Maltepe, Anadolu yakasının kent ağırlıklı ilçelerindendir ama sanayi hafızası silinmiş değildir: iç kesimlerde küçük sanayi siteleri ve servis-bakım işletmeleri çalışmayı sürdürür, sahil ise dolgu alanıyla İstanbul'un en geniş kamusal etkinlik sahalarından birine dönüşmüştür. E-5 ve sahil yolu arasında sıkışan yoğun konut dokusu, ekipman talebinin ana kaynağıdır: yaşlanan bina stoğunun cephe ve çatı ihtiyaçları, site yönetimlerinin dönemsel bakım kalemleri, cadde esnafının tabela ve vitrin işleri. Bu sayfada Maltepe'nin üç iş alanını ayrı ayrı ele alıyoruz: konut dokusu, küçük sanayi ve sahil etkinlik alanı.",
         maddeler: [
             {
                 baslik: "Yaşlanan bina stoğunda cephe güvenliği",
@@ -1013,13 +1013,8 @@ export const ISTANBULPLATFORMKIRALAMA_NET: Record<string, BespokeIcerik> = {
     "bolge:sancaktepe": {
         h1: "Sancaktepe'de Manlift ve Forklift Kiralama",
         giris:
-            "Sancaktepe, Anadolu yakasının son yirmi yılda hızla büyüyen ilçelerinden biri; toplu konut projeleri, yeni açılan sanayi parselleri ve genişleyen yol ağı bir arada ilerliyor. Bu büyüme, ekipman kiralama açısından tek tip bir talep üretmiyor — bir hafta bir inşaat sahasının çelik konstrüksiyon montajı, ertesi hafta yeni açılan bir imalathanenin çatı işi, sonrasında bir toplu konut sitesinin cephe bakımı gelebiliyor. Tuzla'daki tersane ve OSB hub'ımıza kısa mesafede olan Sancaktepe, bu çeşitliliğe hızlı cevap verebildiğimiz bölgelerden biri. Bu sayfa, hub'dan Sancaktepe'ye sevkiyat mantığını ve büyüyen bir ilçede saha disiplininin nasıl kurulduğunu anlatır.",
+            "Sancaktepe, Anadolu yakasının son yirmi yılda hızla büyüyen ilçelerinden biri; toplu konut projeleri, yeni açılan sanayi parselleri ve genişleyen yol ağı bir arada ilerliyor. Bu büyüme, ekipman kiralama açısından tek tip bir talep üretmiyor — bir hafta bir inşaat sahasının çelik konstrüksiyon montajı, ertesi hafta yeni açılan bir imalathanenin çatı işi, sonrasında bir toplu konut sitesinin cephe bakımı gelebiliyor.",
         maddeler: [
-            {
-                baslik: "Tuzla hub'ından Sancaktepe'ye sevkiyat rotası",
-                metin:
-                    "Sancaktepe'ye giden sevkiyat, Tuzla'daki merkez parkımızdan TEM bağlantılı güzergahla ilerler ve bu rota günün saatine göre önemli ölçüde değişir. Sabah erken ve öğleden sonra geç saatlerdeki sevkiyatları önceliklendiririz çünkü trafik yoğunluğu, özellikle konut yoğun aksların kesiştiği noktalarda, teslim süresini iki katına çıkarabilir. Planlı bir sevkiyat, gecikmeli bir sevkiyattan hem daha ucuz hem daha öngörülebilirdir.",
-            },
             {
                 baslik: "Yeni açılan sanayi parsellerinde ilk giriş",
                 metin:
@@ -1061,7 +1056,6 @@ export const ISTANBULPLATFORMKIRALAMA_NET: Record<string, BespokeIcerik> = {
                 baslik: "Büyüyen ilçede rezervasyon zamanlaması",
                 paragraflar: [
                     "Hızlı büyüyen bir ilçede talep dalgalı ilerler — bir ay yeni açılan üç sanayi parseli birden makine ister, ertesi ay talep sakinleşir. Bu dalgalanmayı yönetmenin yolu erken bildirimdir: proje takviminiz netleştiği anda bize haber vermeniz, yoğun haftalarda makinenizin ayrılmasını sağlar. Son anda gelen talep, yoğun bir haftaya denk gelirse birkaç günlük bekleme yaşanabilir.",
-                    "Tuzla hub'ından kısa mesafede olmamız bu dalgalanmanın etkisini azaltır — park dolu olsa bile hub'daki dönüşüm hızı, Sancaktepe'ye günü birlik ek makine kaydırmayı mümkün kılar. Bu esneklik, ilçenin kendine özgü büyüme temposuna uyum sağlamamızın temel nedenidir.",
                 ],
             },
             {
@@ -1101,17 +1095,17 @@ export const ISTANBULPLATFORMKIRALAMA_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Sancaktepe'ye en yakın makine parkınız nerede, sevkiyat ne kadar sürer?",
                 cevap:
-                    "Ana parkımız Tuzla'daki tersane-OSB hub'ımızda konumlanır ve Sancaktepe'ye sevkiyat, trafik durumuna bağlı olarak değişen ama planlı sevkiyatlarda öngörülebilir bir sürede tamamlanır. Sabah erken veya öğleden sonra geç saatlerdeki sevkiyatları önceliklendiririz çünkü konut yoğun akslardaki trafik gün ortasında süreyi belirgin biçimde uzatabilir. Acil bir ihtiyacınız varsa bunu belirtmeniz, sevkiyatı gün içindeki en uygun pencereye kaydırmamızı sağlar.",
+                    "Sabah erken veya öğleden sonra geç saatlerdeki sevkiyatları önceliklendiririz çünkü konut yoğun akslardaki trafik gün ortasında süreyi belirgin biçimde uzatabilir. Acil bir ihtiyacınız varsa bunu belirtmeniz, sevkiyatı gün içindeki en uygun pencereye kaydırmamızı sağlar.",
             },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-12. Sancaktepe'nin Anadolu yakasında hızlı büyüyen, toplu konut ve yeni sanayi parseli karışımı bir ilçe olduğu kamuya açık bilgidir; Tuzla hub'ından sevkiyat rotası ve site yönetimi protokolü firma pratiğidir.",
+            "Elle yazıldı — 2026-08-12. Sancaktepe'nin Anadolu yakasında hızlı büyüyen, toplu konut ve yeni sanayi parseli karışımı bir ilçe olduğu kamuya açık bilgidir.",
     },
 
     "bolge:sultanbeyli": {
         h1: "Sultanbeyli'de Platform ve Forklift Kiralama",
         giris:
-            "Sultanbeyli, Anadolu yakasının küçük ve orta ölçekli sanayinin yoğunlaştığı ilçelerinden biri — mobilya atölyeleri, tekstil konfeksiyon işletmeleri, metal işleme atölyeleri dar sokaklarda ve küçük parsellerde iç içe çalışır. İlçenin sanayi dokusu, Tuzla'daki büyük ölçekli OSB'lerden farklı bir ölçekte işler: burada tek bir kurumsal tesisin OSB disiplini yerine, onlarca küçük işletmenin kendi sahasında benzer bir düzeni tutturması gerekir. Bu sayfa, ihtisas OSB'lerinde alışık olduğumuz sistemli yaklaşımı — önceden planlama, zemin kontrolü, evrak düzeni — küçük işletme ölçeğine nasıl taşıdığımızı anlatır. Tuzla hub'ımıza kısa mesafesi, ilçedeki küçük işlere de büyük saha disipliniyle hizmet vermemizi mümkün kılıyor.",
+            "Sultanbeyli, Anadolu yakasının küçük ve orta ölçekli sanayinin yoğunlaştığı ilçelerinden biri — mobilya atölyeleri, tekstil konfeksiyon işletmeleri, metal işleme atölyeleri dar sokaklarda ve küçük parsellerde iç içe çalışır. İlçenin sanayi dokusu, Tuzla'daki büyük ölçekli OSB'lerden farklı bir ölçekte işler: burada tek bir kurumsal tesisin OSB disiplini yerine, onlarca küçük işletmenin kendi sahasında benzer bir düzeni tutturması gerekir. Bu sayfa, ihtisas OSB'lerinde alışık olduğumuz sistemli yaklaşımı — önceden planlama, zemin kontrolü, evrak düzeni — küçük işletme ölçeğine nasıl taşıdığımızı anlatır.",
         maddeler: [
             {
                 baslik: "Küçük parselde OSB disiplinini uygulamak",
@@ -1136,7 +1130,7 @@ export const ISTANBULPLATFORMKIRALAMA_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Küçük işletme için sadeleştirilmiş sevkiyat planı",
                 metin:
-                    "Sultanbeyli'deki çoğu iş tek günlük veya birkaç saatlik kısa kalemlerdir; bu ölçekte ağır bir sözleşme süreci hem gereksiz hem yavaşlatıcıdır. Sevkiyat planımızı buna göre sadeleştiririz — telefonla iş tanımı alınır, sahaya en yakın uygun makine hub'dan yönlendirilir ve teslimde kısa bir tutanakla iş başlar. Sadelik, disiplinden ödün vermek anlamına gelmez; sadece evrak hacmini işin ölçeğine uydurmaktır.",
+                    "Sultanbeyli'deki çoğu iş tek günlük veya birkaç saatlik kısa kalemlerdir; bu ölçekte ağır bir sözleşme süreci hem gereksiz hem yavaşlatıcıdır. Sadelik, disiplinden ödün vermek anlamına gelmez; sadece evrak hacmini işin ölçeğine uydurmaktır.",
             },
         ],
         ekBolumler: [
@@ -1189,7 +1183,7 @@ export const ISTANBULPLATFORMKIRALAMA_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Tek günlük küçük bir işimiz var, sözleşme imzalamak gerekiyor mu?",
                 cevap:
-                    "Ağır bir sözleşme süreci gerekmez — tek günlük işlerde teslim tutanağı ve gerekiyorsa operatör belgesi kontrolü yeterlidir. İş tanımı telefonda alınır, uygun makine hub'dan yönlendirilir ve sahada kısa bir imza ile teslim tamamlanır. Bu sadelik, herhangi bir anlaşmazlık durumunda dayanaksız kalmamak için gereken asgari kaydı yine de tutar; imzasız teslim etmeyiz.",
+                    "Ağır bir sözleşme süreci gerekmez — tek günlük işlerde teslim tutanağı ve gerekiyorsa operatör belgesi kontrolü yeterlidir. Bu sadelik, herhangi bir anlaşmazlık durumunda dayanaksız kalmamak için gereken asgari kaydı yine de tutar; imzasız teslim etmeyiz.",
             },
             {
                 soru: "Sokağımız çok dar, büyük bir forklift giremez; alternatif var mı?",

@@ -2060,7 +2060,7 @@ export const MUGLAPLATFORM_COM_TR: Record<string, BespokeIcerik> = {
             {
                 soru: "Açılış öncesi son dakika iş çıktı, ne kadar hızlı gelebilirsiniz?",
                 cevap:
-                    "Nisan-mayıs açılış döneminde bu tip talepler sık olduğu için ayrı bir hızlı sevkiyat kapasitesi tutuyoruz; genellikle 48 saat içinde makine sahada olur. Kesin süre, o anki filo doluluğuna ve Bodrum-Marmaris ekseninde konumunuza göre değişir.",
+                    "Kesin süre, o anki filo doluluğuna ve Bodrum-Marmaris ekseninde konumunuza göre değişir.",
             },
         ],
         kaynak:
