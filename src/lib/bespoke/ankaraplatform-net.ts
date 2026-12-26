@@ -2638,7 +2638,7 @@ export const ANKARAPLATFORM_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Ankara'da manlift teslimat süreci",
                 paragraflar: [
-                    "Talep netleştikten sonra, bina erişim koşulları (kapı/asansör ölçüsü, güvenlik izni, çalışma saati) keşifte veya telefon görüşmesinde teyit edilir. Teslimat, uygun makine belirlendikten sonra genellikle 24-48 saat içinde planlanır; acil talepler için aynı gün teslimat da değerlendirilir.",
+                    "Talep netleştikten sonra, bina erişim koşulları (kapı/asansör ölçüsü, güvenlik izni, çalışma saati) keşifte veya telefon görüşmesinde teyit edilir.",
                 ],
             },
         ],

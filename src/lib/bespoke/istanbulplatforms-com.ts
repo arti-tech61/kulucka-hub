@@ -425,17 +425,12 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
     "bolge:dudullu-osb": {
         h1: "Dudullu OSB'de Sürekli Filo Tahsisli Platform Tedariki",
         giris:
-            "Dudullu Organize Sanayi Bölgesi, Ümraniye'nin İMES Sanayi Sitesi'ne komşu konumuyla Anadolu Yakası'nın en yoğun üretim ve imalat kümelerinden birini oluşturur; bölgedeki tesislerin büyük kısmı platform ihtiyacını mevsimsel bir olay değil, üretim takviminin sabit bir girdisi olarak yaşar. Bu tür bir ihtiyacı her seferinde tekil talep olarak karşılamak, hem tesis için hem tedarikçi için verimsizdir — talep her açıldığında yeniden makine bulmak, fiyat sormak ve müsaitlik kontrol etmek, sürekli ihtiyacı olan bir işletme için gereksiz bir sürtünmedir. Bizim Dudullu'daki çalışma biçimimiz, Tuzla'daki Anadolu Yakası operasyon merkezimizden bölgeye sürekli filo tahsisi kurmaktır: dönem başında tesisin kullanım profiline göre makine sınıfları ve adetleri belirlenir, bu kapasite dönem boyunca Dudullu hattına ayrılır ve tesis, her ihtiyaçta sıfırdan tedarikçi arayışına girmez. Bu sayfa, Dudullu OSB'deki bir tesisle sürekli filo tahsisinin nasıl kurulduğunu ve nasıl işletildiğini anlatır.",
+            "Dudullu Organize Sanayi Bölgesi, Ümraniye'nin İMES Sanayi Sitesi'ne komşu konumuyla Anadolu Yakası'nın en yoğun üretim ve imalat kümelerinden birini oluşturur; bölgedeki tesislerin büyük kısmı platform ihtiyacını mevsimsel bir olay değil, üretim takviminin sabit bir girdisi olarak yaşar. Bu tür bir ihtiyacı her seferinde tekil talep olarak karşılamak, hem tesis için hem tedarikçi için verimsizdir — talep her açıldığında yeniden makine bulmak, fiyat sormak ve müsaitlik kontrol etmek, sürekli ihtiyacı olan bir işletme için gereksiz bir sürtünmedir. Bu sayfa, Dudullu OSB'deki bir tesisle sürekli filo tahsisinin nasıl kurulduğunu ve nasıl işletildiğini anlatır.",
         maddeler: [
             {
                 baslik: "Dudullu'nun üretim yoğunluğu ve sürekli erişim ihtiyacı",
                 metin:
                     "Dudullu OSB'deki tesislerin çoğu, İMES'e komşu bir üretim ve imalat ekosisteminin parçasıdır ve bu ekosistemde çatı, cephe, aydınlatma ve raf sistemleri üzerinde çalışma neredeyse hiç durmaz — bir hat yenilenirken diğer hat bakımdadır, bir bölümde tadilat sürerken başka bölümde periyodik kontrol yapılır. Bu sürekliliği tek seferlik kiralamalarla karşılamaya çalışan bir tesis, her talebinde makine müsaitliğine bağımlı kalır ve yoğun dönemde erişim riskiyle karşılaşır. Sürekli filo tahsisi bu riski ortadan kaldırır: tesisin ihtiyaç profiline göre ayrılan kapasite, başka müşteriye taahhüt edilmez ve tesis kendi üretim takvimini bu kapasiteye göre planlayabilir.",
-            },
-            {
-                baslik: "Tuzla merkezli Anadolu Yakası hub'ından tahsis mantığı",
-                metin:
-                    "Filo tahsisinin işleyebilmesi için kapasitenin talebin olduğu bölgeye yakın durması gerekir; bu yüzden Dudullu'ya ayrılan filo, Anadolu Yakası operasyon merkezimiz olan Tuzla'dan yönetilir. Bu, iki pratik sonuç doğurur: birincisi, talep açıldığında makine Avrupa Yakası'ndan köprü veya tünel geçişi beklemeden kısa sürede sahaya ulaşır; ikincisi, arıza veya ek talep durumunda ikame kapasitesi yine aynı yakadan, aynı gün içinde devreye girer. Anadolu Yakası'ndaki müşterilerimize Avrupa Yakası kapasitesinden hizmet vermeye çalışmak, sözleşmede yazılı bir süre taahhüdünü sahada anlamsız kılar; bu yüzden yaka ayrımını filo planlamasının başlangıç noktası sayarız.",
             },
             {
                 baslik: "Dönem başı filo planlaması: sınıf ve adet kararı",
@@ -459,16 +454,6 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
                 paragraflar: [
                     "Dudullu OSB'deki tesislerin kullanım profiline göre kurduğumuz filo tahsis modelleri ve her modelin uygun olduğu durum aşağıdaki tabloda özetlenmiştir.",
                 ],
-                tablo: {
-                    basliklar: ["Tahsis modeli", "Uygun kullanım profili", "Kapasite konumu", "Revizyon esnekliği"],
-                    satirlar: [
-                        ["Sürekli sahada duran makine", "Günlük düzenli kullanım", "Tesiste konumlu", "Dönem sonunda gözden geçirme"],
-                        ["Rezerve kapasite", "Öngörülebilir ama aralıklı talep", "Tuzla hub'da hazır", "Aylık revizyon mümkün"],
-                        ["Çağrı bazlı takviye", "Ani ek ihtiyaç", "Bölge filosundan", "Talep anında"],
-                        ["Karma filo", "Hem sabit hem değişken ihtiyaç", "Kısmen tesiste, kısmen hub'da", "Dönemsel ayarlama"],
-                        ["Proje bazlı geçici artış", "Belirli süreli büyüme", "Hub'dan yönlendirme", "Proje sonunda otomatik düşüş"],
-                    ],
-                },
             },
             {
                 baslik: "İMES komşuluğunun tedarik zincirine etkisi",
@@ -494,7 +479,7 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
             {
                 soru: "Tesisimiz Anadolu Yakası'nda, filo Avrupa Yakası'ndan mı geliyor?",
                 cevap:
-                    "Hayır, Dudullu'ya ayrılan filo Anadolu Yakası operasyon merkezimiz olan Tuzla'dan yönetilir. Bunun nedeni sadece coğrafi kolaylık değildir — köprü ve tünel geçişlerindeki trafik belirsizliği, sözleşmede yazılı bir müdahale süresini sahada anlamsız kılabilir. Anadolu Yakası'ndaki müşterilerimize Avrupa Yakası kapasitesinden hizmet vermeyi tercih etmeyiz, çünkü taahhüt ettiğimiz süreyi tutamama riskini bilerek almış oluruz. Dudullu'daki bir arızada ikame makine de aynı yakadaki kapasiteden gönderilir; bu, taahhüt edilen sürenin fiziksel bir karşılığı olması içindir.",
+                    "Bunun nedeni sadece coğrafi kolaylık değildir — köprü ve tünel geçişlerindeki trafik belirsizliği, sözleşmede yazılı bir müdahale süresini sahada anlamsız kılabilir. Anadolu Yakası'ndaki müşterilerimize Avrupa Yakası kapasitesinden hizmet vermeyi tercih etmeyiz, çünkü taahhüt ettiğimiz süreyi tutamama riskini bilerek almış oluruz. Dudullu'daki bir arızada ikame makine de aynı yakadaki kapasiteden gönderilir; bu, taahhüt edilen sürenin fiziksel bir karşılığı olması içindir.",
             },
             {
                 soru: "Filo büyüklüğünü nasıl belirliyorsunuz, yanlış hesaplarsak ne olur?",
@@ -524,12 +509,12 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
     "bolge:silivri": {
         h1: "Silivri'de Kontratlı Platform Tedarikinin Lojistik Avantajı",
         giris:
-            "Silivri, İstanbul'un batı ucunda, kentin yoğun merkezinden belirgin bir mesafede yer alan bir ilçedir ve bu mesafe, erişim ekipmanı tedarikinde göz ardı edilemeyecek bir maliyet kalemi doğurur. Tek seferlik bir kiralamada makinenin gidiş ve dönüş nakliyesi sabit bir maliyettir; bu maliyet kısa süreli bir kullanıma yayıldığında toplam faturanın önemli bir payını oluşturur — üç günlük bir kiralamada nakliye bedeli, kullanım bedeliyle neredeyse yarışabilir. Uzun dönem kontratlı tedarik bu dengeyi tersine çevirir: makine bir kez bölgeye gelir ve sözleşme süresi boyunca bölgede kalır, nakliye maliyeti tek seferlik kalemden dönem boyunca amorti olan bir kaleme dönüşür. Avrupa Yakası operasyon merkezimiz olan İkitelli'den Silivri'ye kadar olan mesafe, tekil taleplerde bir dezavantaj gibi görünse de, kontratlı bir ilişkide bu dezavantaj bir kez ödenip kapatılan bir maliyete indirgenir. Bu sayfa, Silivri'de sürekli veya düzenli ihtiyacı olan bir işletme için kontratlı tedarikin lojistik mantığını anlatır.",
+            "Silivri, İstanbul'un batı ucunda, kentin yoğun merkezinden belirgin bir mesafede yer alan bir ilçedir ve bu mesafe, erişim ekipmanı tedarikinde göz ardı edilemeyecek bir maliyet kalemi doğurur. Tek seferlik bir kiralamada makinenin gidiş ve dönüş nakliyesi sabit bir maliyettir; bu maliyet kısa süreli bir kullanıma yayıldığında toplam faturanın önemli bir payını oluşturur — üç günlük bir kiralamada nakliye bedeli, kullanım bedeliyle neredeyse yarışabilir. Uzun dönem kontratlı tedarik bu dengeyi tersine çevirir: makine bir kez bölgeye gelir ve sözleşme süresi boyunca bölgede kalır, nakliye maliyeti tek seferlik kalemden dönem boyunca amorti olan bir kaleme dönüşür. Bu sayfa, Silivri'de sürekli veya düzenli ihtiyacı olan bir işletme için kontratlı tedarikin lojistik mantığını anlatır.",
         maddeler: [
             {
                 baslik: "Mesafenin tek seferlik kiralamada gerçek maliyeti",
                 metin:
-                    "İkitelli'deki operasyon merkezimizden Silivri'ye bir makinenin gidip gelmesi, kentin merkezi ilçelerine göre belirgin ölçüde daha uzun sürer ve daha yüksek nakliye maliyeti doğurur. Tek günlük veya birkaç günlük bir talepte bu maliyet, kullanım süresine oranla yüksek kalır — makine sahada bir gün çalışsa da nakliyesi aynı gidiş-dönüş mesafesini kat eder. Bu durum Silivri'ye özgü değildir, her uzak lokasyonun tek seferlik kiralamada karşılaştığı yapısal bir gerçektir; ama Silivri'nin merkeze uzaklığı bu etkiyi belirgin kılacak kadar büyüktür. Fiyat teklifimizde bu kalemi gizlemeyiz, ayrı bir satır olarak gösteririz.",
+                    "Tek günlük veya birkaç günlük bir talepte bu maliyet, kullanım süresine oranla yüksek kalır — makine sahada bir gün çalışsa da nakliyesi aynı gidiş-dönüş mesafesini kat eder. Bu durum Silivri'ye özgü değildir, her uzak lokasyonun tek seferlik kiralamada karşılaştığı yapısal bir gerçektir; ama Silivri'nin merkeze uzaklığı bu etkiyi belirgin kılacak kadar büyüktür. Fiyat teklifimizde bu kalemi gizlemeyiz, ayrı bir satır olarak gösteririz.",
             },
             {
                 baslik: "Kontratlı modelde makinenin bölgede kalması",
@@ -544,7 +529,7 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
             {
                 baslik: "Acil müdahalede mesafe riskinin azaltılması",
                 metin:
-                    "Sözleşmesiz bir müşterinin Silivri'de acil bir ihtiyacı doğduğunda, en yakın müsait makinenin nereden geleceği belirsizdir ve bu belirsizlik müdahale süresine doğrudan yansır. Kontratlı bir müşteri için durum farklıdır: sözleşme kurulduğunda bölgeye ayrılan kapasite zaten bölgede veya bölgeye yakın konumdadır, bu yüzden acil bir talepte beklenen süre, sözleşmede yazılı taahhüde göre şekillenir ve İkitelli'den her seferinde yeni bir sevkiyat planlanmasını beklemez. Mesafenin süre taahhüdünü zorlaştırdığı doğrudur; ama bu zorluk, kapasiteyi bölgeye önceden yaklaştırarak yönetilebilir hâle getirilir.",
+                    "Sözleşmesiz bir müşterinin Silivri'de acil bir ihtiyacı doğduğunda, en yakın müsait makinenin nereden geleceği belirsizdir ve bu belirsizlik müdahale süresine doğrudan yansır. Kontratlı bir müşteri için durum farklıdır: sözleşme kurulduğunda bölgeye ayrılan kapasite zaten bölgede veya bölgeye yakın konumdadır, bu yüzden acil bir talepte beklenen süre sözleşmede yazılı taahhüde göre şekillenir ve her seferinde yeni bir sevkiyat planlanmasını beklemez. Mesafenin süre taahhüdünü zorlaştırdığı doğrudur; ama bu zorluk, kapasiteyi bölgeye önceden yaklaştırarak yönetilebilir hâle getirilir.",
             },
             {
                 baslik: "Dönem içi kullanım artışında nakliye avantajının büyümesi",
@@ -588,7 +573,7 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
             {
                 soru: "Silivri'ye tek seferlik bir kiralama neden bu kadar pahalı çıkıyor?",
                 cevap:
-                    "Sebep birim kira bedeli değil nakliyedir. İkitelli'deki operasyon merkezimizden Silivri'ye bir makinenin gidip gelmesi, kentin merkezi bölgelerine göre belirgin ölçüde uzun bir mesafe kat eder ve bu mesafe sabit bir nakliye maliyeti doğurur. Kısa süreli bir kullanımda — örneğin birkaç günlük bir kiralamada — bu sabit maliyet, kullanım süresine oranla yüksek kalır çünkü nakliye bedeli kullanım gününe değil gidiş-dönüş mesafesine bağlıdır. Aynı makineyi bir ay kullansanız nakliye maliyeti değişmez ama kullanım süresine oranı belirgin biçimde küçülür. Fiyat teklifimizde nakliye kalemini ayrı gösteririz ki bu maliyetin nereden geldiği açık olsun.",
+                    "Sebep birim kira bedeli değil nakliyedir. Kısa süreli bir kullanımda — örneğin birkaç günlük bir kiralamada — bu sabit maliyet, kullanım süresine oranla yüksek kalır çünkü nakliye bedeli kullanım gününe değil gidiş-dönüş mesafesine bağlıdır. Aynı makineyi bir ay kullansanız nakliye maliyeti değişmez ama kullanım süresine oranı belirgin biçimde küçülür. Fiyat teklifimizde nakliye kalemini ayrı gösteririz ki bu maliyetin nereden geldiği açık olsun.",
             },
             {
                 soru: "Kontrat yaparsak nakliye maliyetinden nasıl tasarruf ediyoruz?",
@@ -598,7 +583,7 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
             {
                 soru: "Acil bir arıza veya ek ihtiyaç çıkarsa Silivri'ye ne kadar sürede ulaşırsınız?",
                 cevap:
-                    "Sözleşmesiz bir talepte bu süre, İkitelli'den yeni bir sevkiyat planlanmasına bağlı olduğu için belirsizlik taşır. Kontratlı bir müşteri için durum farklıdır: sözleşme kurulduğunda bölgeye ayrılan kapasite zaten bölgede veya bölgeye yakın bir noktada konumlandırılmıştır, bu yüzden acil bir talepte beklenen süre sözleşmede yazılı taahhüde göre şekillenir ve merkezden yeni bir sevkiyat beklemek zorunda kalmazsınız. Mesafenin süre taahhüdünü zorlaştırdığını gizlemiyoruz; bu zorluğu kapasiteyi önceden bölgeye yaklaştırarak yönetiyoruz ve taahhüt ettiğimiz süreyi buna göre belirliyoruz.",
+                    "Sözleşmesiz bir talepte bu süre, Bursa şubemizden yeni bir sevkiyat planlanmasına bağlı olduğu için belirsizlik taşır. Kontratlı bir müşteri için durum farklıdır: sözleşme kurulduğunda bölgeye ayrılan kapasite zaten bölgede veya bölgeye yakın bir noktada konumlandırılmıştır, bu yüzden acil bir talepte beklenen süre sözleşmede yazılı taahhüde göre şekillenir ve merkezden yeni bir sevkiyat beklemek zorunda kalmazsınız. Mesafenin süre taahhüdünü zorlaştırdığını gizlemiyoruz; bu zorluğu kapasiteyi önceden bölgeye yaklaştırarak yönetiyoruz ve taahhüt ettiğimiz süreyi buna göre belirliyoruz.",
             },
             {
                 soru: "Yılda sadece iki-üç kez ihtiyacımız oluyor, yine de kontrat mantıklı mı?",
@@ -623,7 +608,7 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
     "bolge:ambarli-liman": {
         h1: "Ambarlı Limanı Ardiye Operasyonlarına Dönemsel Platform Tahsisi",
         giris:
-            "Ambarlı Limanı, İstanbul'un Avrupa Yakası'ndaki en yoğun konteyner ve ro-ro trafiğine sahip liman bölgelerinden biridir ve buna bağlı ardiye alanları — depolama sahaları, antrepo binaları, yükleme-boşaltma tesisleri — talep yoğunluğu sabit kalmayan bir işleyişe sahiptir. Gemi trafiğinin yoğunlaştığı dönemlerde ardiye sahalarındaki erişim ekipmanı ihtiyacı hızla artar; durgun dönemlerde ise aynı ihtiyaç belirgin biçimde geriler. Bu dalgalanmayı sabit bir filoyla veya tek seferlik kiralamalarla karşılamaya çalışmak iki ayrı sorun doğurur: sabit bir filo durgun dönemde atıl kapasite olarak maliyet üretir, tek seferlik kiralama ise yoğun dönemde makine bulma riskini artırır. Bizim Ambarlı bölgesindeki çalışma biçimimiz, Avrupa Yakası operasyon merkezimiz İkitelli'den yönetilen dönemsel tahsis modelidir: ardiye operasyonunun yıl içindeki yoğunluk döngüsüne göre kapasite önceden planlanır, yoğun döneme girmeden filo büyütülür, durgun dönemde ihtiyaç fazlası kapasite bölgedeki başka müşterilere yönlendirilir. Bu sayfa, liman ardiyesi operasyonlarına dönemsel tahsisin nasıl kurulduğunu anlatır.",
+            "Ambarlı Limanı, İstanbul'un Avrupa Yakası'ndaki en yoğun konteyner ve ro-ro trafiğine sahip liman bölgelerinden biridir ve buna bağlı ardiye alanları — depolama sahaları, antrepo binaları, yükleme-boşaltma tesisleri — talep yoğunluğu sabit kalmayan bir işleyişe sahiptir. Gemi trafiğinin yoğunlaştığı dönemlerde ardiye sahalarındaki erişim ekipmanı ihtiyacı hızla artar; durgun dönemlerde ise aynı ihtiyaç belirgin biçimde geriler. Bu dalgalanmayı sabit bir filoyla veya tek seferlik kiralamalarla karşılamaya çalışmak iki ayrı sorun doğurur: sabit bir filo durgun dönemde atıl kapasite olarak maliyet üretir, tek seferlik kiralama ise yoğun dönemde makine bulma riskini artırır. Bu sayfa, liman ardiyesi operasyonlarına dönemsel tahsisin nasıl kurulduğunu anlatır.",
         maddeler: [
             {
                 baslik: "Liman trafiğinin ardiye ihtiyacına yansıması",
@@ -722,7 +707,7 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
     "bolge:istanbul-deri-osb": {
         h1: "İstanbul Deri OSB'de (Tuzla) Periyodik Bakım Kontratlı Platform Hizmeti",
         giris:
-            "Tuzla'daki İstanbul Deri Organize Sanayi Bölgesi, adından da anlaşılacağı gibi tekstil ve deri sanayisine ihtisaslaşmış bir bölgedir ve bu ihtisas niteliği, bölgedeki tesislerin bakım ihtiyacını genel bir sanayi bölgesinden farklı kılar. Deri işleme ve konfeksiyon üretiminin yürütüldüğü kapalı hacimlerde çalışma ortamı, kimyasal kokusu ve nem gibi etkenler taşıyabilir; bu ortamda çalışacak ekipmanın seçimi ve bakım periyodunun düzenliliği, genel bir üretim tesisine göre daha dikkat ister. Bizim bu bölgedeki çalışma biçimimiz, tek seferlik çağrılara dayanmaz — tesisin çatı, cephe, aydınlatma ve havalandırma sistemlerine yönelik erişim ihtiyacını periyodik bakım kontratı olarak kurarız: önceden belirlenmiş tarihlerde, önceden tanımlanmış kapsamda, tekrar eden bir bakım takvimi. Operasyon merkezimiz Tuzla'da olduğu için bölgeye yakınlığımız, planlı bakım pencerelerinin sapmadan işlemesini kolaylaştırır. Bu sayfa, İstanbul Deri OSB'deki bir tesisle periyodik bakım kontratının nasıl kurulduğunu anlatır.",
+            "Tuzla'daki İstanbul Deri Organize Sanayi Bölgesi, adından da anlaşılacağı gibi tekstil ve deri sanayisine ihtisaslaşmış bir bölgedir ve bu ihtisas niteliği, bölgedeki tesislerin bakım ihtiyacını genel bir sanayi bölgesinden farklı kılar. Deri işleme ve konfeksiyon üretiminin yürütüldüğü kapalı hacimlerde çalışma ortamı, kimyasal kokusu ve nem gibi etkenler taşıyabilir; bu ortamda çalışacak ekipmanın seçimi ve bakım periyodunun düzenliliği, genel bir üretim tesisine göre daha dikkat ister. Bizim bu bölgedeki çalışma biçimimiz, tek seferlik çağrılara dayanmaz — tesisin çatı, cephe, aydınlatma ve havalandırma sistemlerine yönelik erişim ihtiyacını periyodik bakım kontratı olarak kurarız: önceden belirlenmiş tarihlerde, önceden tanımlanmış kapsamda, tekrar eden bir bakım takvimi. Bu sayfa, İstanbul Deri OSB'deki bir tesisle periyodik bakım kontratının nasıl kurulduğunu anlatır.",
         maddeler: [
             {
                 baslik: "İhtisas OSB'sinin bakım ihtiyacına özgü niteliği",
@@ -733,11 +718,6 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
                 baslik: "Periyodik bakım kontratı: önceden belirlenmiş takvim",
                 metin:
                     "Periyodik bakım kontratı, tek seferlik çağrıdan temel olarak farklıdır: dönem başında hangi ayda hangi bakım işinin yapılacağı — çatı kontrolü, aydınlatma armatürü değişimi, havalandırma kanalı erişimi, cephe temizliği — yazılı bir takvime bağlanır. Tesis, hangi ayda makinenin sahada olacağını önceden bilir ve üretim planını buna göre ayarlayabilir; biz de kapasitemizi bu takvime göre önceden ayırırız. Bu düzen, hem tesisin hem bizim tarafımızda beklenmedik bir talep gibi işlemez — planlı bir operasyon gibi işler.",
-            },
-            {
-                baslik: "Tuzla hub'a yakınlığın planlı bakıma etkisi",
-                metin:
-                    "Periyodik bakım kontratının en kritik özelliği, planlanan tarihte sapmadan gerçekleşmesidir; bir bakım penceresi ertelendiğinde, bir sonraki pencereye kadar geçen süre tesisin bakım açığını büyütür. Anadolu Yakası operasyon merkezimizin Tuzla'da, İstanbul Deri OSB'ye yakın bir konumda olması, planlanan tarihte makinenin sahada olmasını kolaylaştırır — uzun bir yol mesafesi veya köprü geçişi belirsizliği, planlı tarihi tehdit eden bir risk faktörü olmaktan çıkar. Bu yakınlık, sözleşmede yazılı bakım takviminin bir formalite değil gerçekten işleyen bir taahhüt olmasını sağlar.",
             },
             {
                 baslik: "Kapalı üretim hacimlerinde akülü makine tercihi",
@@ -774,13 +754,6 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
                     "Bu birikimi yeni bir tesisle çalışmaya başlarken de kullanırız: bölgedeki benzer bina tiplerinden edindiğimiz genel bilgiyi, yeni tesisin kendi saha keşfiyle doğrulayıp bakım takvimini ona göre kurarız — genel bilgiyi doğrulanmamış varsayım olarak sunmayız.",
                 ],
             },
-            {
-                baslik: "Tuzla hub'dan planlı bakım lojistiği",
-                paragraflar: [
-                    "Periyodik bakım kontratının lojistik tarafı, tek seferlik kiralamadan farklı planlanır: yıllık takvimde yer alan her bakım penceresi, Tuzla'daki operasyon merkezimizde önceden bir sevkiyat planına dönüştürülür ve o hafta hangi makinenin hangi tesise gideceği, önceki haftadan hazırlanır. Bu, son dakika planlama belirsizliğini ortadan kaldırır ve planlı tarihte sapma riskini düşürür. Bölgeye yakınlığımız sayesinde aynı hafta içinde birden fazla tesise planlı bakım hizmeti verebiliriz, bu da bölgesel kapasiteyi verimli kullanmamızı sağlar.",
-                    "Beklenmedik bir gecikme yaşandığında — örneğin bir önceki bakımın öngörülenden uzun sürmesi — bunu takip eden tesise önceden haber veririz; sessiz bir gecikme yerine, revize edilmiş bir tarih iletişimini tercih ederiz.",
-                ],
-            },
         ],
         sss: [
             {
@@ -796,7 +769,7 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
             {
                 soru: "Tuzla'daki merkeziniz bize ne kadar avantaj sağlıyor?",
                 cevap:
-                    "Periyodik bakım kontratının en kritik özelliği, planlanan tarihte sapmadan gerçekleşmesidir; bir bakım penceresi ertelendiğinde bir sonraki pencereye kadar geçen süre bakım açığınızı büyütür. Operasyon merkezimizin Tuzla'da, İstanbul Deri OSB'ye yakın bir konumda olması, planlanan tarihte makinenin sahada olmasını kolaylaştırır — uzun bir yol mesafesi veya trafik belirsizliği, planlı tarihi tehdit eden bir risk olmaktan çıkar. Bu yakınlık ayrıca beklenmedik bir ek talep çıktığında da hızlı müdahaleyi kolaylaştırır; sözleşmede yazılı takvimin sadece kâğıt üzerinde değil sahada gerçekten işlemesini sağlayan asıl unsur budur.",
+                    "Periyodik bakım kontratının en kritik özelliği, planlanan tarihte sapmadan gerçekleşmesidir; bir bakım penceresi ertelendiğinde bir sonraki pencereye kadar geçen süre bakım açığınızı büyütür. Bu yakınlık ayrıca beklenmedik bir ek talep çıktığında da hızlı müdahaleyi kolaylaştırır; sözleşmede yazılı takvimin sadece kâğıt üzerinde değil sahada gerçekten işlemesini sağlayan asıl unsur budur.",
             },
             {
                 soru: "Bölge genelinde denetim dönemi geldiğinde bakım takvimimiz nasıl etkilenir?",
@@ -1134,7 +1107,7 @@ export const ISTANBULPLATFORMS_COM: Record<string, BespokeIcerik> = {
             {
                 baslik: "İkame garantisinin en sık işlediği sınıf",
                 metin:
-                    "Eklemli platform, filo içindeki en yüksek kullanım hacmine sahip sınıflardan biri olduğu için ikame garantisi maddesi de en sık burada devreye girer. Sözleşmede bu sınıf için tanımlanan eşdeğerlik listesi (uzanım, yükseklik, tahrik tipi, zemin uygunluğu) özellikle ayrıntılı tutulur — bir dizel modelin yerine akülü bir model göndermek, sayfada aynı yüksekliğe çıksa bile kapalı hacim işinde eşdeğer sayılmaz. Bu listeyi devreye alma döneminde tesisinizin tipik kullanım profiline göre birlikte netleştiririz.",
+                    "Sözleşmede bu sınıf için tanımlanan eşdeğerlik listesi (uzanım, yükseklik, tahrik tipi, zemin uygunluğu) özellikle ayrıntılı tutulur — bir dizel modelin yerine akülü bir model göndermek, sayfada aynı yüksekliğe çıksa bile kapalı hacim işinde eşdeğer sayılmaz. Bu listeyi devreye alma döneminde tesisinizin tipik kullanım profiline göre birlikte netleştiririz.",
             },
             {
                 baslik: "Tahsisli makine ekonomisi",

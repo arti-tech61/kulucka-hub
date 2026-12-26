@@ -19,7 +19,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
     "bolge:ikitelli": {
         h1: "İkitelli OSB'de Manlift, Forklift ve Platform Kiralama",
         giris:
-            "İkitelli, Türkiye'nin en büyük organize sanayi bölgelerinden birine ev sahipliği yapar ve bu büyüklük, klasik OSB'lerden farklı bir dokuyla gelir: tek tek dev fabrikalar yerine, onlarca sanayi sitesine bölünmüş binlerce küçük ve orta ölçekli işletme. Tekstilden metal işlemeye, matbaadan mobilyaya uzanan bu yoğun doku, ekipman talebini de kendine benzetir — burada aranan çoğu zaman tek büyük makine değil, dar site sokaklarına girebilen kompakt platform, atölye kapısından geçen forklift ve kısa süreli ama sık tekrarlanan kiralama düzenidir. Avrupa yakası hub'ımızın İkitelli'ye yakın konumu, bu sık-kısa talep ritmine cevap vermemizin altyapısıdır: makine bölgeden çıkar, aynı gün sahada olur ve küçük işletme, büyük firma nakliye maliyetine katlanmadan doğru ekipmanı kullanır.",
+            "İkitelli, Türkiye'nin en büyük organize sanayi bölgelerinden birine ev sahipliği yapar ve bu büyüklük, klasik OSB'lerden farklı bir dokuyla gelir: tek tek dev fabrikalar yerine, onlarca sanayi sitesine bölünmüş binlerce küçük ve orta ölçekli işletme. Tekstilden metal işlemeye, matbaadan mobilyaya uzanan bu yoğun doku, ekipman talebini de kendine benzetir — burada aranan çoğu zaman tek büyük makine değil, dar site sokaklarına girebilen kompakt platform, atölye kapısından geçen forklift ve kısa süreli ama sık tekrarlanan kiralama düzenidir.",
         maddeler: [
             {
                 baslik: "Sanayi sitesi dokusunda kompakt sınıf",
@@ -29,12 +29,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Çok sektörlü talebin makine karması",
                 metin:
-                    "Aynı sokakta tekstil deposu, metal atölyesi ve matbaa yan yana çalışır ve her biri farklı ekipman ister: kumaş balyası istifleyen işletme forklift, çatı aydınlatmasını yenileyen komşusu makaslı platform, cephesine tabela asan üçüncüsü eklemli manlift arar. Hub modelimiz bu karmayı tek turda çözer — aynı bölgeye giden araç, birden fazla işletmenin farklı makinelerini taşır ve nakliye gideri sokak ölçeğinde bölüşülür.",
-            },
-            {
-                baslik: "Kısa süreli kiralamada hub yakınlığının değeri",
-                metin:
-                    "Küçük işletmenin işi çoğunlukla saatlik-günlüktür: bir vinç motoru değişimi, bir raf düzeltmesi, bir tabela montajı. Bu ölçekte nakliyenin payı büyür ve uzaktan gelen makine, işin kendisinden pahalıya oturur. Avrupa yakası hub'ının İkitelli aksındaki konumu bu denklemi düzeltir: kısa mesafe, düşük nakliye, aynı gün teslim. Günlük kiralamanın İkitelli'de gerçekten ekonomik olmasının sırrı makine fiyatı değil, mesafe matematiğidir.",
+                    "Aynı sokakta tekstil deposu, metal atölyesi ve matbaa yan yana çalışır ve her biri farklı ekipman ister: kumaş balyası istifleyen işletme forklift, çatı aydınlatmasını yenileyen komşusu makaslı platform, cephesine tabela asan üçüncüsü eklemli manlift arar.",
             },
             {
                 baslik: "Katlı atölye binalarında yük ve erişim",
@@ -44,7 +39,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Basın Ekspres aksı ve sevkiyat penceresi",
                 metin:
-                    "İkitelli'nin çevresindeki ana arterler günün büyük kısmında yüklüdür; sevkiyat planı bu gerçeğe göre kurulur. Sabah erken ve akşam geç saat teslimatları, hem yol süresini kısaltır hem sitenin kapı önü trafiğine denk gelmez. Aynı siteye birden fazla teslimat varsa tek araçta birleştirilir. Bölge hub'ından çıkan araç ana arterlere kısa bağlantıyla ulaştığı için, trafik dalgalanması teslim saatini şehir dışından gelen araçlara kıyasla çok daha az oynatır.",
+                    "İkitelli'nin çevresindeki ana arterler günün büyük kısmında yüklüdür; sevkiyat planı bu gerçeğe göre kurulur. Sabah erken ve akşam geç saat teslimatları, hem yol süresini kısaltır hem sitenin kapı önü trafiğine denk gelmez. Aynı siteye birden fazla teslimat varsa tek araçta birleştirilir.",
             },
         ],
         ekBolumler: [
@@ -88,7 +83,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Sadece iki saatlik bir tabela işimiz var; günlük kira ödemek zorunda mıyız?",
                 cevap:
-                    "İkitelli'de çoğu zaman hayır — bölge hub'ının yakınlığı, kısa işleri aynı güne dizilen turlarla ekonomik kılar: makineniz sokağınızdaki veya komşu sitedeki başka işlerle aynı araca biner, nakliye bölüşülür ve iki saatlik iş gerçekten iki saatlik maliyetle biter. Bunun koşulu tarih esnekliğidir; 'bu hafta içinde olsun' diyebiliyorsanız ilk uygun tura yerleşirsiniz. Sabit tarihli acil işlerde tekil sevkiyat da yapılır, fark teklifte açıkça görünür.",
+                    "Bunun koşulu tarih esnekliğidir; 'bu hafta içinde olsun' diyebiliyorsanız ilk uygun tura yerleşirsiniz. Sabit tarihli acil işlerde tekil sevkiyat da yapılır, fark teklifte açıkça görünür.",
             },
             {
                 soru: "Hem forklift hem platform lazım; iki ayrı firmayla mı çalışmalıyız?",
@@ -118,7 +113,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
     "bolge:basaksehir": {
         h1: "Başakşehir'de Platform ve Telehandler Kiralama",
         giris:
-            "Başakşehir, İstanbul'un planlı büyüyen yüzüdür: geniş bulvarlı yeni konut bölgeleri, Kayaşehir'in devam eden etapları, büyük sağlık kampüsü ve bu dokuyu besleyen ticari-sosyal donatılar. Buradaki ekipman talebi bu yüzden iki ana koldan akar — bir yanda aktif şantiyelerin telehandler ve dizel arazi tipi platform ihtiyacı, diğer yanda tamamlanmış sitelerin ve kurumsal yapıların bakım-onarım işleri için akülü sınıf. İlçenin görece yeni yapı stoku, eski kent dokusunun dar sokak problemini büyük ölçüde ortadan kaldırır; asıl planlama konusu erişim değil, şantiye takvimiyle site yaşamının aynı mahallede yan yana yürümesidir. Avrupa yakası hub'ımızdan Başakşehir aksına sevkiyat, çevre yolu bağlantılarıyla kısa süreye iner ve etaplı projelerin değişken temposuna makine parkı bu yakınlıktan beslenerek uyum sağlar.",
+            "Başakşehir, İstanbul'un planlı büyüyen yüzüdür: geniş bulvarlı yeni konut bölgeleri, Kayaşehir'in devam eden etapları, büyük sağlık kampüsü ve bu dokuyu besleyen ticari-sosyal donatılar. Buradaki ekipman talebi bu yüzden iki ana koldan akar — bir yanda aktif şantiyelerin telehandler ve dizel arazi tipi platform ihtiyacı, diğer yanda tamamlanmış sitelerin ve kurumsal yapıların bakım-onarım işleri için akülü sınıf. İlçenin görece yeni yapı stoku, eski kent dokusunun dar sokak problemini büyük ölçüde ortadan kaldırır; asıl planlama konusu erişim değil, şantiye takvimiyle site yaşamının aynı mahallede yan yana yürümesidir.",
         maddeler: [
             {
                 baslik: "Şantiye sahalarında telehandler'ın rolü",
@@ -143,7 +138,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Etap teslimlerinde yoğunluk yönetimi",
                 metin:
-                    "Konut projelerinde etap teslim dönemleri, ekipman talebini aynı haftalara yığar: birden fazla blokta eş zamanlı son kat işleri, çevre düzenlemesi ve kontrol kalemleri. Hub modeli bu yığılmayı iki araçla karşılar: bölge parkındaki makine çeşitliliği (aynı hafta üç makaslı, iki eklemli, bir telehandler tek projeye verilebilir) ve önden bildirimle rezervasyon. Teslim takvimini önceden paylaşan proje, yoğun haftasında makine kuyruğuna girmez.",
+                    "Konut projelerinde etap teslim dönemleri, ekipman talebini aynı haftalara yığar: birden fazla blokta eş zamanlı son kat işleri, çevre düzenlemesi ve kontrol kalemleri. Teslim takvimini önceden paylaşan proje, yoğun haftasında makine kuyruğuna girmez.",
             },
         ],
         ekBolumler: [
@@ -217,7 +212,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
     "bolge:tuzla": {
         h1: "Tuzla'da Manlift, Telehandler ve Platform Kiralama",
         giris:
-            "Tuzla, Anadolu yakasının sanayi kimliğini iki güçlü karakterle taşır: Türkiye gemi inşa sektörünün yoğunlaştığı tersaneler bölgesi ve deri, kimya, mermer, boya gibi ihtisas alanlarında örgütlenmiş organize sanayi bölgeleri kuşağı. Bu ikili yapı, ekipman talebini ağır sanayi tarafına çeker — yüksek bomlu dizel manliftler, arazi tipi makaslılar, ağır tonajlı forkliftler ve tersane sahalarının vazgeçilmezi telehandler. Deniz kenarında çalışmanın korozyon gerçeği, ağır yüklerin zemin baskısı ve büyük çelik yapıların etrafında manevra gereği, buradaki makine seçimini kent işlerinden tamamen ayırır. Anadolu yakası hub'ımız bu kuşağın taleplerine kısa mesafeden cevap verir; sevkiyatın kısalığı, tersane ve OSB ritminin plansız çıkan acil işlerinde asıl farkı yaratır.",
+            "Tuzla, Anadolu yakasının sanayi kimliğini iki güçlü karakterle taşır: Türkiye gemi inşa sektörünün yoğunlaştığı tersaneler bölgesi ve deri, kimya, mermer, boya gibi ihtisas alanlarında örgütlenmiş organize sanayi bölgeleri kuşağı. Bu ikili yapı, ekipman talebini ağır sanayi tarafına çeker — yüksek bomlu dizel manliftler, arazi tipi makaslılar, ağır tonajlı forkliftler ve tersane sahalarının vazgeçilmezi telehandler. Deniz kenarında çalışmanın korozyon gerçeği, ağır yüklerin zemin baskısı ve büyük çelik yapıların etrafında manevra gereği, buradaki makine seçimini kent işlerinden tamamen ayırır.",
         maddeler: [
             {
                 baslik: "Tersane sahalarında yüksek bom ihtiyacı",
@@ -265,7 +260,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Tersane ritmine uyum: teslim takviminin makinesi",
                 paragraflar: [
-                    "Gemi inşa ve bakım-onarım işleri, teslim tarihine kilitli yürür ve gecikmenin maliyeti büyüktür. Bu ritimde ekipman tedarikçisinin görevi, tersanenin planına esneklikle eşlik etmektir: iş yoğunlaşınca ek makinenin hızla sahaya alınması, iş bitince fazla makinenin bekletilmeden çekilmesi ve vardiya değişimlerine uyan teslim saatleri. Anadolu yakası hub'ının kısa mesafesi bu esnekliğin fiziksel koşuludur — uzaktan yönetilen filo, tersane temposuna yetişemez.",
+                    "Gemi inşa ve bakım-onarım işleri, teslim tarihine kilitli yürür ve gecikmenin maliyeti büyüktür. Bu ritimde ekipman tedarikçisinin görevi, tersanenin planına esneklikle eşlik etmektir: iş yoğunlaşınca ek makinenin hızla sahaya alınması, iş bitince fazla makinenin bekletilmeden çekilmesi ve vardiya değişimlerine uyan teslim saatleri.",
                     "Uzun dönemli işlerde ise konaklama modeli devreye girer: makine sahada kalır, bakım yerinde yapılır ve kullanım günleri üzerinden şeffaf takip yürür. İki modelin karması — çekirdek makineler konaklamalı, tepe yükü turlu — tersane ölçeğinde en verimli kurgudur.",
                 ],
             },
@@ -301,7 +296,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Acil bir arıza için birkaç saat içinde makine gelebilir mi?",
                 cevap:
-                    "Anadolu yakası hub'ının varlık nedeni budur: bölge parkında hazır bekleyen makine, Tuzla aksına kısa mesafeden sevk edilir ve şehir dışından veya karşı yakadan gelen alternatiflerin katlanacağı köprü-trafik belirsizliği devreden çıkar. Aciliyet bildirilirken üç bilgi hızlandırır: işin kotu, saha tipi (tersane, OSB, açık stok) ve varsa tesis giriş prosedürü. Park durumuna göre gerçekçi varış saati verilir — 'hemen geliyoruz' yerine tutulan saat sözü, acil işin asıl ihtiyacıdır.",
+                    "Aciliyet bildirilirken üç bilgi hızlandırır: işin kotu, saha tipi (tersane, OSB, açık stok) ve varsa tesis giriş prosedürü. Park durumuna göre gerçekçi varış saati verilir — 'hemen geliyoruz' yerine tutulan saat sözü, acil işin asıl ihtiyacıdır.",
             },
             {
                 soru: "Deniz kenarında uzun süre kalan makinede arıza riski artmaz mı? Bu bizim sorumluluğumuza mı yazılır?",
@@ -316,7 +311,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
     "bolge:pendik": {
         h1: "Pendik'te Platform, Forklift ve Manlift Kiralama",
         giris:
-            "Pendik, Anadolu yakasının ulaşım kapısıdır: Sabiha Gökçen Havalimanı'nın hemen komşuluğu, Kurtköy aksında büyüyen sanayi ve teknoloji yerleşkeleri, sahilde marina ve feribot bağlantısı, iç kesimde ise lojistik ve üretim tesislerinin karışık dokusu. Havalimanı çevresinin çekim gücü, ilçeye kargo-lojistik yatırımlarını ve teknoloji odaklı üretim tesislerini toplamıştır; ekipman talebi de bu profili izler — depo içi makaslı ve forklift işleri, tesis cephe ve saha aydınlatması, hangar-antrepo yüksek kot erişimi ve teknoloji binalarının hassas iç mekân kalemleri. Anadolu yakası hub'ımızın Pendik aksına erişimi hem sahil yolundan hem otoyol bağlantısından kısadır; havalimanı ekosisteminin saat hassasiyeti yüksek işlerinde bu çift güzergâh, teslim saatini trafiğe karşı sigortalar.",
+            "Pendik, Anadolu yakasının ulaşım kapısıdır: Sabiha Gökçen Havalimanı'nın hemen komşuluğu, Kurtköy aksında büyüyen sanayi ve teknoloji yerleşkeleri, sahilde marina ve feribot bağlantısı, iç kesimde ise lojistik ve üretim tesislerinin karışık dokusu. Havalimanı çevresinin çekim gücü, ilçeye kargo-lojistik yatırımlarını ve teknoloji odaklı üretim tesislerini toplamıştır; ekipman talebi de bu profili izler — depo içi makaslı ve forklift işleri, tesis cephe ve saha aydınlatması, hangar-antrepo yüksek kot erişimi ve teknoloji binalarının hassas iç mekân kalemleri.",
         maddeler: [
             {
                 baslik: "Havalimanı çevresi lojistik tesislerinde çalışma",
@@ -336,7 +331,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Karışık sanayi dokusunda esnek makine planı",
                 metin:
-                    "İlçenin iç kesimlerinde irili ufaklı üretim tesisleri, depolar ve atölyeler karışık bir doku oluşturur ve talep çeşitliliği yüksektir: bir gün çelik konstrüksiyon montajı için dizel eklemli, ertesi gün depo düzenlemesi için forklift, sonraki hafta çatı onarımı için makaslı. Hub parkının çok tipli yapısı bu çeşitliliği tek kaynaktan karşılar; müşteri tarafında ekipman ihtiyacı hangi tipte çıkarsa çıksın muhatap değişmez.",
+                    "İlçenin iç kesimlerinde irili ufaklı üretim tesisleri, depolar ve atölyeler karışık bir doku oluşturur ve talep çeşitliliği yüksektir: bir gün çelik konstrüksiyon montajı için dizel eklemli, ertesi gün depo düzenlemesi için forklift, sonraki hafta çatı onarımı için makaslı.",
             },
             {
                 baslik: "Çift güzergâh avantajıyla sevkiyat güvencesi",
@@ -405,7 +400,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Farklı tarihlerde forklift, makaslı ve eklemli gerekecek; toplu anlaşma mümkün mü?",
                 cevap:
-                    "Mümkün ve önerilen budur: dönem boyunca çıkacak ihtiyaçlar (tip, tahmini süre, tahmini tarih) kabaca listelenir, birim şartlar tek çerçevede bağlanır ve her makine kendi tarihinde tek bildirimle gelir. Çerçevenin size getirisi üçlüdür: fiyat öngörüsü, öncelikli rezervasyon ve tek muhatap. Bize getirisi ise planlamadır — bölge parkı sizin dönem ihtiyacınızı bilerek yönetilir. Tahmin tutmazsa sorun değil; çerçeve, taahhüt değil öncelik düzenidir ve kullanmadığınız kalem fatura üretmez.",
+                    "Mümkün ve önerilen budur: dönem boyunca çıkacak ihtiyaçlar (tip, tahmini süre, tahmini tarih) kabaca listelenir, birim şartlar tek çerçevede bağlanır ve her makine kendi tarihinde tek bildirimle gelir. Çerçevenin size getirisi üçlüdür: fiyat öngörüsü, öncelikli rezervasyon ve tek muhatap. Tahmin tutmazsa sorun değil; çerçeve, taahhüt değil öncelik düzenidir ve kullanmadığınız kalem fatura üretmez.",
             },
         ],
         kaynak:
@@ -415,7 +410,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
     "bolge:gebze": {
         h1: "Gebze'de Manlift, Forklift ve Platform Kiralama",
         giris:
-            "Gebze, İstanbul ile Kocaeli arasındaki sanayi kuşağının ağırlık merkezidir: D-100 ve TEM'in taşıdığı çift otoyol aksı, çevresinde organize sanayi bölgeleri, serbest bölge ve Türkiye'nin en yoğun lojistik depo stoklarından birini toplamıştır. Bu yoğunluk, ekipman kiralamada kendine özgü bir pazar yaratır: antrepo ve dağıtım merkezlerinin bitmeyen iç işleri, üretim tesislerinin bakım-yatırım kalemleri, yeni depo inşaatlarının şantiye dönemi ihtiyaçları ve hepsinin ortasında kesintisiz akan ağır nakliye trafiği. Hub modelimizin doğu kanadı bu kuşağa hizmet için konumlanmıştır; İstanbul içinden çıkıp trafik dalgasıyla boğuşan sevkiyat yerine, kuşağın kendi içinden kısa mesafeli teslimat — Gebze ölçeğinde farkı yaratan, makineden önce bu coğrafi kurgudur.",
+            "Gebze, İstanbul ile Kocaeli arasındaki sanayi kuşağının ağırlık merkezidir: D-100 ve TEM'in taşıdığı çift otoyol aksı, çevresinde organize sanayi bölgeleri, serbest bölge ve Türkiye'nin en yoğun lojistik depo stoklarından birini toplamıştır. Bu yoğunluk, ekipman kiralamada kendine özgü bir pazar yaratır: antrepo ve dağıtım merkezlerinin bitmeyen iç işleri, üretim tesislerinin bakım-yatırım kalemleri, yeni depo inşaatlarının şantiye dönemi ihtiyaçları ve hepsinin ortasında kesintisiz akan ağır nakliye trafiği.",
         maddeler: [
             {
                 baslik: "Dağıtım merkezlerinde yüksek raf işleri",
@@ -435,7 +430,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Çift otoyol aksında nakliye planlaması",
                 metin:
-                    "D-100 ve TEM, kuşağın iki ana damarıdır ve ikisinin de yoğun saatleri vardır; makine sevkiyatı bu ritmi okuyarak planlanır. Kuşak içi kısa mesafeler saatten bağımsız rahat akar — asıl planlama, İstanbul yönünden veya yönüne yapılan geçişlerde gerekir ve bu geçişler mümkünse taleple değil önceden konumlanmayla çözülür: makine, işin çıkacağı bölgenin parkında zaten bekliyor olur. Hub modelinin özü budur; sevkiyat sorunu, sevkiyat başlamadan çözülür.",
+                    "D-100 ve TEM, kuşağın iki ana damarıdır ve ikisinin de yoğun saatleri vardır; makine sevkiyatı bu ritmi okuyarak planlanır. Kuşak içi kısa mesafeler saatten bağımsız rahat akar — asıl planlama, İstanbul yönünden veya yönüne yapılan geçişlerde gerekir ve bu geçişler mümkünse taleple değil önceden konumlanmayla çözülür: makine, işin çıkacağı bölgenin parkında zaten bekliyor olur.",
             },
             {
                 baslik: "OSB ve serbest bölge giriş düzenleri",
@@ -499,7 +494,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "İstanbul'dan mı geliyorsunuz? Trafik teslimatı geciktirir mi?",
                 cevap:
-                    "Hayır — modelin özü tam olarak bu soruya cevaptır: Gebze kuşağına hizmet, İstanbul içinden yola çıkan araçlarla değil, kuşağın kendi bölge parkından yapılır. Kuşak içi mesafeler kısadır ve otoyol dalgalanmasından görece bağımsızdır; teslim saatleri bu yüzden dar aralıkla verilebilir. İstanbul yakalarıyla kuşak arasında makine kaydırma gerektiğinde bu geçişler gece-erken sabah pencerelerinde, talep gelmeden önce yapılır. Sizin gördüğünüz sonuç, saatinde kapınızda duran makinedir.",
+                    "Kuşak içi mesafeler kısadır ve otoyol dalgalanmasından görece bağımsızdır; teslim saatleri bu yüzden dar aralıkla verilebilir. İstanbul yakalarıyla kuşak arasında makine kaydırma gerektiğinde bu geçişler gece-erken sabah pencerelerinde, talep gelmeden önce yapılır. Sizin gördüğünüz sonuç, saatinde kapınızda duran makinedir.",
             },
             {
                 soru: "Tedarikçi onay sürecimiz uzun; bu süreçte işlerimiz nasıl yürür?",
@@ -514,7 +509,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
     "bolge:gosb": {
         h1: "GOSB'de Platform ve Manlift Kiralama",
         giris:
-            "Gebze Organize Sanayi Bölgesi, sanayi kuşağının planlı ve kurumsal yüzüdür: geniş parseller üzerinde modern üretim tesisleri, düzenli iç yol ağı, tanımlı altyapı ve ağırlıklı olarak kurumsal ölçekte firmalar. Bu profil, ekipman kiralamayı da kendine benzetir — burada iş, telefonla çağrılan makineden çok, planlı bakım takvimlerine, yatırım projelerine ve tedarikçi yönetim sistemlerine eklemlenmiş bir hizmet olarak yürür. Tesisler yüksek tavanlı üretim holleri, otomasyon hatları ve nitelikli teknik kadrolarla çalışır; ekipmandan bekledikleri de aynı standarttır: bakımlı makine, belgeli operatör, tanımlı süreç. Hub modelimiz GOSB'e iki şey taşır: bölge parkından kısa mesafeli hızlı sevkiyat ve kurumsal tedarik süreçlerinin gerektirdiği evrak-kayıt olgunluğu.",
+            "Gebze Organize Sanayi Bölgesi, sanayi kuşağının planlı ve kurumsal yüzüdür: geniş parseller üzerinde modern üretim tesisleri, düzenli iç yol ağı, tanımlı altyapı ve ağırlıklı olarak kurumsal ölçekte firmalar. Bu profil, ekipman kiralamayı da kendine benzetir — burada iş, telefonla çağrılan makineden çok, planlı bakım takvimlerine, yatırım projelerine ve tedarikçi yönetim sistemlerine eklemlenmiş bir hizmet olarak yürür. Tesisler yüksek tavanlı üretim holleri, otomasyon hatları ve nitelikli teknik kadrolarla çalışır; ekipmandan bekledikleri de aynı standarttır: bakımlı makine, belgeli operatör, tanımlı süreç.",
         maddeler: [
             {
                 baslik: "Yüksek tavanlı üretim hollerinde erişim",
@@ -562,15 +557,15 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Duruş haftası: yılın en planlı beş günü",
                 paragraflar: [
-                    "Kurumsal tesisin yıllık duruşu, ekipman tedarikçisi için yılın en kritik sınavıdır: onlarca iş kalemi, birden fazla ekip ve sayılı gün. Hazırlığımız duruştan haftalar önce başlar — kalem listesi üzerinden makine-saat planı çıkarılır, hangi holde hangi makinenin hangi ekiple çalışacağı saat bazında çizilir, yedek makine duruş boyunca bölge parkında rezerve tutulur ve arıza senaryosunun cevabı önceden bellidir. Duruş sabahı park yerleşmiş, operatörler brifingden geçmiş olur.",
+                    "Kurumsal tesisin yıllık duruşu, ekipman tedarikçisi için yılın en kritik sınavıdır: onlarca iş kalemi, birden fazla ekip ve sayılı gün. Duruş sabahı park yerleşmiş, operatörler brifingden geçmiş olur.",
                     "Bu hazırlığın ölçülebilir karşılığı, duruşun plan dışı uzamamasıdır. Üretim kaybının saatlik maliyeti düşünüldüğünde, ekipman planındaki titizlik duruş bütçesinin en ucuz sigortasıdır.",
                 ],
             },
             {
                 baslik: "Uzun dönemli tesis ortaklığı modeli",
                 paragraflar: [
-                    "GOSB profilindeki tesislerle en verimli çalışma biçimi, işlem bazlı değil dönem bazlı ilişkidir: yıllık çerçeve içinde rutin bakım kalemleri, duruş paketi ve plansız ihtiyaçlar tek düzende yönetilir. Çerçevenin tesise getirisi net fiyat öngörüsü, öncelikli makine erişimi ve sıfırlanmış işlem maliyetidir; bize getirisi ise öngörülebilir talep planıdır — bölge parkının kompozisyonu, çerçeveli tesislerin yıllık ritmine göre kurulur.",
-                    "Bu karşılıklılık, hub modelinin kurumsal ayağıdır: park yatırımı talebi bilinen bölgeye yapılır ve tesis, ihtiyaç anında makineyi beklemez. İlişki derinleştikçe keşif maliyeti de erir — tesisin holleri, prosedürleri ve ekipleri bilinir hâle gelir ve her yeni iş, kurulu bilginin üzerine eklenir.",
+                    "GOSB profilindeki tesislerle en verimli çalışma biçimi, işlem bazlı değil dönem bazlı ilişkidir: yıllık çerçeve içinde rutin bakım kalemleri, duruş paketi ve plansız ihtiyaçlar tek düzende yönetilir.",
+                    "İlişki derinleştikçe keşif maliyeti de erir — tesisin holleri, prosedürleri ve ekipleri bilinir hâle gelir ve her yeni iş, kurulu bilginin üzerine eklenir.",
                 ],
             },
         ],
@@ -638,7 +633,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Denetim ve müşteri ziyareti hazırlıkları",
                 metin:
-                    "Ana sanayi denetimleri ve müşteri ziyaretleri öncesinde tesisler görsel ve teknik hazırlık yapar: aydınlatma tamamlama, tabela-işaretleme yenileme, yüksek nokta temizlik erişimi ve saha düzenlemeleri. Bu işler kısa sürelidir ama tarihi kesindir — ziyaret günü ertelenemez. Kesin tarihli kısa işler için hub yakınlığı belirleyicidir: makine bölge parkından günübirlik gelir, iş biter, saha ziyarete hazır teslim edilir. Hazırlık kalemlerini tek güne toplamak, bu işlerin standart ekonomisidir.",
+                    "Ana sanayi denetimleri ve müşteri ziyaretleri öncesinde tesisler görsel ve teknik hazırlık yapar: aydınlatma tamamlama, tabela-işaretleme yenileme, yüksek nokta temizlik erişimi ve saha düzenlemeleri. Bu işler kısa sürelidir ama tarihi kesindir — ziyaret günü ertelenemez. Hazırlık kalemlerini tek güne toplamak, bu işlerin standart ekonomisidir.",
             },
         ],
         ekBolumler: [
@@ -661,7 +656,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Tam zamanında teslimatın ekipman karşılığı",
                 paragraflar: [
-                    "Otomotiv zincirinde çalışan tesis, tedarikçisinden kendi disiplinini bekler ve biz bu beklentiyi hizmetin tanımı sayarız: teslim saati dakikayla verilir ve tutulur, operatör vardiya başlamadan sahada olur, makine arızasında değişim süresi tanımlıdır ve pencere kaybettirmez, iş bitiminde saha üretime hazır teslim edilir. Bu standardın arkasındaki mekanizma bölge parkıdır — kısa mesafe, dar zaman aralığına gerçekçi taahhüt vermeyi mümkün kılar.",
+                    "Otomotiv zincirinde çalışan tesis, tedarikçisinden kendi disiplinini bekler ve biz bu beklentiyi hizmetin tanımı sayarız: teslim saati dakikayla verilir ve tutulur, operatör vardiya başlamadan sahada olur, makine arızasında değişim süresi tanımlıdır ve pencere kaybettirmez, iş bitiminde saha üretime hazır teslim edilir.",
                     "Aynı disiplinin kayıt yüzü de vardır: her işin saat bazlı kaydı tutulur ve tesisin kendi raporlama sistemine veri sağlanabilir. Otomotiv kültüründe ölçülmeyen iş yapılmamış sayılır; ekipman hizmetinin de ölçülebilir olması bu kültüre uyumun gereğidir.",
                 ],
             },
@@ -687,12 +682,12 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Model geçişimiz altı haftalık; bu dönemde kaç makine gerekeceğini şimdiden bilemiyoruz. Nasıl anlaşırız?",
                 cevap:
-                    "Esnek park rezervasyonuyla: geçiş takviminiz üzerinden tahmini park (örneğin çekirdek platformlar artı değişken forklift ihtiyacı) tanımlanır, çekirdek makineler döneme kesin rezerve edilir ve değişken kısım için bölge parkından öncelikli erişim hakkı bağlanır — ihtiyaç çıktığında makine kısa bildirimle gelir, çıkmazsa fatura üretmez. Otomotiv geçiş dönemlerinin belirsizliği bizim için bilinen bir çalışma koşuludur; model, kesinliği sizden istemek yerine esnekliği bizden vermek üzerine kuruludur.",
+                    "Otomotiv geçiş dönemlerinin belirsizliği bizim için bilinen bir çalışma koşuludur; model, kesinliği sizden istemek yerine esnekliği bizden vermek üzerine kuruludur.",
             },
             {
                 soru: "Ana sanayi denetimimiz on gün sonra; birikmiş saha işlerini yetiştirebilir miyiz?",
                 cevap:
-                    "Yetiştirilir — kesin tarihli hazırlık işi bizim sık koştuğumuz parkurdur: kalem listesi (aydınlatma eksikleri, işaretleme, yüksek nokta temizliği, saha düzeni) hızla çıkarılır, işler bir-iki güne kümelenir ve makine bölge parkından günübirlik gelir. On günlük ufukta kritik olan başlama hızıdır; listeyi bugün paylaşırsanız plan yarın kurulur ve denetimden önce tamponlu bitirilir. Denetim gününe iş bırakmak riskli olduğundan, takvim her zaman en az bir gün yedekle kurulur.",
+                    "On günlük ufukta kritik olan başlama hızıdır; listeyi bugün paylaşırsanız plan yarın kurulur ve denetimden önce tamponlu bitirilir. Denetim gününe iş bırakmak riskli olduğundan, takvim her zaman en az bir gün yedekle kurulur.",
             },
             {
                 soru: "Kalıp taşıma için forklift kiralayacağız; kalıplarımız çok ağır, neye dikkat etmeliyiz?",
@@ -712,7 +707,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
     "bolge:dilovasi": {
         h1: "Dilovası'nda Manlift, Telehandler ve Forklift Kiralama",
         giris:
-            "Dilovası, sanayi kuşağının en ağır tonlu durağıdır: metal, kimya, boya ve enerji ağırlıklı tesislerin yoğunlaştığı organize sanayi bölgeleri, liman geri sahasıyla iç içe çalışır ve buradaki ekipman talebi, hafif kent işlerinin tam karşı kutbunda durur. Yüksek çelik konstrüksiyonlar, tank ve silo yapıları, ağır yük trafiği, tozlu ve zorlu saha zeminleri — bu koşullar makine seçimini dizel arazi sınıfına, yüksek tonaja ve dayanıklılığa çeker. Deniz yakınlığının korozyon etkisi ile sanayi ortamının toz-kimyasal yükü üst üste biner ve bakım disiplinini buradaki hizmetin merkezine koyar. Hub modelimizin bu aksdaki karşılığı nettir: ağır sanayinin plansız çıkan acil ihtiyaçlarına kısa mesafeden, sahanın dilini bilen ekipman ve operatörle cevap vermek.",
+            "Dilovası, sanayi kuşağının en ağır tonlu durağıdır: metal, kimya, boya ve enerji ağırlıklı tesislerin yoğunlaştığı organize sanayi bölgeleri, liman geri sahasıyla iç içe çalışır ve buradaki ekipman talebi, hafif kent işlerinin tam karşı kutbunda durur. Yüksek çelik konstrüksiyonlar, tank ve silo yapıları, ağır yük trafiği, tozlu ve zorlu saha zeminleri — bu koşullar makine seçimini dizel arazi sınıfına, yüksek tonaja ve dayanıklılığa çeker. Deniz yakınlığının korozyon etkisi ile sanayi ortamının toz-kimyasal yükü üst üste biner ve bakım disiplinini buradaki hizmetin merkezine koyar.",
         maddeler: [
             {
                 baslik: "Ağır sanayi tesislerinde yüksek kot erişimi",
@@ -764,13 +759,6 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "Bu seçiciliğin nedeni tecrübeyle sabittir: ağır sahada küçük operatör hatası büyük sonuç doğurur ve doğru operatör, sahadaki en etkili güvenlik ekipmanıdır.",
                 ],
             },
-            {
-                baslik: "Acil arıza müdahalesinde bölge parkının rolü",
-                paragraflar: [
-                    "Ağır sanayi tesislerinde plansız duruş pahalıdır ve arıza kaynaklı ekipman ihtiyacı saat toleransıyla gelir: bir konveyör hattının üst bağlantısı, bir tank vanasının erişimi, bir aydınlatma direğinin devrilme riski. Bölge parkının bu aksa yakınlığı, acil taleplerin gerçekçi saat sözüyle karşılanmasını sağlar — makine uzaktan yola çıkmaz, kuşağın içinden gelir. Acil müdahalede istenen üç bilgi standarttır: erişim kotu ve engel durumu, saha zemini, tesis giriş prosedürü.",
-                    "Acil işin ikinci yarısı da planlıdır: müdahale biten iş, kalıcı çözüm gerektiriyorsa (tekrarlayan arıza, yapısal sorun) takip işi planlı pencereye yazılır ve aynı saha bilgisiyle, keşif tekrarına gerek kalmadan yürütülür.",
-                ],
-            },
         ],
         sss: [
             {
@@ -796,7 +784,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Gece tesisimizde acil bir durum çıkarsa ulaşabilir miyiz?",
                 cevap:
-                    "Acil hattımız bunun içindir: gece bildirilen talep, bölge parkının durumuna göre gerçekçi varış saatiyle cevaplanır ve ağır sanayi acilinde önceliklendirme uygulanır — güvenlik riski taşıyan durumlar (devrilme riski, askıda yük, kritik sistem arızası) sıranın başına alınır. Gece müdahalesinde tesisinizin gece giriş protokolü belirleyicidir; düzenli çalıştığımız tesislerde bu protokoller kayıtlı olduğundan gece girişi vakit kaybettirmez. İlk kez çalışacağımız tesislerde ise gündüz kurulan bir tanışma keşfi, gecenin sigortasıdır.",
+                    "Gece müdahalesinde tesisinizin gece giriş protokolü belirleyicidir; düzenli çalıştığımız tesislerde bu protokoller kayıtlı olduğundan gece girişi vakit kaybettirmez. İlk kez çalışacağımız tesislerde ise gündüz kurulan bir tanışma keşfi, gecenin sigortasıdır.",
             },
             {
                 soru: "Uzun dönem kiralamada bakımı kim üstlenir? Sahamız makineyi hırpalıyor.",
@@ -811,7 +799,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
     "bolge:mahmutbey": {
         h1: "Mahmutbey'de Platform ve Forklift Kiralama",
         giris:
-            "Mahmutbey, Avrupa yakasının kent içi lojistik ve tekstil kuşağının düğüm noktasında durur: TEM bağlantılarının kavşağındaki konumu, çevresine dağıtım depoları, tekstil-konfeksiyon işletmeleri ve toptan ticaret tesislerini toplamıştır. Bu doku, şehir dışı lojistik bölgelerinden önemli bir farkla ayrılır — burada depo, kentin içindedir: dar servis yolları, karışık araç-yaya trafiği, komşu parsellerle bitişik düzen ve günün büyük kısmında yüklü arterler. Ekipman operasyonu bu kent içi gerçeğe göre kurulur: sevkiyat saat penceresiyle planlanır, makine sahada verimli saatlere sıkıştırılır ve kısa mesafeli hub sevkiyatı, trafiğin çalınan zamanını geri kazandırır. Tekstil yükünün kendine özgü istif düzeni ile depo yapılarının yüksek raf işleri, buradaki makine karmasının iki ana eksenidir.",
+            "Mahmutbey, Avrupa yakasının kent içi lojistik ve tekstil kuşağının düğüm noktasında durur: TEM bağlantılarının kavşağındaki konumu, çevresine dağıtım depoları, tekstil-konfeksiyon işletmeleri ve toptan ticaret tesislerini toplamıştır. Bu doku, şehir dışı lojistik bölgelerinden önemli bir farkla ayrılır — burada depo, kentin içindedir: dar servis yolları, karışık araç-yaya trafiği, komşu parsellerle bitişik düzen ve günün büyük kısmında yüklü arterler. Tekstil yükünün kendine özgü istif düzeni ile depo yapılarının yüksek raf işleri, buradaki makine karmasının iki ana eksenidir.",
         maddeler: [
             {
                 baslik: "Kent içi depo kuşağında çalışma düzeni",
@@ -831,7 +819,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "TEM kavşağı konumunun sevkiyat değeri",
                 metin:
-                    "Mahmutbey'in kavşak konumu, hub sevkiyatının bu aksta özellikle hızlı çalışmasını sağlar: bölge parkından çıkan araç, ana artere kısa bağlantıyla ulaşır ve ilçe içi dağılım dakikalarla ölçülür. Trafik dalgası planlamada yine hesaba katılır — sabah ve akşam tepe saatleri sevkiyata kapalı pencere sayılır, teslimatlar erken sabah veya gün ortasına yazılır. Kavşak yakınlığının müşteriye yansıyan hâli basittir: aynı gün talep, çoğu zaman aynı gün teslim.",
+                    "Trafik dalgası planlamada yine hesaba katılır — sabah ve akşam tepe saatleri sevkiyata kapalı pencere sayılır, teslimatlar erken sabah veya gün ortasına yazılır. Kavşak yakınlığının müşteriye yansıyan hâli basittir: aynı gün talep, çoğu zaman aynı gün teslim.",
             },
             {
                 baslik: "Toptan ticaret tesislerinde karma ihtiyaçlar",
@@ -907,303 +895,10 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             "Elle yazıldı — 2026-08-12. Mahmutbey'in TEM kavşağı konumu ve lojistik-tekstil ağırlıklı doku kamuya açık bilgidir; yıllık ritim anlaşması, gece bölge planı ve ortak alan koordinasyonu firma pratiğidir.",
     },
 
-    "bolge:istanbul-geneli": {
-        h1: "İstanbul Genelinde Bölgesel Hub Modeliyle Makine Kiralama",
-        giris:
-            "İstanbul'da iş makinesi kiralamanın asıl problemi makine değil, coğrafyadır: iki kıtaya yayılmış, boğazla bölünmüş, günde milyonlarca aracın hareket ettiği bir megakentte 'depodan sahaya makine göndermek' basit bir nakliye işi olmaktan çıkar. Tek merkezli klasik modelde makine, kentin bir ucundan diğerine saatler süren ve trafiğe göre öngörülemeyen yolculuklar yapar; teslim saati sözü zayıflar, nakliye maliyeti kabarır ve acil işler karşılanamaz hâle gelir. Bölgesel hub modeli bu problemin yapısal cevabıdır: makine parkı tek merkezde değil, kentin iş üreten bölgelerine dağıtılmış hub'larda konumlanır — Avrupa yakasının sanayi ve lojistik aksları, Anadolu yakasının tersane-havalimanı-sanayi hattı ve doğudaki Gebze kuşağı. Talep hangi bölgeden gelirse, makine o bölgenin parkından çıkar; boğaz geçişi, trafik dalgası ve uzun yol, müşterinin problemi olmaktan çıkar.",
-        maddeler: [
-            {
-                baslik: "İki yaka gerçeği ve geçiş planlaması",
-                metin:
-                    "Yakalar arası ağır araç geçişi, İstanbul'un en kritik lojistik denklemidir: köprülerin ağır vasıta kuralları ve saat kısıtları, geçişi her an mümkün bir rutin olmaktan çıkarır ve plansız yaka değiştirme, teslimatı saatlerce sarkıtabilir. Hub modeli bu denklemi taleple değil stokla çözer: her yakanın parkı kendi talebini karşılayacak biçimde kurulur ve yaka geçişleri, müşteri talebi geldiğinde değil park dengelemesi gerektiğinde — gece ve düşük trafik pencerelerinde, planlı olarak — yapılır.",
-            },
-            {
-                baslik: "Bölge parkı kompozisyonunun mantığı",
-                metin:
-                    "Her hub'ın makine karması, bölgesinin iş profilini yansıtır: lojistik ağırlıklı bölgelerde akülü makaslı ve forklift yoğun park, ağır sanayi akslarında dizel eklemli ve telehandler ağırlığı, kent merkezli akslarda kompakt sınıf. Bu kompozisyon sabit değildir — mevsimlik talep desenleri (sezon dönüşleri, duruş dönemleri, inşaat temposu) izlenir ve park, talebin önüne geçecek biçimde dönemsel ayarlanır. Doğru kompozisyon, 'makine var ama yanlış tip' problemini kökten önler.",
-            },
-            {
-                baslik: "Çok makine tipli tek tedarik hattı",
-                metin:
-                    "Megakent ölçeğindeki işler nadiren tek makine tipiyle biter: bir tesis projesi aynı ay içinde manlift, forklift ve telehandler isteyebilir; bir zincir işletme, farklı ilçelerdeki şubeleri için eş zamanlı platform talep edebilir. Filo yapımız bu çok tipliliği tek sözleşme ve tek muhatapla karşılar — tip fark etmeksizin talep aynı hatta düşer, en yakın hub'ın parkından karşılanır ve koordinasyon yükü müşteri tarafına geçmez. Kurumsal tedarikte bu tekillik, işlem maliyetini görünür biçimde düşürür.",
-            },
-            {
-                baslik: "Trafik verisiyle çalışan sevkiyat düzeni",
-                metin:
-                    "İstanbul trafiği kaotik görünür ama desenlidir: tepe saatler, okul dönemleri, hava koşulu etkileri ve arter bazlı yoğunluk ritimleri büyük ölçüde öngörülebilirdir. Sevkiyat düzenimiz bu desenleri okur — teslimatlar tepe saatlerin dışına yazılır, güzergâhlar günün verisine göre seçilir ve kritik saatli işlerde makine, pencereden önce bölgeye alınıp yakında bekletilir. Kısa hub mesafeleri bu esnekliğin temelidir; on kilometrelik sevkiyatın planı, altmış kilometrelik yolculuğun kumarından her zaman güçlüdür.",
-            },
-            {
-                baslik: "Kurumsal ve çok şubeli müşteri yönetimi",
-                metin:
-                    "Kentin genelinde operasyon yürüten kurumsal müşteriler — zincir marketler, banka şube ağları, telekom saha ekipleri, tesis yönetim şirketleri — ekipman ihtiyacını ilçe ilçe değil, ağ olarak yönetmek ister. Hub modeli bu ihtiyaca doğal uyum sağlar: tüm şubelerin talepleri tek çerçeve sözleşmede toplanır, her talep kendi bölgesinin hub'ından karşılanır ve raporlama (hangi şube, hangi iş, hangi maliyet) merkezî olarak sunulur. Ağ ölçeğinde birim maliyet, tekil taleplerin toplamının belirgin altına iner.",
-            },
-        ],
-        ekBolumler: [
-            {
-                baslik: "Tek merkez ve bölgesel hub karşılaştırması",
-                paragraflar: [
-                    "İki modelin İstanbul koşullarındaki farkı aşağıdadır. Fark, makinede değil coğrafyanın yönetiminde doğar.",
-                ],
-                tablo: {
-                    basliklar: ["Ölçüt", "Tek merkezli model", "Bölgesel hub modeli"],
-                    satirlar: [
-                        ["Teslim süresi", "Trafiğe bağlı, öngörüsü zayıf", "Kısa mesafe, dar aralıklı söz"],
-                        ["Yaka geçişi", "Talep anında, kısıtlara takılır", "Planlı, gece penceresinde"],
-                        ["Nakliye maliyeti", "Mesafeyle büyür", "Bölge içi, düşük ve öngörülebilir"],
-                        ["Acil talep", "Çoğu zaman karşılanamaz", "Bölge parkından saatli cevap"],
-                        ["Makine tipi uyumu", "Merkez stoku ne verirse", "Bölge profiline göre kurulmuş park"],
-                    ],
-                },
-            },
-            {
-                baslik: "Megakentte acil işin anatomisi",
-                paragraflar: [
-                    "Acil ekipman talebinin İstanbul'daki gerçek düşmanı mesafedir: arızalanan bir sistem, devrilme riski taşıyan bir yapı elemanı veya durmuş bir operasyon, saat toleransıyla makine ister ve kent trafiğinde uzaktan gelen makine bu toleransı tüketir. Hub modelinin acil protokolü üç adımda çalışır: talep, konuma göre en yakın hub'a düşer; park durumu anında görünür ve gerçekçi varış saati verilir; makine bölge içi kısa güzergâhtan sahaya iner. Verilen saatin tutulması, modelin en somut sınavıdır ve model bu sınav için tasarlanmıştır.",
-                    "Acil kapasitesinin korunması da bilinçli bir tercihtir: bölge parkları hiçbir zaman yüzde yüz doluluğa bağlanmaz; plansız talebe ayrılan pay, hub modelinin sigorta primidir.",
-                ],
-            },
-            {
-                baslik: "Kentin iş haritasını okumak: hub'ların yerleşim mantığı",
-                paragraflar: [
-                    "Hub yerleşimi rastgele değildir; kentin iş üretim haritasından çıkar: Avrupa yakasında organize sanayi ve lojistik aksları ile kent içi depo kuşakları, Anadolu yakasında tersane bölgesi, havalimanı çevresi ve sanayi hattı, doğuda ise İstanbul'la iç içe çalışan Gebze sanayi kuşağı. Her hub, kendi hinterlandının sektör dokusunu tanır — hangi bölgede hangi iş tipi, hangi mevsimde hangi talep — ve bu tanışıklık, keşiften teslimata her adımı hızlandırır.",
-                    "Model büyüdükçe harita da incelir: yoğunlaşan talep yeni hub noktasını işaret eder ve park, kentin değişen iş coğrafyasını izler. İstanbul sabit bir şehir değildir; ona hizmet eden modelin de sabit olmaması gerekir.",
-                ],
-            },
-        ],
-        sss: [
-            {
-                soru: "Şirketimizin iki yakada da tesisleri var; hangi tesise hangi depodan makine gelir?",
-                cevap:
-                    "Her tesise kendi yakasının hub'ından: Avrupa yakasındaki tesisleriniz Avrupa parkından, Anadolu yakasındakiler Anadolu parkından, Gebze kuşağındakiler doğu parkından karşılanır — hiçbir makineniz boğaz geçişi beklemez. Sizin tarafınızda bu dağılım görünmezdir: tek sözleşme, tek talep hattı, tek raporlama. Eş zamanlı çok tesisli işlerde (örneğin tüm tesislerde aynı hafta denetim hazırlığı) her hub kendi bölgesini paralel çalışır ve iş, tek merkezli modelin asla yetişemeyeceği takvimde biter.",
-            },
-            {
-                soru: "Köprüden ağır makine geçirmek sorun değil mi? Bunun maliyeti bize yansır mı?",
-                cevap:
-                    "Modelin özü bu maliyeti ortadan kaldırmaktır: yakalar arası makine hareketi rutin operasyonun parçası değildir — her yakanın parkı kendi talebini karşılar ve geçişler yalnızca park dengelemesi için, planlı ve düşük trafik pencerelerinde yapılır. Dolayısıyla standart kiralamada size köprü geçişi kaynaklı ek maliyet veya gecikme yansımaz. İstisnai durumlarda (bölge parkında bulunmayan özel bir makinenin diğer yakadan getirilmesi) durum ve varsa maliyet farkı teklifte açıkça yazılır; sürpriz kalem çıkmaz.",
-            },
-            {
-                soru: "Zincir mağara ağımız için yılda yüzlerce küçük iş çıkıyor; bunları tek tek mi talep edeceğiz?",
-                cevap:
-                    "Hayır — ağ sözleşmesi bu hacim için tasarlandı: şube listeniz sisteme tanımlanır, her iş tek satırlık taleple açılır (şube, iş tipi, tarih esnekliği), talep otomatik olarak şubenin bölge hub'ına yönlenir ve aynı bölgedeki işler turlara kümelenerek maliyet düşürülür. Aylık raporda hangi şubede ne yapıldığı, maliyetiyle birlikte tek tabloda görünür. Yüzlerce işin koordinasyonu sizin ekibinizin değil modelin yüküdür; sizin tarafta kalan, talep satırını yazmak ve raporu okumaktır.",
-            },
-            {
-                soru: "Acil durumda gerçekçi varış süresi nedir?",
-                cevap:
-                    "Dürüst cevap: sabit bir rakam yoktur, mekanizma vardır — talebiniz konumunuza en yakın hub'a düşer, o anki park ve trafik durumuna göre size net bir varış saati söylenir ve o saat tutulur. Bölge içi mesafeler kısa olduğu için bu saat, tek merkezli modelin 'trafiğe göre değişir' belirsizliğinden yapısal olarak iyidir. Aciliyet bildirirken konum, iş tipi ve erişim kotu bilgisi süreci hızlandırır. Saat sözü verilirken iyimserlik değil gerçekçilik esastır; acil işte tutulmayan söz, hiç verilmemiş sözden kötüdür.",
-            },
-            {
-                soru: "Uzun süreli bir proje için farklı dönemlerde farklı makineler gerekecek; hub modeli buna nasıl yardım eder?",
-                cevap:
-                    "İki mekanizmayla: birincisi, proje sahanıza en yakın hub'ın parkı proje takviminize göre önden planlanır — hangi ay hangi makineler, rezervasyonla bağlanır; ikincisi, dönem geçişlerinde makine değişimi bölge içi kısa mesafeyle yapılır, yani giden makine ile gelen makine arasında günlerce boşluk oluşmaz. Tek merkezli modelde her makine değişimi bir uzun yol operasyonudur; hub modelinde aynı değişim, bölge içi bir güncellemedir. Proje takviminizi paylaşın; dönem-makine planını çıkaralım.",
-            },
-            {
-                soru: "Bu model fiyata nasıl yansıyor? Bölgesel park tutmak pahalı bir yapı değil mi?",
-                cevap:
-                    "Tersine — modelin ekonomisi müşteri lehine çalışır: nakliye mesafeleri kısaldığı için sevkiyat maliyeti düşer, turlu kümeleme kısa işlerin birim maliyetini iyileştirir, bölge parkının doğru kompozisyonu 'yanlış makine gitti, geri dönüp değişti' kayıplarını yok eder ve tutulan teslim saatleri sizin ekip-vinç-taşeron planlarınızın boşa beklemesini önler. Fiyat listesinde görünmeyen bu son kalem çoğu zaman en büyüğüdür: İstanbul'da bekleyen ekip, ödenen ama çalışmayan paradır. Model, tam da o beklemeyi satın alınmaz kılar.",
-            },
-        ],
-        kaynak:
-            "Elle yazıldı — 2026-08-12. İstanbul'un iki yakalı coğrafyası, köprü ağır vasıta kısıtları ve bölgesel sanayi-lojistik dağılımı kamuya açık bilgidir; hub yerleşimi, park kompozisyonu, ağ sözleşmesi ve acil protokolü firma pratiğidir.",
-    },
-
-    "bolge:esenyurt": {
-        h1: "Esenyurt'a İkitelli Hub'ından Sevkiyat Penceresi ve Rota Planı",
-        giris:
-            "Esenyurt'a makine göndermek, üç hub'lı modelimizde tek bir soruyla başlar: hangi güzergâh, hangi saatte, hangi trafik yükünü taşıyor? İlçe, Avrupa yakası hub'ımızın (İkitelli) doğrudan hizmet alanında yer alır ve aradaki mesafe kent içi standartlara göre kısa sayılsa da, güzergâhın kendine özgü bir davranışı vardır — TEM bağlantılı ana arterler gün içinde iki ayrı yoğunluk dalgası üretir ve bu dalgalar arasındaki boşluk, sevkiyat ekibimizin planladığı asıl pencere olur. Diğer iki hub'ımız — Tuzla ve Gebze — bu ilçeye normal koşulda hizmet vermez; onlardan çıkan bir sevkiyat, boğaz veya uzun kent içi mesafe anlamına gelir ve bu yalnızca İkitelli parkının tükendiği istisnai anlarda devreye girer. Bu sayfa, Esenyurt'a giden bir makinenin hangi hub'dan çıktığını, o hub'dan çıkışın neden zaman kazandırdığını ve sevkiyat penceresinin nasıl kurulduğunu — fiyat değil, saat ve rota üzerinden — anlatır.",
-        maddeler: [
-            {
-                baslik: "İkitelli'den Esenyurt'a güzergâh mantığı",
-                metin:
-                    "İki bölge arasındaki bağlantı, kent içi standartlara göre kısa bir mesafedir ama 'kısa' ile 'hızlı' aynı şey değildir — güzergâh üzerindeki kavşak yoğunluğu, günün belirli saatlerinde bu kısa mesafeyi uzun bir bekleyişe çevirebilir. Sevkiyat ekibimiz bu güzergâhı günlük olarak izler ve iki alternatif rota arasında o günkü duruma göre seçim yapar; tek bir sabit rotaya bağlı kalmak, trafik anlık değiştiğinde teslim saatini riske atar. Rota seçimi, makine yola çıkmadan önce son kez teyit edilir.",
-            },
-            {
-                baslik: "Sevkiyat penceresinin iki ucu: sabah ve öğleden sonra",
-                metin:
-                    "Gün içinde iki dilim, İkitelli'den Esenyurt'a çıkışta belirgin biçimde avantajlıdır: sabah erken saatler ve öğleden sonranın ilk yarısı. Bu iki dilimde ana güzergâh henüz yoğunlaşmamış veya öğle yoğunluğunu atlatmış olur ve makine, kavşaklarda beklemeden sahaya ulaşır. Akşam saatlerine denk gelen teslimatlar ise plan dışına itilir; zorunlu kalınmadıkça bu dilime teslimat yazılmaz. Talep sabah bildirildiğinde, aynı günün ilk penceresine yerleşme ihtimali en yüksektir.",
-            },
-            {
-                baslik: "Diğer iki hub'dan Esenyurt'a çıkış: istisna kuralı",
-                metin:
-                    "Tuzla ve Gebze parkları Esenyurt'a normalde makine göndermez; bu iki hub'ın hinterlandı coğrafi olarak başka yöndedir ve buradan çıkan bir araç, boğaz geçişi veya kent içi uzun mesafe kat eder. Bu kural yalnızca İkitelli parkının o an dolu olduğu ve talebin ertelenemeyecek kadar acil olduğu durumlarda esner — o zaman bile önce parktaki dengeleme imkânı (başka bir işten erken dönen makine) aranır, sonra diğer yakadan çekme değerlendirilir. Bu sıralama, gereksiz köprü trafiğinin önüne geçer ve maliyet katmadan çözüm üretir.",
-            },
-            {
-                baslik: "Aynı güne düşen birden fazla Esenyurt talebi",
-                metin:
-                    "İkitelli hub'ının Esenyurt'a yakınlığı, aynı güne denk gelen birden fazla talebi tek sevkiyat turunda birleştirmeyi mümkün kılar: ilçenin farklı mahallelerindeki işler, coğrafi olarak yakın oldukları için aynı aracın güzergâhına art arda dizilebilir. Bu birleştirme yalnızca ekonomik değil, hızlıdır da — ikinci ve üçüncü teslimat, ilk teslimatın hemen ardından, ayrı bir sevkiyat turu beklemeden gerçekleşir. Talep sırasında 'bu hafta içinde uygun bir gün' esnekliği bildirilirse, bu kümelenmeden en çok yararlanan talep sizinki olur.",
-            },
-            {
-                baslik: "İade sevkiyatında hub'a dönüş rotası",
-                metin:
-                    "Sevkiyat planlaması yalnız gidişi değil dönüşü de kapsar: iş biten makine İkitelli parkına ne zaman ve hangi rotayla döneceğine göre, o park diğer Esenyurt taleplerine ne zaman müsait olacağını bilir. İade saati net bildirilmeyen bir iş, parkın kapasite hesabında belirsizlik yaratır ve bu belirsizlik zincirleme olarak sonraki taleplerin teslim saatini etkileyebilir. Bu yüzden her sevkiyat teklifinde iade penceresi de gidiş penceresi kadar açık yazılır.",
-            },
-        ],
-        ekBolumler: [
-            {
-                baslik: "Esenyurt sevkiyatında üç hub karşılaştırması",
-                paragraflar: [
-                    "Esenyurt'a hizmet açısından üç hub'ın konumu ve rotası aşağıda karşılaştırılmıştır. Normal koşulda yalnız ilk satır işler; diğer ikisi istisnai durum içindir.",
-                ],
-                tablo: {
-                    basliklar: ["Hub", "Esenyurt'a rota karakteri", "Kullanım durumu", "Sevkiyat penceresi"],
-                    satirlar: [
-                        ["İkitelli (Avrupa yakası)", "Doğrudan kara bağlantısı, kısa aks", "Standart, birincil kaynak", "Sabah erken + öğleden sonra ilk yarısı"],
-                        ["Tuzla (Anadolu yakası)", "Köprü/tünel geçişi gerektirir", "Yalnız İkitelli dolu olduğunda", "Köprü trafiği dışı saatler"],
-                        ["Gebze (doğu kuşağı)", "Kent içi uzun mesafe", "Ancak son çare, önceden planlı", "Gece / erken sabah geçişi"],
-                    ],
-                },
-            },
-            {
-                baslik: "Trafik verisiyle çalışan bir sevkiyat ekibi",
-                paragraflar: [
-                    "Esenyurt aksındaki günlük trafik davranışı sabit değildir; okul dönemi, resmi tatil öncesi ve hafta içi-hafta sonu farkı, iyi bilinen dalgayı bile kaydırabilir. Sevkiyat ekibimiz bu yüzden rota kararını bir gün önceden değil, sevkiyat sabahı son bir kez teyit ederek verir. Bu son dakika teyidi, teklifte yazılan pencerenin gerçekten tutulmasının arkasındaki mekanizmadır — sabit bir kural değil, güncellenen bir gözlemdir.",
-                    "Aynı disiplin dönüş yolculuğu için de geçerlidir: makinenin işi bittiği saatte trafik durumu yeniden değerlendirilir ve dönüş rotası buna göre seçilir. Gidiş ve dönüş aynı güzergâhı kullanmak zorunda değildir.",
-                ],
-            },
-            {
-                baslik: "Talebin erken bildirilmesinin sevkiyat üzerindeki etkisi",
-                paragraflar: [
-                    "Bir Esenyurt talebinin sevkiyat gününden önce bildirilmesi, tek başına makinenin varlığından daha çok şeyi etkiler: erken bildirim, o günün İkitelli çıkışlı turuna hangi sırada gireceğinizi belirler ve size en uygun pencereyi seçme şansı verir. Aynı gün bildirilen acil talepler de karşılanır ama sıralamada geriye düşer ve pencere seçeneği daralır — bu, kapasite yetersizliğinden değil, önceden planlanmış turların zaten yola çıkmış olmasından kaynaklanır.",
-                    "Sonuç olarak, sevkiyat penceresi konusunda en fazla kontrolü, en erken bildirilen talep elinde tutar; bu basit kural, ilçedeki tüm mahalleler için aynı şekilde işler.",
-                ],
-            },
-        ],
-        sss: [
-            {
-                soru: "Esenyurt'taki işimize hangi hub'dan makine geliyor, biz nasıl bilebiliriz?",
-                cevap:
-                    "Teklif aşamasında bu bilgi zaten yazılıdır: standart bir Esenyurt talebi İkitelli hub'ından karşılanır ve teklifte hangi parktan çıkacağı, tahmini sevkiyat penceresi ve güzergâh notu birlikte belirtilir. İstisnai bir durumda (İkitelli parkının dolu olması gibi) farklı bir hub devreye girerse, bu durum ve varsa ek süre etkisi size ayrıca söylenir — sessizce değiştirilmez. Sorarsanız, sevkiyatı hangi aracın hangi rotadan yaptığı bilgisi de paylaşılır.",
-            },
-            {
-                soru: "Sabah 8'de teslim istiyoruz, bu mümkün mü?",
-                cevap:
-                    "Genelde evet ve aslında önerdiğimiz saat dilimlerinden biri budur — sabah erken pencere, güzergâhın henüz yoğunlaşmadığı ve İkitelli parkının günün ilk turunu çıkardığı zamandır. Kesin saat için tek koşul, önceki günden bildirim yapılmasıdır; sabah turu bir gece önceden planlanır ve son dakika talepler bu turun dışında kalabilir. Aynı gün 8'den önce bildirilen taleplerde ise gerçekçi bir saat, o sabahki park durumuna göre verilir.",
-            },
-            {
-                soru: "İşimiz öğleden sonra 15:00'te başlıyor; bu saat trafiğe takılır mı?",
-                cevap:
-                    "15:00 civarı genelde öğleden sonranın ilk yarısına denk düşer ve bu dilim, İkitelli-Esenyurt aksında akşam yoğunluğundan önceki görece rahat kısımdır — ama kesin cevap sevkiyat gününün trafik gözlemine bağlıdır. Teklif aşamasında bu saat için gerçekçi bir teslim penceresi verilir; eğer o gün beklenmedik bir yoğunluk varsa (kaza, yol çalışması) sevkiyat ekibi sizi önceden bilgilendirir ve alternatif saat önerir. Sürpriz gecikme yerine önceden haber verilen gecikme tercih edilir.",
-            },
-            {
-                soru: "Mahallemizde aynı hafta iki ayrı işimiz var; ikisini birlikte mi planlamalıyız?",
-                cevap:
-                    "Kesinlikle önerilir — İkitelli hub'ının Esenyurt'a yakınlığı, aynı bölgedeki birden fazla talebin tek sevkiyat turunda birleşmesine izin verir. İki işi aynı haftaya, mümkünse aynı güne bildirirseniz, sevkiyat ekibi bunları art arda güzergâha diziyor ve ikinci teslimat, ilk teslimatın hemen ardından geliyor. Bu hem sizin için hem bizim için daha az sevkiyat turu, daha kısa bekleme demektir. Talep bildirirken ikinci işi de belirtmeniz yeterli.",
-            },
-            {
-                soru: "Makine işimiz bitince ne zaman geri alınıyor, biz mi haber vermeliyiz?",
-                cevap:
-                    "İkisi birlikte işler: iş süresi teklifte baştan belirlenir ve tahmini iade saati plana yazılır, ama işin erken bitmesi veya uzaması durumunda haber vermeniz süreci hızlandırır. Erken biten bir iş bildirildiğinde, makine İkitelli parkına daha erken döner ve o parktaki başka bir Esenyurt talebine daha hızlı yönlenebilir — yani erken haber, yalnızca sizin değil bölgedeki diğer taleplerin de lehinedir. İade saati hiç bildirilmezse, plan baştaki tahmine göre yürütülür.",
-            },
-            {
-                soru: "Acil bir arızamız var, hemen makine gelebilir mi?",
-                cevap:
-                    "İkitelli hub'ının Esenyurt'a yakınlığı tam olarak bu tür durumlar için avantaj sağlar: bölge parkında hazır bekleyen bir makine varsa, kısa mesafe sayesinde diğer iki hub'a göre çok daha hızlı sahaya ulaşır. Talep alındığında önce İkitelli park durumu kontrol edilir ve size gerçekçi bir varış saati söylenir; 'hemen yola çıktı' değil, 'şu saatte orada olur' cevabı verilir. Park o an müsait değilse, dengeleme veya diğer hub seçenekleri değerlendirilir ve size dürüstçe süre farkı bildirilir.",
-            },
-        ],
-        kaynak:
-            "Elle yazıldı — 2026-08-13. Esenyurt'un İstanbul'un Avrupa yakası ilçelerinden biri olduğu ve TEM bağlantılı ana arterlerin gün içi yoğunluk değişimi kamuya açık bilgidir; hub tahsisi, sevkiyat penceresi ve tur kümeleme firma pratiğidir.",
-    },
-
-    "bolge:dudullu-osb": {
-        h1: "Dudullu OSB'ye Tuzla Hub'ından Sevkiyat Rotası",
-        giris:
-            "Dudullu OSB'ye giden bir makinenin hikâyesi, üç hub'lı modelimizde net bir rota sorusuyla başlar: Anadolu yakası hub'ımız olan Tuzla'dan çıkan bir sevkiyat, hangi güzergâhı kullanır ve bu güzergâh günün hangi saatinde en hızlıdır? Dudullu, Anadolu yakasının iç kesiminde, Tuzla'daki sanayi-tersane hattından belirli bir mesafede yer alır ve aradaki bağlantı, Tuzla'nın kıyı aksından OSB'nin iç sanayi dokusuna geçişi içerir — bu geçiş, kıyı yoluyla iç yol ağının kesiştiği noktalarda kendine özgü bir trafik davranışı taşır. Diğer iki hub'ımız — İkitelli ve Gebze — Dudullu'ya normal koşulda hizmet vermez: İkitelli'den çıkan bir araç boğazı geçmek zorunda kalır, Gebze'den çıkan araç ise kent içi uzun bir mesafe kat eder. Bu sayfa, Tuzla'dan Dudullu OSB'ye giden tek bir sevkiyatın rotasının nasıl planlandığını, hangi saatlerin avantajlı olduğunu ve teslim sözünün nasıl korunduğunu anlatır.",
-        maddeler: [
-            {
-                baslik: "Tuzla'dan Dudullu'ya güzergâh seçimi",
-                metin:
-                    "Tuzla hub'ından çıkan bir sevkiyat için Dudullu OSB'ye iki alternatif güzergâh değerlendirilir: kıyı aksını takip edip iç bağlantı yollarından OSB'ye giren rota ve ana kara yolu üzerinden daha kuzeyden dolanan rota. İkisi arasındaki seçim, o günkü trafik yoğunluğuna göre sevkiyat sabahı yapılır — sabit bir 'her zaman bu rota' kuralı yoktur, çünkü iki rotanın da darboğaz noktaları gün içinde yer değiştirebilir. Rota kararı, makine Tuzla parkından çıkmadan hemen önce netleşir.",
-            },
-            {
-                baslik: "OSB'nin vardiya girişleriyle çakışmayan teslim saati",
-                metin:
-                    "Dudullu OSB'nin iç yolları, vardiya giriş-çıkış saatlerinde kendi trafiğini üretir; bu saatlere denk gelen bir teslimat, OSB'nin ana kapısından çıkışta beklemeye girer ve teslim süresi güzergâhtan değil bu son yüz metreden uzar. Sevkiyat planımız bu yüzden vardiya geçiş saatlerini teslim penceresinin dışında tutar — makine ya vardiya başlamadan önce OSB içine girer ya da geçiş yoğunluğu bittikten sonra. Bu ince ayar, Tuzla'dan çıkışın hızlı olmasının OSB kapısında boşa gitmesini önler.",
-            },
-            {
-                baslik: "Diğer hub'lardan Dudullu'ya sevkiyat: istisna ve maliyeti",
-                metin:
-                    "İkitelli veya Gebze parkından Dudullu'ya bir makine gönderilmesi, yalnızca Tuzla parkının o an tükendiği durumlarda gündeme gelir. İkitelli'den çıkan sevkiyat köprü veya tünel geçişini, Gebze'den çıkan sevkiyat ise otoyol üzerinden uzun bir kent içi mesafeyi gerektirir; her iki durumda da süre ve rota farkı teklifte açıkça yazılır ve bu istisna sessizce standart fiyata gizlenmez. Öncelik her zaman Tuzla parkında dengeleme imkânı aramaktır — başka bir işten erken dönen makinenin Dudullu'ya yönlendirilmesi, diğer yakadan çekmekten daha hızlı ve daha ucuzdur.",
-            },
-            {
-                baslik: "OSB içi birden fazla tesise tek turda sevkiyat",
-                metin:
-                    "Dudullu OSB'nin planlı iç yol ağı, aynı güne denk gelen birden fazla teslimatın tek turda birleşmesini kolaylaştırır: OSB kapısından bir kez giren araç, farklı parsellerdeki birkaç tesise sırayla uğrayabilir. Bu, kapı önü bekleme ve giriş prosedürünün yalnız bir kez yaşanması anlamına gelir — her tesis için ayrı bir OSB girişi yapılmaz. Aynı hafta içinde OSB'de birden fazla tesisten talep geldiğinde, sevkiyat ekibi bunları otomatik olarak aynı tura yerleştirmeye çalışır.",
-            },
-            {
-                baslik: "Rota planında geri dönüş ve park müsaitliği",
-                metin:
-                    "Tuzla parkının Dudullu'ya bir sonraki sevkiyatı ne zaman yapabileceği, önceki makinenin ne zaman ve hangi rotayla geri döndüğüne bağlıdır. Bu yüzden her sevkiyat planı, gidiş rotası kadar net bir dönüş rotası da içerir; iade saati belirsiz bırakılan bir iş, Tuzla parkının OSB'ye yönelik sonraki kapasitesini de belirsizleştirir. Rota planlaması, tek yönlü değil çift yönlü bir hesaptır.",
-            },
-        ],
-        ekBolumler: [
-            {
-                baslik: "Dudullu OSB sevkiyatında üç hub karşılaştırması",
-                paragraflar: [
-                    "Dudullu OSB'ye hizmet açısından üç hub'ın rota karakteri aşağıda karşılaştırılmıştır. Standart sevkiyat yalnız ilk satırdan yürür.",
-                ],
-                tablo: {
-                    basliklar: ["Hub", "Dudullu'ya rota karakteri", "Kullanım durumu", "Kritik nokta"],
-                    satirlar: [
-                        ["Tuzla (Anadolu yakası)", "Kıyı aksından iç bağlantıya geçiş", "Standart, birincil kaynak", "OSB vardiya giriş-çıkış saatleri"],
-                        ["İkitelli (Avrupa yakası)", "Köprü/tünel geçişi gerektirir", "Yalnız Tuzla dolu olduğunda", "Köprü trafiği + OSB girişi"],
-                        ["Gebze (doğu kuşağı)", "Otoyol üzerinden uzun kent içi mesafe", "Ancak son çare, önceden planlı", "Otoyol yoğunluğu + OSB girişi"],
-                    ],
-                },
-            },
-            {
-                baslik: "OSB kapısı: rotanın görünmeyen son adımı",
-                paragraflar: [
-                    "Dudullu OSB'ye giden her sevkiyatın gerçek darboğazı çoğu zaman açık yolda değil, OSB'nin kendi giriş kapısındadır — ziyaretçi-araç kaydı, güvenlik kontrolü ve iç yönlendirme, güzergâhın en hızlı geçtiği kısmından sonra ek süre ekleyebilir. Sevkiyat ekibimiz bu son adımı ayrı bir aşama olarak planlar: OSB'ye giriş için gereken bilgiler (araç plakası, sürücü kimliği, varsa tesis onayı) sevkiyat başlamadan önce hazırlanır ki kapıda beklenen süre en aza insin.",
-                    "Bu hazırlık, ilk sevkiyattan sonra hızlanır — OSB'nin kendi kayıt formatı bir kez tanındığında, sonraki teslimatlar için aynı süreç daha az sürtünmeyle işler.",
-                ],
-            },
-            {
-                baslik: "Tuzla parkının Dudullu'ya ayrılan kapasitesi",
-                paragraflar: [
-                    "Tuzla hub'ı yalnız Dudullu'ya değil, tersane bölgesi ve çevresindeki ihtisas OSB'lerine de hizmet verir; bu yüzden Dudullu'ya yönelik sevkiyat, parkın genel kapasitesiyle birlikte planlanır. Talep yoğunluğunun arttığı dönemlerde (örneğin tersanede eş zamanlı büyük bir iş varken) Dudullu'ya ayrılan pay geçici olarak daralabilir; bu durumda sevkiyat ekibi gerçekçi bir teslim penceresi verir ve gecikme riskini önceden bildirir.",
-                    "Düzenli ve tekrar eden Dudullu taleplerinde, talep takviminin önceden paylaşılması, bu tür dönemsel daralmalara karşı en etkili önlemdir; park, bilinen talebi bilinmeyen talebe göre önceliklendirebilir.",
-                ],
-            },
-        ],
-        sss: [
-            {
-                soru: "Dudullu OSB'ye hangi hub'dan makine geliyor?",
-                cevap:
-                    "Standart olarak Tuzla hub'ından — Anadolu yakası parkımız, kıyı aksından OSB'nin iç bağlantı yollarına geçen bir rotayla sevkiyat yapar. Teklifte bu bilgi ve tahmini sevkiyat süresi birlikte yazılır. Tuzla parkının o an dolu olduğu istisnai durumlarda İkitelli veya Gebze devreye girebilir; bu durumda süre farkı ve gerekçesi size açıkça bildirilir, sessiz bir değişiklik yapılmaz.",
-            },
-            {
-                soru: "Vardiya değişim saatimizde teslimat alırsak sorun olur mu?",
-                cevap:
-                    "Bu saatlerde teslimat almanızı önermeyiz ve teklifimiz zaten bu saatleri dışarıda bırakır — vardiya giriş-çıkış saatlerinde OSB'nin ana kapısı kendi trafiğini üretir ve makineniz güzergâhta değil kapı önünde bekler. Sevkiyat penceresi, vardiya geçişinden önceki veya sonraki sakin dilime yerleştirilir. Vardiya saatlerinizi bildirirseniz, bu dilimler teklifte otomatik olarak dışlanır.",
-            },
-            {
-                soru: "OSB içinde iki ayrı parselimiz var, ikisine de aynı gün mü teslimat yapılır?",
-                cevap:
-                    "Genellikle evet ve bu bizim de tercih ettiğimiz senaryodur — OSB kapısından bir kez giren araç, iki parseli sırayla dolaşabilir ve giriş prosedürü tek seferde yaşanır. İki talebi aynı hafta, mümkünse aynı gün bildirirseniz, sevkiyat ekibi bunları tek tura yerleştirmeye çalışır. Parseller arası mesafe ve sıralama, OSB'nin iç yol haritasına göre planlanır.",
-            },
-            {
-                soru: "OSB'ye giriş için önceden bir kayıt yaptırmamız gerekiyor mu?",
-                cevap:
-                    "Tesisinizin kendi giriş prosedürüne bağlıdır ve bu bilgiyi keşif aşamasında sizden alırız. Araç plakası, sürücü kimlik bilgisi ve varsa tesis onay numarası gibi gerekli veriler sevkiyattan önce hazırlanır ki kapıda ek bekleme çıkmasın. İlk sevkiyattan sonra bu süreç bizim tarafımızda kayıtlı kalır ve sonraki teslimatlarda tekrar sıfırdan sorulmaz.",
-            },
-            {
-                soru: "Tersanede yoğun bir dönem varsa bizim sevkiyatımız gecikir mi?",
-                cevap:
-                    "Tuzla parkı birden fazla bölgeye hizmet verdiği için, tersanede eş zamanlı büyük bir iş yaşandığında Dudullu'ya ayrılan kapasite geçici olarak daralabilir. Böyle bir durumda size gerçekçi bir teslim penceresi verilir ve olası gecikme önceden söylenir — son ana kadar beklenmez. Düzenli talebiniz varsa, aylık ihtiyaç takviminizi önceden paylaşmanız, park planlamasında önceliklenmenizi kolaylaştırır.",
-            },
-            {
-                soru: "Acil bir arıza çıkarsa Tuzla'dan Dudullu'ya ne kadar sürede makine gelir?",
-                cevap:
-                    "Kesin bir rakam vermeyiz çünkü o anki park durumu ve OSB giriş yoğunluğu belirleyicidir, ama Tuzla'nın Anadolu yakası içindeki konumu, İkitelli veya Gebze'den gelecek bir alternatife göre yapısal olarak daha hızlıdır. Talebiniz alındığında önce Tuzla park durumu kontrol edilir ve size net bir varış saati söylenir; bu saat verilirken güzergâh ve OSB kapısı birlikte hesaba katılır, yalnızca yol süresi değil.",
-            },
-        ],
-        kaynak:
-            "Elle yazıldı — 2026-08-13. Dudullu OSB'nin Ümraniye'deki konumu ve Tuzla'nın Anadolu yakası sanayi-tersane hattındaki yeri kamuya açık bilgidir; rota seçimi, vardiya penceresi ve OSB giriş hazırlığı firma pratiğidir.",
-    },
-
     "bolge:arnavutkoy": {
-        h1: "Arnavutköy'de Havalimanı Lojistik Aksına Hub Planlaması",
+        h1: "Arnavutköy'de Havalimanı Lojistik Aksına Platform Kiralama",
         giris:
-            "Arnavutköy, İstanbul Havalimanı'nın bulunduğu bölgeye komşuluğuyla, kentin en hızlı değişen lojistik aksadlarından birinin parçası hâline geldi: havalimanı çevresinde büyüyen kargo-lojistik yatırımları, yeni sanayi parselleri ve bu yatırımları besleyen inşaat-altyapı işleri, ilçeye kendine özgü bir ekipman talebi getiriyor. Üç hub'lı modelimizde bu bölgeye en yakın kaynak Avrupa yakası hub'ımız olan İkitelli'dir; aradaki mesafe, havalimanı çevresindeki gelişmekte olan yol bağlantıları üzerinden kat edilir ve bu bağlantıların olgunlaşma düzeyi, bölgenin diğer daha yerleşik ilçelerine göre sevkiyat planını farklı kılar. Bu sayfa, havalimanı lojistik aksının Arnavutköy tarafındaki ekipman ihtiyacını, hangi hub'ın buraya nasıl hizmet verdiğini ve bölgenin gelişmekte olan yapısının sevkiyat planına ne kattığını anlatır — burada anlatılan coğrafi yakınlık kamuya açık bir gerçektir, herhangi bir tesisin içinde konumlandığımız iddiası değildir.",
+            "Arnavutköy, İstanbul Havalimanı'nın bulunduğu bölgeye komşuluğuyla, kentin en hızlı değişen lojistik aksadlarından birinin parçası hâline geldi: havalimanı çevresinde büyüyen kargo-lojistik yatırımları, yeni sanayi parselleri ve bu yatırımları besleyen inşaat-altyapı işleri, ilçeye kendine özgü bir ekipman talebi getiriyor.",
         maddeler: [
             {
                 baslik: "Havalimanı çevresinde büyüyen lojistik dokusu",
@@ -1216,11 +911,6 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "Bölgenin yol bağlantıları hâlâ tamamlanma sürecinde ve bu durum, sabit bir güzergâh varsayımını riskli kılar — bir ay önce kullanılan rota, yeni bir bağlantı yolu açıldığında veya bir kesim çalışmaya kapandığında geçerliliğini yitirebilir. Sevkiyat ekibimiz bu yüzden Arnavutköy taleplerinde güzergâhı her seferinde güncel olarak doğrular ve sabit bir 'her zaman böyle gidilir' kuralına güvenmez. Bu, bölgenin olgunlaşmamış altyapısının doğal bir sonucudur ve zamanla yerleşik bölgelerdeki gibi öngörülebilir hâle gelecektir.",
             },
             {
-                baslik: "İkitelli hub'ından Arnavutköy'e mesafe gerçeği",
-                metin:
-                    "Avrupa yakası hub'ımız, ilçenin diğer bazı yerleşik bölgelerine göre Arnavutköy'e biraz daha uzak sayılabilir; bu mesafe farkı, sevkiyat teklifinde dürüstçe yansıtılır. Bununla birlikte, diğer iki hub'ımıza (Tuzla ve Gebze) kıyasla İkitelli hâlâ en yakın kaynaktır — Anadolu yakasından bir sevkiyat, boğaz geçişine ek olarak kentin kuzeybatı ucuna uzun bir mesafe daha kat etmek zorunda kalır. Bu yüzden Arnavutköy talepleri normal koşulda yalnızca İkitelli parkından karşılanır.",
-            },
-            {
                 baslik: "İnşaat dönemi ile tamamlanmış tesis dönemi arasındaki geçiş",
                 metin:
                     "Bölgedeki bir tesisin inşaat aşamasından işletme aşamasına geçişi, ekipman ihtiyacını da değiştirir: kaba yapı döneminde ağırlıklı telehandler ve arazi tipi platform kullanılırken, tesis tamamlandıkça iç mekân bakım-onarım işleri için akülü sınıf devreye girer. Bu geçiş dönemini önceden bilen bir müşteri, sevkiyat planını da buna göre önceden konuşabilir — hangi ayda hangi ekipman sınıfına geçileceği, keşifte birlikte kabaca çizilir.",
@@ -1228,7 +918,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Bölgenin büyüme hızına uyum sağlayan park kararı",
                 metin:
-                    "Havalimanı çevresi lojistik yatırımlarının hızı, bölgedeki talebi de hızla artırabilir; bu ihtimale karşı İkitelli parkının Arnavutköy'e ayırdığı kapasite, sabit değil izlenen bir büyüklüktür. Talep arttıkça bölgeye ayrılan park payı gözden geçirilir; bu, bölgenin gelişimine ekipman tedarikinin geride kalmaması için gerekli bir esnekliktir.",
+                    "Talep arttıkça bölgeye ayrılan park payı gözden geçirilir; bu, bölgenin gelişimine ekipman tedarikinin geride kalmaması için gerekli bir esnekliktir.",
             },
         ],
         ekBolumler: [
@@ -1250,7 +940,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Coğrafi yakınlık ile hizmet iddiası arasındaki fark",
                 paragraflar: [
-                    "İstanbul Havalimanı'na yakınlık, herkesçe doğrulanabilir bir coğrafi gerçektir ve bu sayfa bu gerçeği tarif eder — ama bu, havalimanı işletmesiyle bir bağlantımız veya havalimanı sahası içinde bir varlığımız olduğu anlamına gelmez. İkitelli hub'ımız, Arnavutköy dahil Avrupa yakasının kuzey kesimine hizmet veren bölgesel parkımızdır ve buradan çıkan sevkiyat, kamuya açık kara yolu ağını kullanır. Bu ayrımı net tutmak, hem doğru beklenti kurmak hem de teklifin gerçek kapsamını göstermek içindir.",
+                    "İstanbul Havalimanı'na yakınlık, herkesçe doğrulanabilir bir coğrafi gerçektir ve bu sayfa bu gerçeği tarif eder — ama bu, havalimanı işletmesiyle bir bağlantımız veya havalimanı sahası içinde bir varlığımız olduğu anlamına gelmez. Bu ayrımı net tutmak, hem doğru beklenti kurmak hem de teklifin gerçek kapsamını göstermek içindir.",
                     "Sevkiyat planlaması bu gerçeğe göre kurulur: mesafe ve güzergâh üzerinden konuşuruz, iddia edilmemiş bir yakınlık üzerinden değil.",
                 ],
             },
@@ -1263,11 +953,6 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             },
         ],
         sss: [
-            {
-                soru: "Hangi hub bize hizmet veriyor, sizin havalimanı içinde bir deponuz mu var?",
-                cevap:
-                    "Hayır — havalimanı sahası içinde veya işletmesiyle bağlantılı bir tesisimiz yok; size hizmet veren, Avrupa yakası bölgesel parkımız İkitelli hub'ıdır. Buradan çıkan sevkiyat, herkesin kullandığı kamuya açık kara yolu ağıyla bölgenize ulaşır. Havalimanına coğrafi yakınlığınız, sevkiyat mesafesini kısaltan bir avantajdır ama bu, tesis içi bir konumlanma anlamına gelmez; teklifte de bu ayrım net yazılır.",
-            },
             {
                 soru: "Sahamız henüz yeni açılıyor, yollar tam bitmemiş; makine gelebilir mi?",
                 cevap:
@@ -1286,113 +971,11 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Bölgede talep hızla artıyor, ileride kapasite bulamama riski var mı?",
                 cevap:
-                    "İkitelli parkının Arnavutköy'e ayırdığı kapasite sabit bir büyüklük değil, izlenen ve gerektiğinde büyütülen bir paydır. Bölgedeki lojistik yatırımların hızı bilindiği için bu kapasite dönemsel olarak gözden geçirilir. Düzenli veya öngörülebilir talebi olan müşterilerin, ihtiyaç takvimini önceden paylaşması, kapasite planlamasında öncelik kazanmalarını sağlar — beklenmedik talep karşılanamaz demek değildir ama önceden bilinen talep her zaman daha güvenli planlanır.",
-            },
-            {
-                soru: "Acil bir ihtiyacımız çıkarsa hangi hub'dan ne kadar sürede makine gelir?",
-                cevap:
-                    "Normal koşulda İkitelli hub'ından — bölgenin diğer iki hub'a (Tuzla, Gebze) göre en yakın kaynağı budur. Kesin bir süre vermeyiz çünkü o anki park durumu ve bölgenin o günkü yol durumu belirleyicidir, ama talebiniz alındığında bu iki veri hızla kontrol edilir ve size gerçekçi bir varış saati söylenir. Sahanızın erişim noktası ve varsa güvenlik/giriş prosedürü bilgisi, bu süreyi netleştirmeye yardımcı olur.",
+                    "Bölgedeki lojistik yatırımların hızı bilindiği için bu kapasite dönemsel olarak gözden geçirilir. Düzenli veya öngörülebilir talebi olan müşterilerin, ihtiyaç takvimini önceden paylaşması, kapasite planlamasında öncelik kazanmalarını sağlar — beklenmedik talep karşılanamaz demek değildir ama önceden bilinen talep her zaman daha güvenli planlanır.",
             },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-13. İstanbul Havalimanı'nın Arnavutköy'e komşu konumu ve çevresindeki lojistik yatırım yoğunluğu kamuya açık bilgidir; tesis içi konumlanma iddia edilmez. Hub tahsisi ve güzergâh doğrulama pratiği firma pratiğidir.",
-    },
-
-    "bolge:catalca": {
-        h1: "Çatalca'ya Sevkiyat: İstanbul'un En Uzak İlçesinde Hub Gerçekleri",
-        giris:
-            "Çatalca, İstanbul'un Avrupa yakasındaki en batı ve en geniş ilçelerinden biridir ve bu coğrafi konum, kentin diğer ilçelerine kıyasla farklı bir sevkiyat gerçeği doğurur: üç hub'lı modelimizdeki hiçbir hub, Çatalca'ya kent içi bir mesafeden hizmet vermez — en yakın kaynağımız olan İkitelli hub'ından bile aradaki mesafe, ilçenin kırsal ve yarı kırsal dokusuyla birleşince, kent merkezi ilçelerine göre daha uzun bir sevkiyat süresi anlamına gelir. Bu sayfanın amacı bu gerçeği gizlemek değil, tam tersine açıkça ortaya koymaktır: Çatalca'ya makine göndermek mümkündür ve düzenli yapılır, ama süre beklentisi kent merkezindeki bir ilçeyle aynı kalıba oturtulamaz. Üç hub arasında hangisinin Çatalca'ya en yakın olduğunu, bu mesafenin sevkiyat planına nasıl yansıdığını ve uzun mesafeli bir teslimatın nasıl güvenilir kılındığını burada anlatıyoruz.",
-        maddeler: [
-            {
-                baslik: "Üç hub arasında Çatalca'ya en yakın olan",
-                metin:
-                    "Coğrafi olarak üç hub'ımız arasında İkitelli, Avrupa yakasında konumlandığı için Çatalca'ya en yakın kaynaktır; Tuzla ve Gebze ise Anadolu yakasında yer aldıkları için buradan bir sevkiyat hem boğaz geçişini hem de kentin bir ucundan diğerine uzanan ek bir mesafeyi gerektirir. Bu yüzden Çatalca talepleri normal koşulda yalnızca İkitelli parkından karşılanır; diğer iki hub, ancak İkitelli'nin tükendiği ve alternatif bulunamayan istisnai durumlarda değerlendirilir, o zaman da süre farkı açıkça bildirilir.",
-            },
-            {
-                baslik: "Kent içi mesafe ile kırsal mesafe arasındaki fark",
-                metin:
-                    "İkitelli'den Çatalca'ya olan mesafe, kent içi bir ilçeye göre saf kilometre olarak daha uzun olsa da, asıl fark yol karakterinde yatar: güzergâhın büyük kısmı şehir içi kesintili trafik yerine, daha az kesintili ama daha uzun süren bir yol karakterine sahiptir. Bu iki tip mesafe farklı davranır — kent içi kısa mesafe trafik yoğunluğuna göre büyük ölçüde değişkenken, kırsala uzanan uzun mesafe daha öngörülebilir ama başlangıçta daha yüksek bir taban süre taşır. Sevkiyat teklifinde bu taban süre dürüstçe yazılır.",
-            },
-            {
-                baslik: "Çatalca'nın geniş ve dağınık yerleşim dokusu",
-                metin:
-                    "İlçe, İstanbul'un en geniş yüz ölçümlü ilçelerinden biridir ve yerleşim merkezi, çevresindeki köy ve mahallelere dağılmış bir doku oluşturur. Bu dağınıklık, sevkiyat planlamasında ek bir değişken getirir: aynı 'Çatalca' talebi, ilçe merkezine mi yoksa uzak bir köye mi gittiğine göre önemli ölçüde farklı bir mesafe kat edebilir. Bu yüzden Çatalca talebi alındığında ilk sorulan bilgilerden biri tam konumdur — ilçe adı tek başına süre tahmini için yeterli değildir.",
-            },
-            {
-                baslik: "Uzun mesafeli sevkiyatta plan disiplini",
-                metin:
-                    "Kent içi kısa mesafeli bir sevkiyatta plan değişikliği görece ucuza mal olur; Çatalca gibi uzak bir hedefte ise bir plan hatası (yanlış makine, eksik bilgi, iptal edilen randevu) çok daha pahalıya oturur çünkü aracın geri dönüp tekrar gitmesi ciddi bir süre demektir. Bu yüzden Çatalca sevkiyatlarında keşif ve teyit adımları normalden daha titiz yürütülür — makine yola çıkmadan önce saha bilgisi, erişim durumu ve teslim alacak kişi bilgisi son kez doğrulanır.",
-            },
-            {
-                baslik: "Düzenli Çatalca talebinde randevu bloklama",
-                metin:
-                    "İlçedeki düzenli veya tekrar eden bir iş için (örneğin bir tesisin periyodik bakım kalemi), sevkiyat mesafesinin uzunluğu, önceden randevu bloklamayı özellikle değerli kılar. Tarih önceden belirlendiğinde, o güne özel bir sevkiyat turu ayrılır ve son dakika bir başka talep bu turu bozmaz. Plansız, aynı gün bildirilen bir Çatalca talebi de karşılanır ama uzun mesafe nedeniyle varış saati, önceden planlanmış bir taleple aynı kesinlikte verilemez.",
-            },
-        ],
-        ekBolumler: [
-            {
-                baslik: "Çatalca sevkiyatında üç hub karşılaştırması",
-                paragraflar: [
-                    "Çatalca'ya hizmet açısından üç hub'ın konumu aşağıda karşılaştırılmıştır. Mesafe rakamları verilmemiştir; sütunlar kategorik bir karşılaştırma sunar.",
-                ],
-                tablo: {
-                    basliklar: ["Hub", "Yaka", "Çatalca'ya göreli mesafe", "Kullanım durumu"],
-                    satirlar: [
-                        ["İkitelli (Avrupa yakası)", "Aynı yaka", "En yakın seçenek", "Standart, birincil kaynak"],
-                        ["Tuzla (Anadolu yakası)", "Karşı yaka", "En uzak seçenek", "Yalnız istisnai durumda"],
-                        ["Gebze (doğu kuşağı)", "Karşı yaka, daha uzak", "En uzak seçenek", "Yalnız istisnai durumda"],
-                    ],
-                },
-            },
-            {
-                baslik: "Dürüst süre beklentisi kurmak",
-                paragraflar: [
-                    "Çatalca gibi uzak bir ilçede en sık karşılaştığımız sorun, süre beklentisinin kent merkezindeki bir ilçeyle karıştırılmasıdır — 'İkitelli'den bir saatte gelir' varsayımı, Çatalca için genelde gerçekçi değildir. Bu yüzden ilk temasta ilçenin coğrafi konumu ve buna bağlı taban süre açıkça konuşulur; teklif bu gerçekçi süre üzerine kurulur, sonradan 'yol uzun sürdü' gerekçesiyle revize edilmez.",
-                    "Bu dürüstlüğün karşılığı, sözü verilen sürenin gerçekten tutulmasıdır — beklenti baştan doğru kurulduğu için, teslim de o beklentiyle örtüşür.",
-                ],
-            },
-            {
-                baslik: "Uzak ilçede keşfin değeri kentin merkezinden daha yüksektir",
-                paragraflar: [
-                    "Kent merkezindeki bir ilçede keşif eksikliği, hızlı bir düzeltmeyle telafi edilebilir çünkü ikinci bir sevkiyat kısa sürer. Çatalca'da ise bu telafi maliyeti yüksektir — yanlış giden bir makinenin geri dönüp doğrusuyla değişmesi, kent içi bir hataya göre çok daha fazla zaman yer. Bu yüzden Çatalca taleplerinde keşif verisi (tam konum, erişim yolu, saha zemini, teslim alacak kişi) ilk temas anında eksiksiz toplanır; 'sahada hallederiz' yaklaşımı bu mesafede risklidir.",
-                    "Tekrar eden müşterilerde bu veri kayıtlı tutulur ve her yeni talep, sıfırdan keşif yerine bu kayıt üzerinden hızla teyit edilir.",
-                ],
-            },
-        ],
-        sss: [
-            {
-                soru: "Çatalca'ya gerçekten makine gönderiyor musunuz, yoksa çok mu uzak?",
-                cevap:
-                    "Gönderiyoruz ve düzenli olarak yapıyoruz — uzaklık, hizmeti imkânsız kılan değil, planlamayı farklılaştıran bir etken. İkitelli hub'ımız, üç hub arasında Çatalca'ya en yakın kaynak olduğu için standart olarak buradan sevkiyat yapılır. Tek fark, süre beklentisinin kent merkezindeki bir ilçeye göre daha uzun taban süre içermesidir ve bu, teklif aşamasında açıkça söylenir.",
-            },
-            {
-                soru: "Neden Tuzla veya Gebze'den değil de İkitelli'den geliyor?",
-                cevap:
-                    "Çünkü coğrafi olarak İkitelli, Avrupa yakasında olduğu için Çatalca'ya diğer iki hub'dan daha yakındır — Tuzla ve Gebze Anadolu yakasında yer alır ve oradan bir sevkiyat hem boğaz geçişini hem ek bir uzun mesafeyi gerektirir. Bu yüzden Çatalca'ya normal koşulda yalnızca İkitelli'den sevkiyat yapılır; diğer iki hub yalnızca İkitelli parkının tükendiği istisnai durumlarda ve süre farkı açıkça bildirilerek devreye girer.",
-            },
-            {
-                soru: "İlçe merkezinde değil, uzak bir köydeyiz; bu süreyi değiştirir mi?",
-                cevap:
-                    "Evet, değiştirebilir — Çatalca'nın geniş ve dağınık yerleşim dokusu nedeniyle 'Çatalca' tek başına yeterli bir konum bilgisi değildir. Talep alındığında tam konum sorulur ve süre tahmini buna göre verilir; ilçe merkezine yakın bir nokta ile uzak bir köy arasında belirgin fark olabilir. Doğru bir tahmin için ilk temasta konum bilgisini mümkün olduğunca net paylaşmanız önerilir.",
-            },
-            {
-                soru: "Randevu saatini kesin verebilir misiniz, yoksa geniş bir aralık mı?",
-                cevap:
-                    "Önceden bildirilen düzenli taleplerde kesin bir saat penceresi verilir — o güne özel bir sevkiyat turu ayrılır ve bu tur başka bir taleple bozulmaz. Aynı gün bildirilen plansız taleplerde ise, uzun mesafe nedeniyle pencere biraz daha geniş tutulur çünkü aracın o anki konumu ve park durumu süreyi etkiler. Kesinlik istiyorsanız, mümkün olduğunca önceden bildirim yapmanız en etkili yöntemdir.",
-            },
-            {
-                soru: "Sahamızın erişim yolu dar/toprak; bu Çatalca'da sorun olur mu?",
-                cevap:
-                    "İlçenin kırsal-yarı kırsal dokusu düşünüldüğünde bu durum sık karşılaştığımız bir profildir ve keşifte özellikle sorulur — erişim yolunun genişliği, zemin türü ve mevsimsel durumu (yağmur sonrası toprak yol gibi) fotoğraf ve tarifle doğrulanır. Standart makine geçemeyecekse, arazi tipi lastikli alternatif veya kademeli erişim planı birlikte değerlendirilir. Bu bilgiyi talep sırasında paylaşmanız, doğru makinenin ilk seferde gönderilmesini sağlar.",
-            },
-            {
-                soru: "Acil bir arızamız olursa Çatalca'ya ne kadar sürede makine ulaşır?",
-                cevap:
-                    "Dürüst cevap şudur: kent merkezindeki bir ilçeye göre daha uzun bir taban süre vardır ve bunu gizlemeyiz. Talebiniz alındığında İkitelli park durumu kontrol edilir, tam konumunuz sorulur ve bu iki veriye göre gerçekçi bir varış saati söylenir. Mesafe kısaltılamaz ama belirsizlik kısaltılabilir — verilen saat, iyimser bir tahmin değil, güzergâh ve park durumuna göre hesaplanmış bir sözdür ve tutulur.",
-            },
-        ],
-        kaynak:
-            "Elle yazıldı — 2026-08-13. Çatalca'nın İstanbul'un Avrupa yakasındaki en batı ve geniş yüz ölçümlü ilçelerinden biri olduğu, kırsal-yarı kırsal dokusu kamuya açık bilgidir; hub tahsisi ve süre dürüstlüğü firma pratiğidir.",
+            "Elle yazıldı — 2026-08-13. İstanbul Havalimanı'nın Arnavutköy'e komşu konumu ve çevresindeki lojistik yatırım yoğunluğu kamuya açık bilgidir; tesis içi konumlanma iddia edilmez.",
     },
 
     // ── HİZMET SAYFALARI — 3-HUB SEVKİYAT MODELİ ODAKLI ─────────────────
@@ -1403,9 +986,9 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
     // "her yerde hizmet veririz" ifadesi yasaktır.
 
     "hizmet:sepetli-orumcek-platform-kiralama": {
-        h1: "Sepetli / Örümcek Platform Kiralama — Üç Hub'dan Dar Alan Erişimi",
+        h1: "İstanbul'da Sepetli ve Örümcek Platform Kiralama: Dar Alan Erişimi",
         giris:
-            "Örümcek platform (paletli, uzaktan kumandalı, katlanır bomlu kompakt sepetli makine) çoğu iş için değil, tam olarak belirli bir sorun için tercih edilir: standart makaslı veya eklemli platformun geçemediği kapı, merdiven veya asansör darlığından geçip iç mekânda yeniden açılabilmesi. Üç hub'ımızın kapsadığı coğrafyada bu sorun üç farklı yüzle karşımıza çıkar — İkitelli'nin sanayi sitelerinde dar merdivenli katlı atölyeler, Tuzla'nın tersane ve OSB idari binalarındaki asansör-koridor darlıkları, Gebze kuşağının depo ve fabrika ofis bloklarındaki ışıklık-cam tavan işleri. Örümcek platformun paletli hareketi zemine düşük nokta yükü bindirir, bu da parke, seramik veya cilalı mermer gibi hassas zeminlerde onu diğer sınıflardan ayıran asıl özelliktir. Hangi hub'dan hangi model gönderileceği, işin geçtiği kapı genişliği, kat sayısı ve zemin türüne göre keşifte netleşir; üç hub'ın stok karması birbirinden farklı olduğu için bazen komşu hub'dan destek gerekebilir.",
+            "Örümcek platform (paletli, uzaktan kumandalı, katlanır bomlu kompakt sepetli makine) çoğu iş için değil, tam olarak belirli bir sorun için tercih edilir: standart makaslı veya eklemli platformun geçemediği kapı, merdiven veya asansör darlığından geçip iç mekânda yeniden açılabilmesi. Örümcek platformun paletli hareketi zemine düşük nokta yükü bindirir, bu da parke, seramik veya cilalı mermer gibi hassas zeminlerde onu diğer sınıflardan ayıran asıl özelliktir.",
         maddeler: [
             {
                 baslik: "Dar geçit ve merdivenden geçiş — İkitelli site dokusu",
@@ -1420,36 +1003,15 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Tuzla'da idari bina ve ofis atriumları",
                 metin:
-                    "Tersane ve OSB idari binalarının çoğu, üretim sahasından ayrı, cam cepheli ve yüksek tavanlı ofis-atrium bölümlerine sahiptir; bu bölümlerde aydınlatma armatürü değişimi veya cam yüzey bakımı gibi işler, üretim sahasının ağır ekipman düzeninden farklı, hassas bir yaklaşım ister. Örümcek platform, ofis mobilyası ve zemin kaplamasına zarar vermeden bu işleri üstlenir; Tuzla hub'ının parkında bu iş için ayrılmış kompakt modeller bulunur.",
+                    "Tersane ve OSB idari binalarının çoğu, üretim sahasından ayrı, cam cepheli ve yüksek tavanlı ofis-atrium bölümlerine sahiptir; bu bölümlerde aydınlatma armatürü değişimi veya cam yüzey bakımı gibi işler, üretim sahasının ağır ekipman düzeninden farklı, hassas bir yaklaşım ister.",
             },
             {
                 baslik: "Gebze kuşağında depo ofis blokları ve ışıklık çalışması",
                 metin:
-                    "Lojistik depo ve fabrika komplekslerinin idari blokları, genellikle üretim-depo hacminden ayrı, standart kat yüksekliğinde binalardır; buradaki ışıklık, tavan aydınlatması veya cam çatı bakımı işleri örümcek platformun tipik alanıdır. Gebze hub'ının depo yoğun bölgesinde bu tip talep, ana depo hacmindeki makaslı-eklemli işlerden ayrı bir hat olarak planlanır ve genelde küçük ölçekli, kısa süreli olur.",
-            },
-            {
-                baslik: "Hub'lar arası model dağılımı ve destek mantığı",
-                metin:
-                    "Örümcek platform, üç hub'ın da parkında bulunan ama düşük hacimli bir sınıftır; talebin yoğunlaştığı hub'da model yetersiz kalırsa komşu hub'dan kısa sürede destek sağlanır. Bu dağıtım kararı, işin geçtiği geçit ölçüsü ve zemin hassasiyeti verisiyle birlikte, hangi hub'ın o anki uygun modeli boşta tuttuğuna bakılarak verilir — üç hub'lı yapının esnekliği, tek depoya göre bu tip niş taleplerde daha hızlı çözüm üretir.",
+                    "Lojistik depo ve fabrika komplekslerinin idari blokları, genellikle üretim-depo hacminden ayrı, standart kat yüksekliğinde binalardır; buradaki ışıklık, tavan aydınlatması veya cam çatı bakımı işleri örümcek platformun tipik alanıdır.",
             },
         ],
         ekBolumler: [
-            {
-                baslik: "İş tipine göre örümcek platform ve hub eşleşmesi",
-                paragraflar: [
-                    "Aşağıdaki tablo, tipik iş senaryolarını, en yakın hub'ı ve zemin notunu birlikte gösterir. Geçit ölçüsü her senaryoda ayrıca doğrulanır.",
-                ],
-                tablo: {
-                    basliklar: ["İş senaryosu", "En yakın hub", "Kritik ölçü", "Zemin notu"],
-                    satirlar: [
-                        ["Sanayi sitesi üst kat atölyesi", "İkitelli", "Merdiven/kapı genişliği", "Standart beton"],
-                        ["Tersane idari bina atriumu", "Tuzla", "Asansör-koridor darlığı", "Cilalı/hassas"],
-                        ["Depo ofis bloğu ışıklık", "Gebze", "Kat yüksekliği", "Ofis zemin kaplaması"],
-                        ["OSB showroom/lobi işi", "En yakın hub", "Kapı-döner kapı ölçüsü", "Mermer/parke"],
-                        ["Cam çatı iç yüzey bakımı", "En yakın hub", "Erişim açısı", "Koruma örtüsü gerekir"],
-                    ],
-                },
-            },
             {
                 baslik: "Paletli hareketin sağladığı pratik avantaj",
                 paragraflar: [
@@ -1480,11 +1042,6 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "Doğru lastik ve koruma önlemiyle bırakmaz — örümcek platformların paletleri genellikle iz bırakmayan kauçuk kaplıdır ve nokta yükü geniş yüzeye yayılır, ancak hassas zeminlerde ek koruma örtüsü serilmesi standart uygulamamızdır. Zemin türü ve hassasiyeti keşifte önceden sorulur; showroom veya lobi gibi görsel açıdan kritik alanlarda bu koruma hiçbir zaman atlanmaz.",
             },
             {
-                soru: "Bölgemize hangi hub'dan gönderiliyor, buna kim karar veriyor?",
-                cevap:
-                    "Karar iki veriye bakılarak verilir: işin bulunduğu ilçenin coğrafi olarak hangi hub'a en yakın olduğu ve o hub'ın o gün için uygun örümcek platform modelinin boşta olup olmadığı. İkitelli hub'ı Avrupa yakasını, Tuzla ve Gebze hub'ları Anadolu yakasının farklı kesimlerini kapsar. Model boşta değilse komşu hub'dan kısa sürede destek sağlanır; bu durumda süre farkı talep alınırken açıkça bildirilir.",
-            },
-            {
                 soru: "Cam çatı veya ışıklık üzerinde çalışırken düşme riski nasıl yönetiliyor?",
                 cevap:
                     "Cam yüzey üzeri çalışmada sepetin kendi emniyet sistemine ek olarak, çalışma alanının altına geçici işaretleme ve gerekiyorsa koruma önlemi eklenir; operatör, cam yüzeyin taşıma kapasitesini bilerek ve sepeti cam üzerine değil çevresine konumlandırarak çalışır. İş öncesi yapı sahibinden veya yönetiminden cam yüzeyin statik durumu hakkında bilgi alınması, planın ilk adımıdır — bu bilgi olmadan cam üstü yakın çalışma başlatılmaz.",
@@ -1492,114 +1049,17 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Sadece birkaç saatlik bir iç mekân işimiz var, örümcek platform kiralamak pahalı mı?",
                 cevap:
-                    "Niş bir sınıf olduğu için birim fiyatı standart makaslıdan farklıdır, ama kısa süreli işlerde bölge turlarına dizilme imkânı burada da geçerlidir: aynı hub bölgesinde aynı gün başka bir kısa iç mekân talebi varsa nakliye paylaşılır. Tarih esnekliğiniz varsa bu ekonomiden yararlanırsınız; sabit tarihli acil işlerde tekil sevkiyat maliyeti teklifte açıkça görünür.",
+                    "Tarih esnekliğiniz varsa bu ekonomiden yararlanırsınız; sabit tarihli acil işlerde tekil sevkiyat maliyeti teklifte açıkça görünür.",
             },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-14. Örümcek/sepetli platformun paletli-katlanır-uzaktan kumandalı teknik yapısı kamuya açık ürün bilgisidir; hub dağıtım ve destek mantığı firma pratiğidir.",
-    },
-
-    "hizmet:nakliye-teslimat-hizmeti": {
-        h1: "Üç Hub'lu Sevkiyat Modeli: İkitelli, Tuzla ve Gebze'den Koordineli Nakliye",
-        giris:
-            "İstanbul'da tek bir merkezi depodan şehrin tamamına makine göndermek, kâğıt üzerinde basit görünse de sahada iki gerçekle çarpışır: şehir iki yakaya bölünmüştür ve köprü-tünel geçişleri günün belirli saatlerinde ciddi gecikme üretir; ayrıca metropol o kadar geniştir ki tek noktadan çıkan bir aracın en uzak ilçeye ulaşması saatler alabilir. Bu iki gerçeğe karşı kurduğumuz çözüm, tek büyük depo yerine üç bölgesel hub'dır: İkitelli hub'ı Avrupa yakasının merkezi sanayi dokusuna, Tuzla hub'ı Anadolu yakasının güneyindeki tersane ve ihtisas OSB kuşağına, Gebze hub'ı ise Anadolu yakasının doğusundaki D-100/TEM sanayi-lojistik kuşağına konumlanmıştır. Bir talep geldiğinde ilk soru 'İstanbul'da nerede' değil, 'hangi hub'a coğrafi olarak en yakın ve boğaz geçişi gerektirmeden ulaşılabilir' sorusudur — sevkiyat kararı bu mantıkla verilir ve sonuç, şehir dışından tek araçla gelen modele göre belirgin biçimde daha kısa ve öngörülebilir teslim süreleridir.",
-        maddeler: [
-            {
-                baslik: "Üç hub'ın coğrafi mantığı ve neden tek depo yetmez",
-                metin:
-                    "Tek merkezi depo modelinde her sevkiyat, depodan çıkıp şehrin trafik dokusunun tamamını göğüslemek zorunda kalır — Avrupa yakasındaki bir depodan Anadolu yakasına, veya tam tersi, her seferinde köprü ya da tünel geçişi demektir. Üç hub'lı yapı bu zorunluluğu ortadan kaldırır: her hub kendi yakasındaki veya kendi kuşağındaki talebi, boğaz geçişine ihtiyaç duymadan karşılar. Yalnızca hub'ın kendi bölgesinde park yetersiz kaldığında komşu hub'dan destek gerekir ve bu istisnai durumdur, kural değildir.",
-            },
-            {
-                baslik: "İlçe-hub eşleşmesi nasıl kurulur",
-                metin:
-                    "Her ilçe, coğrafi konumuna göre bir birincil hub'a atanmıştır: Avrupa yakasındaki ilçeler (İkitelli çevresi, Başakşehir, Esenyurt, Arnavutköy, Mahmutbey ve uzak batıda Çatalca) İkitelli hub'ından; Anadolu yakasının güneyi (Tuzla, Pendik ve çevresi) Tuzla hub'ından; Anadolu yakasının doğusu (Gebze kuşağı, GOSB, TOSB, Dilovası) Gebze hub'ından beslenir. Bu eşleşme sabit bir kural değil, güncel trafik ve park verisine göre gerektiğinde esneyen bir varsayılan düzendir.",
-            },
-            {
-                baslik: "Boğaz geçişinden kaçınma prensibi",
-                metin:
-                    "Köprü ve tünel geçişleri, İstanbul'da sevkiyat süresini en çok belirsizleştiren etkendir — aynı mesafe, geçiş saatine göre yarım saat ile iki saat arasında değişebilir. Üç hub'lı yapının temel tasarım ilkesi, her talebin mümkün olduğunca kendi yakasındaki hub'dan karşılanmasıdır; bu sayede sevkiyat süresi, öngörülemez köprü trafiğine değil, kendi bölgesi içindeki daha istikrarlı yol koşullarına bağlı kalır.",
-            },
-            {
-                baslik: "Talep alındığında sevkiyat kararı nasıl verilir",
-                metin:
-                    "Bir talep geldiğinde önce işin bulunduğu ilçe ve o ilçenin birincil hub'ı belirlenir, ardından o hub'ın parkında uygun makine ve o gün için uygun sevkiyat penceresi kontrol edilir. Süre tahmini bu iki veriye göre verilir — hub'dan işin adresine olan mesafe ve o saatteki güzergâh yoğunluğu. Talep, aynı hub bölgesindeki başka bir talebe yakın tarihliyse, ikisi aynı tura dizilerek nakliye paylaşılır.",
-            },
-            {
-                baslik: "İstisnai durumlar: hub parkı yetersizse",
-                metin:
-                    "Bir hub'ın parkı o gün için doluysa veya talep edilen makine tipi o hub'da yoksa, komşu hub'dan destek sağlanır. Bu durumda süre farkı, teklif aşamasında açıkça belirtilir — 'normalde bu bölgeye şu kadar sürede gelir, bugün komşu hub'dan geldiği için şu kadar daha uzun sürecek' biçiminde. Sürprizle karşılaşmamak için bu bilgi talep alınırken, sahaya araç çıkmadan önce paylaşılır.",
-            },
-        ],
-        ekBolumler: [
-            {
-                baslik: "Hub, kapsama alanı ve tipik sevkiyat süresi",
-                paragraflar: [
-                    "Aşağıdaki tablo, üç hub'ın kapsadığı ilçe gruplarını ve ana ulaşım akslarını özetler. Süre bandı, hub'a olan mesafeye göre değişir ve kesin teslim saati her talepte ayrıca hesaplanır.",
-                ],
-                tablo: {
-                    basliklar: ["Hub", "Yaka / kuşak", "Kapsadığı bölge örnekleri", "Ana ulaşım aksı"],
-                    satirlar: [
-                        ["İkitelli", "Avrupa yakası, merkez", "İkitelli, Başakşehir, Esenyurt, Mahmutbey, Arnavutköy, Çatalca", "Basın Ekspres, TEM"],
-                        ["Tuzla", "Anadolu yakası, güney", "Tuzla, Pendik, Dudullu OSB çevresi", "Sahil yolu, D-100"],
-                        ["Gebze", "Anadolu yakası, doğu / Kocaeli kuşağı", "Gebze, GOSB, TOSB, Dilovası", "D-100, TEM"],
-                    ],
-                },
-            },
-            {
-                baslik: "Mega kent trafiğinde sevkiyat penceresi planlaması",
-                paragraflar: [
-                    "Her hub'ın kendi bölgesi içinde de trafik dalgalanması vardır; sevkiyat planı bu dalgalanmayı hesaba katar. Sabah erken ve akşam geç saat teslimatları, hem yol süresini kısaltır hem teslim noktasının kendi kapı-önü trafiğine denk gelmez. Aynı bölgeye birden fazla teslimat varsa, mümkün olduğunca tek turda birleştirilir; bu hem nakliye maliyetini hem trafik maruziyetini azaltır.",
-                    "Planlı talepler için sevkiyat penceresi önceden ayrılır ve o pencere başka bir talebe verilmez; plansız-acil taleplerde ise hub'ın o anki park durumuna göre gerçekçi bir varış aralığı bildirilir.",
-                ],
-            },
-            {
-                baslik: "Acil talep ile planlı talep süreçlerinin farkı",
-                paragraflar: [
-                    "Planlı taleplerde süreç önceden işler: iş tarihi, adres ve makine tipi bilindiği için ilgili hub'da yer ayrılır ve sevkiyat günü sürprizsiz geçer. Acil taleplerde ise öncelik, en yakın hub'ın o anki park durumunu hızla kontrol edip gerçekçi bir varış saati vermektir — iyimser bir söz yerine, güzergâh ve trafik verisine dayanan bir tahmin paylaşılır.",
-                    "İki süreç de aynı hub mantığından beslenir; fark, bilgiye ne kadar önceden sahip olunduğudur. Tarih esnekliği bildiren müşteriler, planlı sürecin ekonomisinden (tur birleştirme) yararlanır.",
-                ],
-            },
-        ],
-        sss: [
-            {
-                soru: "Bölgemize hangi hub'dan makine geleceğine nasıl karar veriliyor?",
-                cevap:
-                    "İşin bulunduğu ilçenin coğrafi konumuna göre: Avrupa yakasındaysanız normalde İkitelli hub'ından, Anadolu yakasının güneyindeyseniz Tuzla hub'ından, doğusundaysanız Gebze hub'ından sevkiyat yapılır. Bu atama, boğaz geçişi gerektirmeyen en kısa güzergâhı önceliklendirir. İlgili hub'ın parkı o gün yetersizse komşu hub'dan destek sağlanır ve bu durumda süre farkı açıkça bildirilir.",
-            },
-            {
-                soru: "Karşı yakadan da makine gelebilir mi, yoksa kesinlikle kendi yakamdaki hub'dan mı gelir?",
-                cevap:
-                    "Standart kural kendi yakanızdaki hub'dan sevkiyattır çünkü bu, boğaz trafiğinden bağımsız ve öngörülebilir sonuç verir. Ancak istisnai durumlarda — birincil hub'ın parkı doluysa veya özel bir makine tipi yalnızca karşı yakadaki hub'da varsa — karşı yakadan sevkiyat da yapılır. Bu durumda süre farkı ve köprü-tünel trafiğine bağlı belirsizlik, teklif aşamasında açıkça söylenir; gizli kalem olarak sonradan çıkmaz.",
-            },
-            {
-                soru: "Teslim süresi tahminleri ne kadar güvenilir?",
-                cevap:
-                    "Tahmin, hub'dan adresinize olan gerçek mesafe ve o saatteki güzergâh yoğunluğu verisiyle verilir; 'yakındır, hemen gelir' gibi genel ifadeler kullanılmaz. Planlı taleplerde bu tahmin, önceden ayrılan sevkiyat penceresiyle örtüşür ve yüksek doğrulukla tutulur. Acil taleplerde ise hub'ın o anki park durumu değişken olduğu için aralık biraz daha geniş verilir, ama yine gerçek veriye dayanır, iyimser tahmine değil.",
-            },
-            {
-                soru: "Aynı gün birden fazla ilçeye teslimatımız olacak, bu mümkün mü?",
-                cevap:
-                    "Mümkün ve üç hub'lı yapı tam olarak bunun için tasarlandı: her teslimat, coğrafi olarak en yakın hub'dan bağımsız biçimde planlanır — örneğin aynı gün hem İkitelli hem Gebze bölgesine teslimat gerekiyorsa, ikisi ayrı hub'lardan eş zamanlı olarak yola çıkar, tek merkezi depodan sırayla gönderilen modele göre toplam süre belirgin kısalır. Talep listenizi paylaşırsanız hangi teslimatın hangi hub'dan çıkacağı önceden netleştirilir.",
-            },
-            {
-                soru: "Bize en yakın hub'ın parkı doluysa ne olur, işimiz gecikir mi?",
-                cevap:
-                    "Öncelikle komşu hub'ın uygun makinesi olup olmadığına bakılır; varsa oradan destek sağlanır ve bu durumda süre farkı size baştan bildirilir, gizlenmez. İkinci seçenek, aynı hub içinde tarihinizde esneklik varsa sizi bir sonraki uygun sevkiyat turuna yerleştirmektir — bu genelde en ekonomik çözümdür. Hangi seçeneğin sizin için daha uygun olduğu, aciliyet durumunuza göre birlikte değerlendirilir.",
-            },
-            {
-                soru: "Acil bir arıza durumunda en hızlı hangi hub devreye girer?",
-                cevap:
-                    "İşin bulunduğu ilçeye coğrafi olarak en yakın hub, park durumu uygunsa devreye girer — bu üç hub'lı yapının en somut faydasıdır, çünkü tek merkezi depo modeline göre ortalama mesafe önemli ölçüde kısalır. Acil talep bildirilirken işin tam konumu ve kotu paylaşılırsa, en yakın hub'ın park durumu hızla kontrol edilip gerçekçi bir varış saati verilir.",
-            },
-        ],
-        kaynak:
-            "Elle yazıldı — 2026-08-14. İstanbul'un iki yakaya bölünmüş coğrafyası, köprü-tünel geçiş trafiği ve şehrin büyük ölçeği kamuya açık bilgidir; üç hub'lı sevkiyat atama modeli firma pratiğidir.",
+            "Elle yazıldı — 2026-08-14. Örümcek/sepetli platformun paletli-katlanır-uzaktan kumandalı teknik yapısı kamuya açık ürün bilgisidir.",
     },
 
     "hizmet:forklift-istifleme-kiralama": {
-        h1: "Forklift ve İstif Makinesi Kiralama — Hub Depolarından Sevkiyat",
+        h1: "İstanbul'da Forklift ve İstif Makinesi Kiralama",
         giris:
-            "Forklift talebi, üç hub'ımızın kapsadığı bölgelerde birbirinden oldukça farklı üç profil çizer: İkitelli'nin sanayi sitelerinde katlı atölyelere giren kompakt akülü modeller, Tuzla'nın tersane ve ağır sanayi kuşağında çelik profil ile mermer blok taşıyan yüksek tonajlı dizel forkliftler, Gebze kuşağının lojistik depolarında ise yüksek raf koridorlarında çalışan dar şaseli modeller. Her hub, kendi bölgesinin baskın iş profiline göre bir forklift karması tutar; bu yüzden 'forklift kiralamak' tek bir standart hizmet değil, hangi hub'dan hangi sınıfın geldiğine bağlı, işin niteliğine göre şekillenen bir karardır. İstifleme işinin süresi de bölgeye göre değişir — sanayi sitesinde saatlik-günlük kısa işler yaygınken, lojistik depoda haftalık-aylık daha uzun soluklu kiralamalar öne çıkar.",
+            "İstanbul'da forklift talebi üç ayrı profil çizer. İkitelli'nin sanayi sitelerinde katlı atölyelere giren kompakt akülü modeller, Tuzla'nın tersane ve ağır sanayi kuşağında çelik profil ile mermer blok taşıyan yüksek tonajlı dizel forkliftler, Gebze tarafındaki lojistik depolarda ise yüksek raf koridorlarında çalışan dar şaseli modeller aranır. Doğru makine bu yüzden yükün ağırlığı, koridor genişliği ve zemin bilgisiyle seçilir. İstanbul ve Kocaeli'de kiralama aylık ve yıllık planlanır; sevkiyat Bursa şubemizden yapılır.",
         maddeler: [
             {
                 baslik: "İkitelli'de kompakt akülü forklift ve triplex asansör",
@@ -1617,31 +1077,12 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "Lojistik depo ve dağıtım merkezlerinin raf sistemleri yüksek kotlara uzanır ve koridorlar dardır; bu ortamda forklift seçimi koridor genişliği ve raf yüksekliğiyle doğrudan ilişkilidir. Epoksi zeminlerde iz bırakmayan lastik tercih edilir ve operasyon sürerken çalışılacaksa koridor bazlı planlama yapılır — tüm depo değil, yalnızca ilgili koridor geçici olarak ayrılır.",
             },
             {
-                baslik: "Hub'lar arası tonaj ve tip farkının doğru hub'a yönlendirilmesi",
-                metin:
-                    "Bir talep geldiğinde forklift tipi kadar hangi hub'ın o tipte makineyi stoklu tuttuğu da belirleyicidir: ağır tonajlı bir talep Tuzla veya Gebze hub'ına, kompakt dar şaseli bir talep İkitelli hub'ına yönlendirilir. İşin coğrafi konumu ile ihtiyaç duyulan forklift sınıfı çakışmıyorsa (örneğin İkitelli bölgesinde ağır tonaj gerekiyorsa) komşu hub'dan destek sağlanır ve bu durum süre tahminine yansıtılır.",
-            },
-            {
                 baslik: "Kısa süreli istif işlerinde tur ekonomisi",
                 metin:
-                    "Sanayi sitesi ve OSB dokusunda kısa süreli forklift ihtiyaçları (yarım günlük boşaltma, birkaç saatlik istif düzeltmesi) tek başına pahalıdır; aynı hub bölgesindeki başka taleplerle aynı güne dizildiğinde nakliye maliyeti paylaşılır. Tarih esnekliği olan talepler bu ekonomiden yararlanır; sabit tarihli acil işlerde tekil sevkiyat da yapılır ve fark teklifte görünür.",
+                    "Tarih esnekliği olan talepler bu ekonomiden yararlanır; sabit tarihli acil işlerde tekil sevkiyat da yapılır ve fark teklifte görünür.",
             },
         ],
         ekBolumler: [
-            {
-                baslik: "Hub, tipik forklift sınıfı ve iş profili",
-                paragraflar: [
-                    "Aşağıdaki tablo, üç hub'ın forklift parkındaki ağırlıklı sınıfı ve tipik iş profilini gösterir; bu bir katılık değil, bölgenin baskın talebini yansıtan varsayılan karmadır.",
-                ],
-                tablo: {
-                    basliklar: ["Hub", "Ağırlıklı sınıf", "Tipik iş", "Kritik ölçü"],
-                    satirlar: [
-                        ["İkitelli", "Kompakt akülü, triplex asansör", "Atölye içi istif", "Kapı-asansör geçidi"],
-                        ["Tuzla", "Yüksek tonajlı dizel", "Çelik/mermer/kimyasal yük", "Ağırlık merkezi, zemin"],
-                        ["Gebze", "Dar şaseli, yüksek raf uyumlu", "Depo koridor istifi", "Koridor genişliği"],
-                    ],
-                },
-            },
             {
                 baslik: "Zemin ve lastik seçimi",
                 paragraflar: [
@@ -1662,24 +1103,14 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "Bina yük asansörünün kapasitesi ve kabin ölçüsü yeterliyse kompakt akülü forklift asansörle katta çalışabilir; yetmiyorsa iş, malzemenin rampadan forkliftle kata beslenmesi biçiminde planlanır. Keşifte asansör etiket bilgisi ve kapı ölçüleri doğrulanır; bu iki veri, hangi modelin uygun olduğunu netleştirir.",
             },
             {
-                soru: "Ağır bir mermer blok yükümüz var, hangi hub'dan forklift gelir?",
-                cevap:
-                    "Ağır tonajlı yükler için normalde Tuzla veya Gebze hub'ının parkındaki yüksek tonajlı dizel modeller yönlendirilir; işin İkitelli bölgesinde olması durumunda bile ağır tonaj gerekiyorsa komşu hub'dan destek sağlanır. Blok ağırlığı ve zemin durumu keşifte netleştirilir; zemin bozuksa telehandler alternatifi de değerlendirilir.",
-            },
-            {
                 soru: "Depo koridorlarımız dar, standart forklift dönemez; ne öneriyorsunuz?",
                 cevap:
-                    "Koridor genişliği önceden ölçülür ve dar şaseli, yüksek raf uyumlu modeller önerilir; bu sınıf özellikle Gebze kuşağındaki lojistik depo talebine göre hub parkında hazır tutulur. Koridor ölçüsü fotoğraf ve rakamla keşifte doğrulanır; hiçbir model geçemiyorsa alternatif çözüm (kademeli taşıma, daha küçük ekipman) dürüstçe sunulur.",
-            },
-            {
-                soru: "Sadece birkaç saatlik boşaltma işimiz var, günlük ücret mi ödeyeceğiz?",
-                cevap:
-                    "Hub bölgenizde aynı güne dizilebilecek başka bir talep varsa hayır — kısa işler bölge turlarına yerleştirilerek nakliye paylaşılır ve maliyet gerçek iş süresine yaklaşır. Bu tarih esnekliği gerektirir; sabit tarihli acil işlerde tekil sevkiyat maliyeti teklifte açıkça görünür.",
+                    "Koridor ölçüsü fotoğraf ve rakamla keşifte doğrulanır; hiçbir model geçemiyorsa alternatif çözüm (kademeli taşıma, daha küçük ekipman) dürüstçe sunulur.",
             },
             {
                 soru: "Operatörlü mü yoksa kendi operatörümüzle mi çalışmalıyız?",
                 cevap:
-                    "İki seçenek de mümkündür; operatörlü kiralamada operatör belgesi ve saha brifingi bizim tarafımızdan yürütülür, kendi operatörünüzle çalışırsanız makine teslimi öncesi belge kontrolü sizinle birlikte yapılır. Ağır tonajlı veya dar koridorlu işlerde, sahaya aşina hub operatörüyle çalışmak genelde daha hızlı sonuç verir.",
+                    "İki seçenek de mümkündür; operatörlü kiralamada operatör belgesi ve saha brifingi bizim tarafımızdan yürütülür, kendi operatörünüzle çalışırsanız makine teslimi öncesi belge kontrolü sizinle birlikte yapılır.",
             },
             {
                 soru: "Zeminimiz bozuk, forklift oraya girebilir mi?",
@@ -1688,13 +1119,13 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-14. Bölgelerin sanayi/lojistik profil farkları (İkitelli sanayi sitesi, Tuzla ağır sanayi, Gebze lojistik depo) kamuya açık bilgidir; hub-forklift eşleşmesi firma pratiğidir.",
+            "Elle yazıldı — 2026-08-14. Bölgelerin sanayi/lojistik profil farkları (İkitelli sanayi sitesi, Tuzla ağır sanayi, Gebze lojistik depo) kamuya açık bilgidir.",
     },
 
     "hizmet:eklemli-platform-boom-kiralama": {
-        h1: "Eklemli Platform (Boom Lift) Kiralama — Üç Hub'ın Dağıtım Mantığı",
+        h1: "İstanbul'da Eklemli Platform (Boom Lift) Kiralama",
         giris:
-            "Eklemli platformun makaslıdan ayrılan asıl özelliği, bomun kırılımlı hareketiyle bir engelin üzerinden veya yanından dolaşarak sepeti hedefe taşıyabilmesidir — düz yukarı çıkan makaslının aksine, eklemli bom yatayda da uzanır. Bu özellik, üç hub'ımızın bölgelerinde farklı biçimlerde işe yarar: İkitelli'nin dar sanayi sitesi sokaklarında dar şaseli akülü eklemliler cephe-tabela işlerini üstlenir, Tuzla'nın tersane sahalarında dizel eklemliler gemi bordasının eğrisel yüzeylerine sepeti paralel konumlandırır, Gebze kuşağının depo ve fabrika hollerinde ise raf-vinç yolu gibi sabit engellerin üzerinden erişim sağlar. Hangi hub'dan hangi eklemli sınıfın (akülü mü dizel mi, dar şaseli mi geniş erişimli mi) gönderileceği, işin geçtiği engel tipine ve iç-dış mekân ayrımına göre belirlenir; üç hub'ın parkı bu çeşitliliği farklı ağırlıklarla taşır.",
+            "Eklemli platformun makaslıdan ayrılan asıl özelliği, bomun kırılımlı hareketiyle bir engelin üzerinden veya yanından dolaşarak sepeti hedefe taşıyabilmesidir; düz yukarı çıkan makaslının aksine eklemli bom yatayda da uzanır. Bu özellik kentin farklı bölgelerinde farklı işe yarar: dar sanayi sitesi sokaklarında dar şaseli akülü eklemliler cephe ve tabela işlerini üstlenir, tersane sahalarında dizel eklemliler gemi bordasının eğrisel yüzeylerine yaklaşır, depo ve fabrika hollerinde ise raf ve vinç yolu gibi sabit engellerin üzerinden erişim sağlanır. Hangi sınıfın gönderileceğini engel tipi, zemin ve iç-dış mekân ayrımı belirler.",
         maddeler: [
             {
                 baslik: "Eklemli bomun kırılımlı erişim avantajı",
@@ -1716,28 +1147,8 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                 metin:
                     "Lojistik depo ve üretim tesislerinin iç hacimlerinde raf sistemleri ve vinç yolları gibi sabit engeller bulunur; akülü eklemli bu engellerin üzerinden veya arasından erişim sağlar. Dış saha işlerinde (çatı, cephe, dış aydınlatma) ise dizel eklemli tercih edilir. Hangi güç tipinin seçileceği, işin iç mi dış mekânda olduğuna ve emisyon kısıtına göre belirlenir.",
             },
-            {
-                baslik: "Hub kapasite dengesi ve komşu hub desteği",
-                metin:
-                    "Eklemli platform, üç hub'ın da parkında bulunan yaygın bir sınıftır ama talep yoğunluğu bölgeye göre dalgalanır — örneğin Tuzla'da tersane teslim dönemlerinde talep tepe yapar. Bir hub'ın parkı yetersiz kaldığında komşu hub'dan kısa sürede model kayması yapılır; bu, üç hub'lı yapının tek depoya göre sağladığı esnekliktir ve süre farkı talep alınırken bildirilir.",
-            },
         ],
         ekBolumler: [
-            {
-                baslik: "Hub, iş tipi ve eklemli sınıf tablosu",
-                paragraflar: [
-                    "Aşağıdaki tablo, üç hub'ın tipik eklemli platform kullanım senaryolarını ve güç tipi tercihini gösterir.",
-                ],
-                tablo: {
-                    basliklar: ["Hub", "Tipik iş", "Sınıf", "Güç tipi tercihi"],
-                    satirlar: [
-                        ["İkitelli", "Site içi tabela-cephe", "Dar şaseli eklemli", "Akülü"],
-                        ["Tuzla", "Tersane borda erişimi", "Uzun erişimli eklemli", "Dizel"],
-                        ["Gebze", "Depo/fabrika holü içi", "Kompakt eklemli", "Akülü"],
-                        ["Gebze", "Dış saha çatı-cephe", "Standart eklemli", "Dizel"],
-                    ],
-                },
-            },
             {
                 baslik: "Dizel ve akülü eklemli arasındaki seçim mantığı",
                 paragraflar: [
@@ -1777,20 +1188,15 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                 cevap:
                     "Dış sahada ve emisyon kısıtı yoksa dizel genelde daha verimlidir çünkü akü kapasitesi sınırı olmadan uzun ve sürekli çalışma sağlar, ayrıca daha yüksek tork sunar. Akülü tercih edilecekse gün içi şarj molası planlanmalıdır. İşin süresi ve günlük çalışma temposu paylaşılırsa, doğru güç tipi keşifte netleştirilir.",
             },
-            {
-                soru: "Bölgemizde eklemli platform yoksa nasıl gönderiyorsunuz?",
-                cevap:
-                    "Önce işin bulunduğu ilçenin birincil hub'ında uygun model kontrol edilir; yoksa komşu hub'dan destek sağlanır. Bu durumda süre farkı, talep alınırken açıkça bildirilir — sahaya araç çıkmadan önce netleşir. Talep yoğunluğunun dalgalandığı dönemlerde (örneğin tersane teslim haftalarında) bu destek mekanizması sık kullanılır.",
-            },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-14. Eklemli platformun kırılımlı erişim özelliği ve dizel-akülü ayrımı kamuya açık teknik bilgidir; hub-sınıf eşleşmesi firma pratiğidir.",
+            "Elle yazıldı — 2026-08-14. Eklemli platformun kırılımlı erişim özelliği ve dizel-akülü ayrımı kamuya açık teknik bilgidir.",
     },
 
     "hizmet:ic-mekan-depo-platform-kiralama": {
-        h1: "İç Mekan Depo Platformu Kiralama — Hub Depolarının Kendi İşleri",
+        h1: "İstanbul'da Depo İçi Platform Kiralama",
         giris:
-            "Üç hub'ımızın her biri kendi bölgesindeki depo yapılarına hizmet verirken, o depoların kendi iç işleri de düzenli bir talep kalemidir — raf montajı, aydınlatma yenileme, sprinkler hattı bakımı, sensör-kamera kurulumu gibi kalemler, İkitelli'nin sanayi sitesi atölyelerinden Tuzla'nın ihtisas OSB depolarına, Gebze kuşağının büyük lojistik dağıtım merkezlerine kadar benzer bir mantıkla ama farklı ölçekte tekrarlanır. İç mekân depo işinin ortak paydası, çalışma sırasında operasyonun tamamen durdurulamamasıdır — depo genelde kısmen veya tamamen aktif kalırken makine, koridor bazlı bir plan içinde ilerler. Akülü güç tipi ve iz bırakmayan lastik, üç hub'ın da depo işlerinde standart tercihtir; farklılaşan nokta, depo ölçeğine ve operasyon yoğunluğuna göre çalışma penceresinin nasıl kurulduğudur.",
+            "Depoların kendi iç işleri düzenli bir platform talebi doğurur: raf montajı, aydınlatma yenileme, sprinkler hattı bakımı, sensör ve kamera kurulumu. Bu kalemler sanayi sitesi atölyelerinden ihtisas OSB depolarına ve büyük dağıtım merkezlerine kadar benzer bir mantıkla, farklı ölçekte tekrarlanır. Ortak payda, çalışma sırasında operasyonun tamamen durdurulamamasıdır; depo kısmen veya tamamen aktif kalırken makine koridor bazlı bir plan içinde ilerler. Akülü güç ve iz bırakmayan lastik standart tercihtir; farklılaşan nokta, deponun ölçeğine ve yoğunluğuna göre çalışma penceresinin nasıl kurulduğudur.",
         maddeler: [
             {
                 baslik: "Akülü zorunluluğu — emisyon ve gürültü",
@@ -1812,27 +1218,8 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                 metin:
                     "Modern depo koridorları, forklift ve reach truck trafiğine göre dar tutulmuş olabilir; platform seçiminde şase genişliği bu koridor ölçüsüyle karşılaştırılır. Raf üstü işlerde rafın kendi yüksekliği de hesaba katılır — sepetin hedefin biraz altında kaldığı unutulmamalı, çalışma yüksekliği hedef kotun üzerinde seçilir.",
             },
-            {
-                baslik: "Hub'a göre depo tipi farkı",
-                metin:
-                    "İkitelli'deki depo işleri genelde sanayi sitesi atölyelerinin küçük ölçekli iç mekân kalemleridir; Tuzla'daki ihtisas OSB depolarında sektöre özgü koşullar (kimya, deri, mermer) devreye girer; Gebze kuşağındaki büyük lojistik dağıtım merkezlerinde ise yüksek raf ve geniş koridor ölçeğinde işler görülür. Her hub, kendi bölgesindeki bu ölçek farkına uygun makine karmasını tutar.",
-            },
         ],
         ekBolumler: [
-            {
-                baslik: "Hub, depo tipi ve tipik iş tablosu",
-                paragraflar: [
-                    "Aşağıdaki tablo, üç hub'ın bölgesindeki tipik depo işlerini ve ekipman tercihini özetler.",
-                ],
-                tablo: {
-                    basliklar: ["Hub", "Depo tipi", "Tipik iş", "Ekipman"],
-                    satirlar: [
-                        ["İkitelli", "Sanayi sitesi atölye deposu", "Raf-aydınlatma küçük ölçek", "Akülü makaslı"],
-                        ["Tuzla", "İhtisas OSB deposu", "Sektöre özgü koşullu işler", "Akülü makaslı/eklemli"],
-                        ["Gebze", "Lojistik dağıtım merkezi", "Yüksek raf-geniş koridor", "Akülü makaslı, dar şaseli"],
-                    ],
-                },
-            },
             {
                 baslik: "Gece ve düşük tempo pencere planlaması",
                 paragraflar: [
@@ -1842,7 +1229,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Kısa süreli iç mekân işlerinde tur ekonomisi",
                 paragraflar: [
-                    "Küçük ölçekli depo işleri (birkaç saatlik sensör montajı, kısa bir aydınlatma kontrolü) tek başına pahalıdır; aynı hub bölgesindeki başka depo taleplerine dizildiğinde nakliye maliyeti paylaşılır. Tarih esnekliği olan talepler bu ekonomiden yararlanır; sabit tarihli acil işlerde tekil sevkiyat maliyeti teklifte açıkça belirtilir.",
+                    "Tarih esnekliği olan talepler bu ekonomiden yararlanır; sabit tarihli acil işlerde tekil sevkiyat maliyeti teklifte açıkça belirtilir.",
                 ],
             },
         ],
@@ -1870,37 +1257,27 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Depomuz İkitelli'de küçük ölçekli, Gebze'deki büyük depolarla aynı fiyattan mı kiralıyoruz?",
                 cevap:
-                    "Hayır — fiyat, makine sınıfı ve iş süresine göre değişir, depo ölçeğinin kendisi doğrudan fiyat belirleyici değildir ama küçük ölçekli işler genelde daha kısa sürede biter ve tur ekonomisinden daha kolay yararlanır. Hangi hub'dan hizmet aldığınız fark etmeksizin, teklif işin kendi kapsamına göre hazırlanır.",
+                    "Hayır — fiyat, makine sınıfı ve iş süresine göre değişir, depo ölçeğinin kendisi doğrudan fiyat belirleyici değildir ama küçük ölçekli işler genelde daha kısa sürede biter ve tur ekonomisinden daha kolay yararlanır.",
             },
             {
                 soru: "Sadece birkaç saatlik bir sensör montajı işimiz var, ekonomik mi?",
                 cevap:
-                    "Hub bölgenizde aynı güne dizilebilecek başka bir depo talebi varsa evet — kısa işler bölge turlarına yerleştirilerek nakliye paylaşılır. Tarih esnekliğiniz varsa ilk uygun tura yerleştirilirsiniz; sabit tarihli acil işlerde tekil sevkiyat maliyeti teklifte açıkça görünür.",
+                    "Tarih esnekliğiniz varsa ilk uygun tura yerleştirilirsiniz; sabit tarihli acil işlerde tekil sevkiyat maliyeti teklifte açıkça görünür.",
             },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-14. Depo işlerinde akülü-iz bırakmayan lastik standardı ve koridor bazlı çalışma yöntemi kamuya açık endüstri pratiğidir; hub-depo tipi eşleşmesi firma pratiğidir.",
+            "Elle yazıldı — 2026-08-14. Depo işlerinde akülü-iz bırakmayan lastik standardı ve koridor bazlı çalışma yöntemi kamuya açık endüstri pratiğidir.",
     },
 
     "hizmet:celik-konstruksiyon-montaj-platformu": {
         h1: "Çelik Konstrüksiyon Montaj Platformu — İstanbul Geneli Sevkiyat",
         giris:
-            "Çelik konstrüksiyon montajı, İstanbul'un her köşesinde farklı ölçekte sürer — yeni depo hollerinin çatı-cephe kaplaması, fabrika hat genişletmelerinin taşıyıcı sistemleri, sanayi sitelerindeki küçük ek yapılar. Bu işlerin ortak özelliği, montaj süresince yüksek erişimli platformun kaldırma vinciyle birlikte senkron çalışmasıdır: vinç profili yerine indirirken, platform bağlantı ve hizalama işini yürütür. Üç hub'ımız, İstanbul genelindeki şantiyelere bu ihtiyacı coğrafi olarak en yakın noktadan karşılar — büyük ölçekli bir projede tek hub'ın parkı yetmezse, birden fazla hub'dan eşzamanlı makine desteği sağlanır. Şantiyenin bulunduğu bölge ne olursa olsun, montaj disiplini aynı kalır: saha zemini önceden değerlendirilir, evre geçişleri (kaba yapıdan ince işe) planlanır ve proje süresince blok kiralama, günlük kiralamaya göre daha ekonomik sonuç verir.",
+            "Çelik konstrüksiyon montajı, İstanbul'un her köşesinde farklı ölçekte sürer — yeni depo hollerinin çatı-cephe kaplaması, fabrika hat genişletmelerinin taşıyıcı sistemleri, sanayi sitelerindeki küçük ek yapılar. Bu işlerin ortak özelliği, montaj süresince yüksek erişimli platformun kaldırma vinciyle birlikte senkron çalışmasıdır: vinç profili yerine indirirken, platform bağlantı ve hizalama işini yürütür. Şantiyenin bulunduğu bölge ne olursa olsun, montaj disiplini aynı kalır: saha zemini önceden değerlendirilir, evre geçişleri (kaba yapıdan ince işe) planlanır ve proje süresince blok kiralama, günlük kiralamaya göre daha ekonomik sonuç verir.",
         maddeler: [
             {
                 baslik: "Kaba yapı evresinde dizel eklemli ve teleskopik ihtiyaç",
                 metin:
                     "Kaba yapı evresinde çelik profillerin yükseğe montajı, uzun erişimli dizel eklemli ve teleskopik platformlarla yürür. Bu evrede saha henüz düzensiz ve stabilize edilmemiş olabilir; arazi tipi şasi ve dolgu lastik, bu yüzden kaba yapı platformlarının standart özelliğidir. Kiriş-aşık bağlantılarında iki makine eş zamanlı çalışarak montaj hızını artırır.",
-            },
-            {
-                baslik: "İstanbul genelinde şantiye dağılımı ve hub ataması",
-                metin:
-                    "Bir şantiye, coğrafi konumuna göre en yakın hub'a atanır — Avrupa yakasındaki bir şantiye İkitelli hub'ından, Anadolu yakasının güneyindeki bir şantiye Tuzla hub'ından, doğusundaki bir şantiye Gebze hub'ından beslenir. Bu atama, sevkiyat süresini kısaltmanın yanı sıra, şantiyenin proje süresi boyunca aynı hub'dan düzenli tedarik almasını sağlar — makine değişse bile lojistik güzergâh aynı kalır.",
-            },
-            {
-                baslik: "Büyük projelerde çoklu hub desteği",
-                metin:
-                    "Büyük ölçekli bir çelik montaj projesi, tek hub'ın günlük park kapasitesini aşabilir; bu durumda birincil hub'a en yakın komşu hub'lardan eşzamanlı makine desteği sağlanır. Proje yöneticisiyle önceden paylaşılan montaj takvimi, hangi haftada kaç makinenin gerekeceğini netleştirir ve bu bilgi, hub'lar arası kapasite planlamasının temelini oluşturur.",
             },
             {
                 baslik: "Saha zemini ve stabilize yol koşulları",
@@ -1933,7 +1310,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Şantiyeler arası makine kaydırma",
                 paragraflar: [
-                    "Bir şantiyede proje bir evreyi tamamladığında, o evrenin makinesi genelde aynı hub bölgesindeki başka bir şantiyeye kaydırılır — bu, hub'ların kendi bölgesindeki proje takvimlerini birlikte izlemesiyle mümkün olur. Proje yöneticisinin evre bitiş tarihini önceden bildirmesi, bu kaydırmanın sorunsuz yürümesini sağlar ve makinenin boşta bekleme süresini azaltır.",
+                    "Proje yöneticisinin evre bitiş tarihini önceden bildirmesi, bu kaydırmanın sorunsuz yürümesini sağlar ve makinenin boşta bekleme süresini azaltır.",
                 ],
             },
             {
@@ -1950,11 +1327,6 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "Tipik çelik montaj düzeni iki yüksek erişimli eklemli ile kurulur — kiriş-aşık bağlantılarında iki nokta eş zamanlı tutulur ve montaj hızı belirgin artar; panel-kaplama evresinde de aynı çift cephe hattında senkron ilerler. Saha beslemesi için üçüncü ekipman olarak telehandler eklenebilir. Kesin sayı yapı ölçüsü ve montaj programınıza bağlıdır; proje çiziminizle keşif bu sayıyı netleştirir.",
             },
             {
-                soru: "Şantiyemiz hangi hub'dan hizmet alacak, biz mi seçeceğiz?",
-                cevap:
-                    "Şantiyenizin bulunduğu ilçenin coğrafi konumu, birincil hub'ı otomatik belirler — bu genelde en kısa sevkiyat süresini verir. Büyük projelerde ihtiyaç birincil hub'ın kapasitesini aşarsa, komşu hub'lardan eşzamanlı destek eklenir; bu durum proje takviminize göre önceden planlanır, siz talep edildiğinde bilgilendirilirsiniz.",
-            },
-            {
                 soru: "Saha zeminimiz henüz stabilize edilmedi, makine oraya girebilir mi?",
                 cevap:
                     "Girer ama zemin durumu önceden değerlendirilir — arazi tipi şasi ve dolgu lastikli modeller, stabilize edilmemiş sahalarda standart tercihtir. Şüpheli zeminde (yumuşak dolgu, ıslak alan) çalışma başlatılmaz; gerekirse yük dağıtım plakası kullanılır veya makinenin duruş noktası değiştirilir. Saha fotoğrafı keşif öncesi paylaşılırsa değerlendirme hızlanır.",
@@ -1969,20 +1341,15 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                 cevap:
                     "Doğru planlamayla artmaz — senkron çalışan iki makinenin bom hareketleri önceden koordine edilir, çakışma riski taşıyan noktalar belirlenir ve operatörler arası iletişim protokolü kurulur. Vinç trafiğinin de sahada olduğu durumlarda, üçlü koordinasyon (iki platform + vinç) saha yöneticisiyle birlikte planlanır. Bu koordinasyon, montaj hızını artıran değil, güvenliği koruyan bir adımdır.",
             },
-            {
-                soru: "Şantiyemiz İstanbul'un uzak bir ilçesinde, yine de hizmet alabilir miyiz?",
-                cevap:
-                    "Alabilirsiniz — üç hub'lı yapı İstanbul genelini kapsar, ancak uzak ilçelerde taban sevkiyat süresi kent merkezine göre daha uzun olabilir ve bu, teklif aşamasında açıkça belirtilir. Şantiyenizin konumuna en yakın hub belirlenir ve proje süresince düzenli sevkiyat bu hub üzerinden yürür; uzaklık, hizmeti imkânsız kılmaz, yalnızca süre beklentisini gerçekçi kılar.",
-            },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-14. Çelik konstrüksiyon montaj evrelerinin genel iş akışı (kaba yapı-panel-ince iş) kamuya açık inşaat pratiğidir; hub atama ve çoklu hub desteği firma pratiğidir.",
+            "Elle yazıldı — 2026-08-14. Çelik konstrüksiyon montaj evrelerinin genel iş akışı (kaba yapı-panel-ince iş) kamuya açık inşaat pratiğidir.",
     },
 
     "hizmet:tarim-silo-platform-kiralama": {
         h1: "Tarım ve Silo Yapılarında Platform Kiralama",
         giris:
-            "Dürüst bir açıklamayla başlamak gerekir: İstanbul, ağırlıklı olarak sanayi ve kentsel bir dokuya sahiptir ve tarımsal üretim veya silo yapıları, ağdaki hizmetlerimizin ana odağı değildir. Buna rağmen, Çatalca ve Arnavutköy gibi şehrin kırsal-yarı kırsal karakterini koruyan ilçelerinde tarımsal depo, ambar ve sınırlı sayıda silo yapısı bulunur ve bu yapıların çatı, cephe veya dış bakım işleri zaman zaman platform ihtiyacı doğurur. Bu talepler, ana iş hacmimizin çok küçük bir kesimini oluşturur; bu yüzden burada büyük bir tarım-silo filosu veya özel bir uzmanlık iddiasında bulunmuyoruz. Coğrafi olarak bu ilçelere en yakın hub İkitelli olduğu için, sevkiyat oradan yapılır ve süre beklentisi, kırsal erişim yollarının kentsel bölgelere göre daha uzun sürebileceği gerçeğiyle birlikte açıkça konuşulur.",
+            "Dürüst bir açıklamayla başlamak gerekir: İstanbul, ağırlıklı olarak sanayi ve kentsel bir dokuya sahiptir ve tarımsal üretim veya silo yapıları, ağdaki hizmetlerimizin ana odağı değildir. Buna rağmen, Çatalca ve Arnavutköy gibi şehrin kırsal-yarı kırsal karakterini koruyan ilçelerinde tarımsal depo, ambar ve sınırlı sayıda silo yapısı bulunur ve bu yapıların çatı, cephe veya dış bakım işleri zaman zaman platform ihtiyacı doğurur. Bu talepler, ana iş hacmimizin çok küçük bir kesimini oluşturur; bu yüzden burada büyük bir tarım-silo filosu veya özel bir uzmanlık iddiasında bulunmuyoruz.",
         maddeler: [
             {
                 baslik: "Silo ve ambar dış cephe-bakım işleri",
@@ -2003,11 +1370,6 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                 baslik: "Mevsimsel talep — hasat sonrası bakım dönemleri",
                 metin:
                     "Tarımsal yapılardaki bakım talebi, hasat sonrası dönemlerde bir miktar yoğunlaşabilir; bu dönem dışında talep düzensiz ve seyrektir. Düzenli bir tur programı kurmak için yeterli hacim oluşmadığından, bu tip işler genelde tekil sevkiyatla planlanır ve tarih esnekliği fiyatı çok değiştirmez.",
-            },
-            {
-                baslik: "İkitelli hub'ının bu ilçelere en yakın kaynak olması",
-                metin:
-                    "Üç hub içinde İkitelli, coğrafi olarak Çatalca ve Arnavutköy'e en yakın olanıdır; bu yüzden tarımsal yapı talepleri normal koşulda buradan karşılanır. Tuzla veya Gebze hub'ından sevkiyat, yalnızca İkitelli parkının o gün yetersiz kaldığı istisnai durumlarda ve ek süre farkı açıkça bildirilerek gündeme gelir.",
             },
         ],
         ekBolumler: [
@@ -2031,18 +1393,12 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "Kırsal erişim yollarında zemin durumu, kentsel sanayi sitesine göre çok daha değişkendir; aynı yol kuru mevsimde sorunsuz geçilirken yağmur sonrası çamurlaşabilir. Bu belirsizlik, keşifte açıkça konuşulur ve mümkünse güncel fotoğraf istenir. Geçilemeyecek durumda olan bir yol için, dürüst cevap 'gidemeyiz' veya 'alternatif erişim gerekir' olabilir; bu durum saklanmaz.",
                 ],
             },
-            {
-                baslik: "Ağdaki yerimizin dürüst tanımı",
-                paragraflar: [
-                    "Bu ağın ana uzmanlığı İstanbul'un sanayi ve kentsel dokusundaki platform-forklift kiralamasıdır; tarım ve silo yapıları, coğrafi kapsam alanımıza giren ama hacim olarak küçük bir kesimdir. Bu işleri de aynı hub disipliniyle (keşif, süre dürüstlüğü, doğru ekipman seçimi) ele alırız, ancak bu alanda özel bir tarım ekipmanı filomuz veya sektöre özgü ek uzmanlığımız olduğunu iddia etmeyiz.",
-                ],
-            },
         ],
         sss: [
             {
                 soru: "Tarım yapılarına gerçekten hizmet veriyor musunuz, yoksa nadiren mi oluyor?",
                 cevap:
-                    "Nadiren oluyor ve bunu saklamıyoruz — ağımızın ana odağı İstanbul'un sanayi-kentsel dokusudur, tarımsal-silo talepleri Çatalca ve Arnavutköy gibi ilçelerde zaman zaman ortaya çıkan küçük bir kesimdir. Talep geldiğinde aynı ciddiyetle karşılanır ve İkitelli hub'ından sevkiyat yapılır, ancak bu alanda büyük bir hacim veya özel filo iddiasında bulunmuyoruz.",
+                    "Nadiren oluyor ve bunu saklamıyoruz — ağımızın ana odağı İstanbul'un sanayi-kentsel dokusudur, tarımsal-silo talepleri Çatalca ve Arnavutköy gibi ilçelerde zaman zaman ortaya çıkan küçük bir kesimdir.",
             },
             {
                 soru: "Silomuzun çevresindeki toprak yol makineyi taşır mı?",
@@ -2052,12 +1408,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Hasat sonrası dönemde talep yoğunlaşıyor mu, o zaman makine bulmak zorlaşır mı?",
                 cevap:
-                    "Hasat sonrası dönemde tarımsal bakım talebi bir miktar artabilir ama bu, ağımızın genel iş hacmine göre küçük kalır; İkitelli hub'ının parkı bu talebi genelde rahatça karşılar. Yine de yoğun bir döneme denk geliyorsanız, tarihinizi mümkün olduğunca önceden bildirmeniz, uygun makinenin rezerve edilmesini kolaylaştırır.",
-            },
-            {
-                soru: "Neden İkitelli'den geliyor, bize daha yakın bir hub yok mu?",
-                cevap:
-                    "Çatalca ve Arnavutköy, İstanbul'un batısında yer aldığı için üç hub içinde coğrafi olarak en yakın olanı İkitelli'dir; Tuzla ve Gebze hub'ları Anadolu yakasında olduğu için bu ilçelere hem daha uzak hem boğaz geçişi gerektirir. Bu yüzden standart sevkiyat İkitelli'den yapılır; İkitelli parkı yetersizse istisnai olarak diğer hub'lardan destek alınır ve süre farkı bildirilir.",
+                    "Yine de yoğun bir döneme denk geliyorsanız, tarihinizi mümkün olduğunca önceden bildirmeniz, uygun makinenin rezerve edilmesini kolaylaştırır.",
             },
             {
                 soru: "Fiyatınız sanayi bölgelerindeki işlerden farklı mı?",
@@ -2071,13 +1422,13 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-14. İstanbul'un ağırlıklı sanayi-kentsel dokusu ve Çatalca-Arnavutköy'ün kırsal karakteri kamuya açık coğrafi bilgidir; bu alandaki sınırlı hacim ve hub tahsisi dürüstçe firma pratiği olarak belirtilmiştir.",
+            "Elle yazıldı — 2026-08-14. İstanbul'un ağırlıklı sanayi-kentsel dokusu ve Çatalca-Arnavutköy'ün kırsal karakteri kamuya açık coğrafi bilgidir.",
     },
 
     "hizmet:enerji-aydinlatma-bakim-platformu": {
         h1: "Enerji Hattı ve Aydınlatma Bakımı için Platform Kiralama",
         giris:
-            "Enerji ve aydınlatma bakımı, üç hub'ımızın kapsadığı sanayi bölgelerinin sürekli tekrarlanan bir ihtiyacıdır — OSB sokak aydınlatması, depo çatı-cephe aydınlatması, trafo çevresi bakım işleri ve fabrika içi elektrik hattı kontrolleri, İkitelli'nin sanayi sitelerinden Tuzla'nın ihtisas OSB'lerine, Gebze kuşağının lojistik depolarına kadar benzer bir işçilik gerektirir ama farklı güvenlik koşullarıyla karşımıza çıkar. Enerji hattı yakınında çalışmanın ortak kuralı, güvenlik mesafesinin ve gerilim seviyesinin işe başlamadan önce netleştirilmesidir; bu bilgi olmadan yüksekte enerji hattı yakını çalışma başlatılmaz. Aydınlatma direği bakımı ise genelde çok sayıda direğin aynı sahada bulunması nedeniyle, tek tek değil bölge turu mantığıyla ekonomik hâle gelir — bir OSB'de onlarca direğin yıllık bakımı, tek seferlik değil dönemsel bir program olarak kurgulanır.",
+            "Enerji hattı yakınında çalışmanın ortak kuralı, güvenlik mesafesinin ve gerilim seviyesinin işe başlamadan önce netleştirilmesidir; bu bilgi olmadan yüksekte enerji hattı yakını çalışma başlatılmaz. Aydınlatma direği bakımı ise genelde çok sayıda direğin aynı sahada bulunması nedeniyle, tek tek değil bölge turu mantığıyla ekonomik hâle gelir — bir OSB'de onlarca direğin yıllık bakımı, tek seferlik değil dönemsel bir program olarak kurgulanır.",
         maddeler: [
             {
                 baslik: "OSB sokak aydınlatması",
@@ -2099,27 +1450,8 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                 metin:
                     "Sanayi sitesi ve OSB sokak aydınlatması işleri, gündüz trafiğini kesmemek için genelde gece veya sabah erken saatlere yazılır. Depo içi elektrik-aydınlatma işleri ise operasyonun düşük tempolu saatlerine planlanır. Gece işinde akü kapasitesi ve aydınlatma (makinenin kendi çalışma alanı ışıklandırması) planın parçasıdır.",
             },
-            {
-                baslik: "Hub bazlı tur ekonomisi — çoklu direk bakımı",
-                metin:
-                    "Aynı OSB'de veya sanayi sitesinde çok sayıda direğin bakımı gerekiyorsa, bu iş tek turda birleştirilir — makine gün boyu bölge içinde kısa mesafelerle direkten direğe geçer ve nakliye maliyeti tüm liste üzerine yayılır. Bu model, dönemsel bakım programlarına dönüştürülebilir; site yönetimi veya OSB idaresiyle yıllık bir bakım takvimi kurmak, en ekonomik yaklaşımdır.",
-            },
         ],
         ekBolumler: [
-            {
-                baslik: "Hub, iş tipi ve güvenlik notu tablosu",
-                paragraflar: [
-                    "Aşağıdaki tablo, üç hub bölgesindeki tipik enerji-aydınlatma işlerini ve dikkat edilmesi gereken güvenlik notunu özetler.",
-                ],
-                tablo: {
-                    basliklar: ["Hub", "Tipik iş", "Ekipman", "Güvenlik notu"],
-                    satirlar: [
-                        ["İkitelli", "Site sokak aydınlatması", "Dikey akülü/kompakt makaslı", "Sokak trafiği ayrımı"],
-                        ["Tuzla", "İhtisas OSB enerji hattı", "Tesise göre seçim", "Ex-proof/izin sistemi olabilir"],
-                        ["Gebze", "Depo çatı-cephe aydınlatma", "Makaslı/eklemli", "Yükseklik + hava koşulu"],
-                    ],
-                },
-            },
             {
                 baslik: "Enerji kesintisi gerektiren işlerin planlanması",
                 paragraflar: [
@@ -2129,7 +1461,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Dönemsel bakım programına geçiş",
                 paragraflar: [
-                    "Tekil çağrılarla yürütülen aydınlatma-enerji bakımı, zamanla dönemsel bir programa dönüştürülebilir: yıllık veya altı aylık bir takvimde, bölgedeki tüm direk ve aydınlatma noktaları tek seferde planlanır. Bu düzen, tesis yönetimi için hem bütçe öngörüsü hem tekil çağrı yorgunluğunu azaltma sağlar; bizim tarafımızda ise hub parkının önceden ayrılmasını mümkün kılar.",
+                    "Tekil çağrılarla yürütülen aydınlatma-enerji bakımı, zamanla dönemsel bir programa dönüştürülebilir: yıllık veya altı aylık bir takvimde, bölgedeki tüm direk ve aydınlatma noktaları tek seferde planlanır.",
                 ],
             },
         ],
@@ -2162,7 +1494,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Yıllık bir bakım programı kurmak istiyoruz, nasıl başlarız?",
                 cevap:
-                    "Bölgenizdeki aydınlatma ve enerji bakım noktalarının kaba bir listesiyle başlanır — kaç direk, kaç panel, hangi sıklıkla bakım isteniyor. Bu bilgiyle yıllık veya altı aylık bir takvim önerisi hazırlanır ve hub parkı bu takvime göre önceden ayrılır. Program kurulduktan sonra her dönem tek bildirimle işler; ilk kurulum bir kez emek ister, sonrası akar.",
+                    "Bölgenizdeki aydınlatma ve enerji bakım noktalarının kaba bir listesiyle başlanır — kaç direk, kaç panel, hangi sıklıkla bakım isteniyor. Program kurulduktan sonra her dönem tek bildirimle işler; ilk kurulum bir kez emek ister, sonrası akar.",
             },
         ],
         kaynak:
@@ -2170,9 +1502,9 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
     },
 
     "hizmet:operatorlu-platform-kiralama": {
-        h1: "Operatörlü Platform Kiralama — Hub Bazlı Operatör Tahsisi",
+        h1: "İstanbul'da Operatörlü Platform Kiralama",
         giris:
-            "Operatörlü kiralamada makinenin kendisi kadar, o makineyi kullanacak operatörün sahaya aşinalığı da işin hızını belirler; üç hub'lı yapımızın operatörlü hizmette getirdiği fark de tam olarak buradadır — her hub, kendi bölgesinde düzenli çalışan bir operatör kadrosuna sahiptir ve bu operatörler, İkitelli'nin sanayi sitesi dar sokaklarını, Tuzla'nın tersane-OSB güvenlik prosedürlerini veya Gebze kuşağının depo giriş-çıkış düzenlerini tekrar tekrar görerek sahaya aşina hâle gelir. Operatörlü mü operatörsüz mü kiralanacağı kararı, işin karmaşıklığına, çalışma süresine ve müşterinin kendi operatör kapasitesine göre verilir; kısa süreli veya teknik açıdan hassas işlerde operatörlü model, sahada zaman kaybını önler. Vardiya ve gece çalışması gereken işlerde operatör planı, hub'ın kendi kadro düzenine göre önceden kurulur.",
+            "Operatörlü kiralamada makinenin kendisi kadar, onu kullanacak kişinin sahaya hazırlıklı gelmesi de işin hızını belirler. Dar sanayi sitesi sokağı, tersane giriş prosedürü ve deponun giriş-çıkış düzeni birbirinden farklı hazırlık ister; bu bilgiler iş öncesinde sizden alınır ve operatörle paylaşılır. Operatörlü mü operatörsüz mü kiralanacağı, işin karmaşıklığına, çalışma süresine ve sizin operatör kapasitenize göre kararlaştırılır. Vardiya veya gece çalışması gereken işlerde operatör planı önceden kurulur ve teklifte ayrı kalem olarak yazılır.",
         maddeler: [
             {
                 baslik: "Operatörlü vs operatörsüz karar mantığı",
@@ -2180,14 +1512,9 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "Kısa süreli, teknik açıdan hassas veya sahaya ilk kez giren işlerde operatörlü model önerilir — sahaya aşina bir operatör, keşif bilgisini doğrudan uygulamaya taşır ve zaman kaybını önler. Uzun süreli ve müşterinin kendi eğitimli operatörü olan işlerde operatörsüz kiralama daha ekonomik olabilir. Bu karar, keşifte işin niteliğine göre birlikte değerlendirilir.",
             },
             {
-                baslik: "Hub bazlı operatör ataması — yerel bilgi avantajı",
-                metin:
-                    "Bir hub'ın operatörü, o bölgedeki sahaların giriş prosedürlerini, tipik zemin koşullarını ve sık karşılaşılan engelleri (dar sokak, asansör darlığı, güvenlik mesafesi) tekrar tekrar görerek öğrenir. Bu yerel bilgi, ilk kez giden bir operatöre göre saha uyum süresini kısaltır — özellikle Tuzla'nın tersane prosedürleri veya Gebze'nin kurumsal tesis kayıt süreçleri gibi işlem yoğun sahalarda bu fark somut biçimde hissedilir.",
-            },
-            {
                 baslik: "Vardiya ve gece operatör planı",
                 metin:
-                    "Gece pencereli işlerde (depo operasyon boşlukları, sokak aydınlatması) operatör vardiyası önceden kurulur; bu, standart mesai operatöründen farklı bir planlama gerektirir. Uzun gece işlerinde vardiya ortası mola veya ikinci operatörle dönüşümlü düzen değerlendirilir. Vardiya planı, işin süresine ve hub'ın operatör kapasitesine göre keşifte netleştirilir.",
+                    "Gece pencereli işlerde (depo operasyon boşlukları, sokak aydınlatması) operatör vardiyası önceden kurulur; bu, standart mesai operatöründen farklı bir planlama gerektirir. Uzun gece işlerinde vardiya ortası mola veya ikinci operatörle dönüşümlü düzen değerlendirilir.",
             },
             {
                 baslik: "Belge ve yeterlilik kontrolü",
@@ -2197,30 +1524,10 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Uzun süreli iş vs kısa iş operatör esnekliği",
                 metin:
-                    "Uzun süreli işlerde (proje bloğu, konaklamalı kiralama) aynı operatör sahada sabit kalır ve sahayla tanışıklık ilerledikçe verim artar. Kısa süreli işlerde ise operatör, hub'ın günlük tur planına göre birden fazla sahayı aynı günde gezebilir — bu, kısa işlerin operatörlü olsa bile ekonomik kalmasını sağlayan mekanizmadır.",
+                    "Uzun süreli işlerde (proje bloğu, konaklamalı kiralama) aynı operatör sahada sabit kalır ve sahayla tanışıklık ilerledikçe verim artar.",
             },
         ],
         ekBolumler: [
-            {
-                baslik: "Hub, tipik operatörlü iş ve vardiya tablosu",
-                paragraflar: [
-                    "Aşağıdaki tablo, üç hub bölgesindeki tipik operatörlü iş profillerini ve vardiya eğilimini özetler.",
-                ],
-                tablo: {
-                    basliklar: ["Hub", "Tipik operatörlü iş", "Vardiya eğilimi", "Belge notu"],
-                    satirlar: [
-                        ["İkitelli", "Sanayi sitesi kısa işler", "Gündüz, kısa süreli", "Standart"],
-                        ["Tuzla", "Tersane-ihtisas OSB işleri", "Vardiyaya göre değişken", "Tesis izin sistemine tanımlama"],
-                        ["Gebze", "Kurumsal depo-fabrika işleri", "Gece pencereli olabilir", "Kurumsal kayıt süreci"],
-                    ],
-                },
-            },
-            {
-                baslik: "Operatörlü modelin kısa işlerde ekonomikliği",
-                paragraflar: [
-                    "Operatörlü kiralama, tek başına çağrıldığında operatörsüze göre daha yüksek maliyetli görünebilir ama kısa süreli işlerde hub'ın günlük tur planına dizildiğinde bu fark küçülür — aynı operatör, aynı gün birden fazla kısa işi art arda tamamlayabilir. Tarih esnekliği olan talepler bu ekonomiden yararlanır.",
-                ],
-            },
             {
                 baslik: "Kurumsal tesislerde operatör kaydı ve tekrar iş hızı",
                 paragraflar: [
@@ -2235,11 +1542,6 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "İşin süresine, teknik hassasiyetine ve sizin kendi operatör kapasitenize bağlı olarak keşifte birlikte değerlendirilir. Kısa süreli veya sahaya ilk kez giren işlerde operatörlü model, sahaya aşina bir kadronun zaman kaybını önlemesi nedeniyle genelde daha hızlı sonuç verir. Uzun süreli işlerde kendi eğitimli operatörünüz varsa operatörsüz kiralama daha ekonomik olabilir; iki seçenek de teklif aşamasında ayrı ayrı fiyatlandırılır.",
             },
             {
-                soru: "Bize atanan operatör bölgeyi tanıyor mu, yoksa her seferinde farklı biri mi geliyor?",
-                cevap:
-                    "Her hub, kendi bölgesinde düzenli çalışan bir operatör kadrosuna sahiptir; aynı bölgeye tekrar giden operatörler, sahanın giriş prosedürlerini ve tipik koşullarını zamanla öğrenir. Tam olarak aynı operatörün her seferinde gelmesi garanti edilmez ama hub'ın kadro düzeni, sahaya aşina bir operatörün atanma olasılığını artırır; düzenli çalıştığınız işlerde bu tanışıklık talep edilebilir.",
-            },
-            {
                 soru: "Gece vardiyasında operatör bulabiliyor musunuz?",
                 cevap:
                     "Evet, gece pencereli işler düzenli talep ettiğimiz bir kalemdir ve operatör vardiyası buna göre önceden planlanır. Uzun gece işlerinde vardiya ortası mola veya ikinci operatörle dönüşümlü düzen değerlendirilir. Vardiya saatlerinizi önceden bildirmeniz, uygun operatörün rezerve edilmesini kolaylaştırır.",
@@ -2252,7 +1554,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 soru: "Kısa süreli bir iş için operatörlü kiralamak pahalı mı?",
                 cevap:
-                    "Tek başına çağrıldığında evet, operatörsüze göre daha yüksek maliyetli görünebilir; ama hub bölgenizde aynı gün başka kısa işler varsa, aynı operatör bunları art arda tamamlayabilir ve maliyet paylaşılır. Tarih esnekliğiniz varsa bu ekonomiden yararlanırsınız; sabit tarihli acil işlerde tekil operatör maliyeti teklifte açıkça görünür.",
+                    "Tarih esnekliğiniz varsa bu ekonomiden yararlanırsınız; sabit tarihli acil işlerde tekil operatör maliyeti teklifte açıkça görünür.",
             },
             {
                 soru: "Operatörün yeterlilik belgesini görebilir miyiz?",
@@ -2261,102 +1563,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-14. Operatörlü kiralamada belge doğrulama ve tesis kayıt süreci genel İSG pratiğidir; hub bazlı operatör ataması ve yerel aşinalık firma pratiğidir.",
-    },
-
-    "hizmet:cok-noktali-rota-bakim-platformu": {
-        h1: "Çok Noktalı Rota ve Bakım Turları — Üç Hub'ın Sevkiyat Optimizasyonu",
-        giris:
-            "Üç hub'lı sevkiyat modelinin en somut ekonomik faydası, tekil sevkiyattan değil, çok noktalı rota planlamasından gelir: aynı bölgedeki birden fazla kısa süreli işi tek bir güne ve tek bir turdaki araca dizmek. İkitelli hub'ı, Avrupa yakasındaki sanayi sitelerinde bu modeli günlük olarak uygular — bir sokaktaki üç farklı işletmenin talebi aynı araca biner; Tuzla hub'ı, tersane ve ihtisas OSB kuşağında aynı mantığı proje teslim takvimleriyle senkronlar; Gebze hub'ı ise D-100/TEM aksı boyunca sıralanan onlarca depo ve fabrikayı aks bazlı günlere böler. Tek merkezi depo modelinde bu tip rota optimizasyonu, mesafelerin büyüklüğü nedeniyle mümkün olmaz — üç bölgesel hub, her birinin kendi dar coğrafyasında sık ve kısa turlar kurmasını sağlayarak, hem müşteriye maliyet avantajı hem operasyona daha az boş sevkiyat (boş dönen araç) kazandırır.",
-        maddeler: [
-            {
-                baslik: "Rota kümeleme mantığı",
-                metin:
-                    "Bir hub'ın günlük rota planı, o gün için bildirilen taleplerin coğrafi yakınlığına göre kümelenmesiyle kurulur — aynı sokak, aynı OSB veya aynı aks üzerindeki talepler tek turda birleştirilir. Kümeleme, yalnızca mesafeyi değil, işlerin sırasını da (hangi işin önce, hangisinin sonra yapılacağı) optimize eder; bu sıralama, aracın gün boyunca kestiği toplam mesafeyi azaltır.",
-            },
-            {
-                baslik: "Hub bazlı gün planı",
-                metin:
-                    "Her hub, kendi bölgesi için haftalık bir rota takvimi tutar — hangi aksın hangi gün gezileceği, önceden bilinen düzenli müşterilerin talepleriyle şekillenir. Yeni bir talep geldiğinde, bu talebin coğrafi konumu mevcut rota takvimine uyuyorsa ilk uygun güne eklenir; uymuyorsa tekil sevkiyat olarak değerlendirilir ve bu fark fiyata yansır.",
-            },
-            {
-                baslik: "Tarih esnekliğinin ekonomik faydası",
-                metin:
-                    "Rota modelinin ekonomik faydasından yararlanmanın koşulu tarih esnekliğidir — 'bu hafta içinde olsun' diyebilen bir talep, ilk uygun tura kolayca yerleşir ve nakliye maliyeti paylaşılır. Sabit tarihli acil işlerde ise tekil sevkiyat yapılır ve bu, rota ekonomisinden yararlanamadığı için fiyata farklı yansır; bu fark teklifte açıkça görünür.",
-            },
-            {
-                baslik: "Aynı OSB veya bölgede çoklu müşteri turu",
-                metin:
-                    "Bir OSB veya sanayi sitesinde birden fazla işletmenin aynı döneme denk gelen talepleri (örneğin yıllık aydınlatma bakımı), site yönetimi veya OSB idaresi üzerinden ortak bir güne toplanabilir. Bu, bireysel işletmelerin ayrı ayrı çağırdığı makinenin toplamından belirgin ucuzdur ve hub'ın rota planlamasını da kolaylaştırır çünkü talep önceden bilinir hâle gelir.",
-            },
-            {
-                baslik: "Üç hub arası koordinasyon — nadir cross-hub rota",
-                metin:
-                    "Normal koşulda her hub kendi bölgesinde rota kurar ve hub'lar arası geçiş gerekmez; ancak büyük bir müşterinin farklı hub bölgelerinde eşzamanlı talepleri varsa (örneğin hem İkitelli hem Gebze bölgesinde şubesi olan bir firma), iki hub'ın rota takvimleri koordine edilir ve teslimatlar aynı hafta içinde eşzamanlı planlanır. Bu, tek merkezi depo modelinde ayrı ayrı yönetilmesi gereken bir koordinasyonu, hub'lar arası doğrudan iletişimle basitleştirir.",
-            },
-        ],
-        ekBolumler: [
-            {
-                baslik: "Hub, tipik rota günü ve ilçe grubu tablosu",
-                paragraflar: [
-                    "Aşağıdaki tablo, üç hub'ın tipik haftalık rota mantığını ve kapsadığı ilçe gruplarını özetler; kesin gün ataması güncel talep yoğunluğuna göre değişebilir.",
-                ],
-                tablo: {
-                    basliklar: ["Hub", "Tipik rota kümesi", "Örnek iş karması", "Kümeleme temeli"],
-                    satirlar: [
-                        ["İkitelli", "Sanayi sitesi sokakları", "Tabela, cephe, elektrik işleri", "Sokak/site bazlı"],
-                        ["Tuzla", "Tersane + ihtisas OSB kuşağı", "Bakım, donatım, sektörel işler", "Tesis teslim takvimi"],
-                        ["Gebze", "D-100/TEM aks depoları", "Aydınlatma, raf, tesisat işleri", "Aks/güzergâh bazlı"],
-                    ],
-                },
-            },
-            {
-                baslik: "Boş sevkiyatı azaltmanın ekonomisi",
-                paragraflar: [
-                    "Bir aracın işini bitirip boş dönmesi, hem maliyet hem zaman kaybıdır; çok noktalı rota planlaması bu boşluğu azaltmayı hedefler — mümkün olduğunca, bir işten çıkan araç aynı bölgedeki bir sonraki işe doğrudan yönlenir. Bu optimizasyon, tek merkezi depodan çıkıp tek bir işi yapıp geri dönen modele göre, aynı filo büyüklüğüyle daha fazla iş kapasitesi üretir — fark, müşteriye daha düşük birim maliyet olarak yansır.",
-                ],
-            },
-            {
-                baslik: "Düzenli müşterilerde rota tanışıklığının getirisi",
-                paragraflar: [
-                    "Bir hub'ın rotasına düzenli giren müşterilerde (aynı OSB'de aylık aydınlatma kontrolü, aynı depo grubunda haftalık forklift ihtiyacı) rota tanışıklığı zamanla artar — operatör sahayı, giriş prosedürünü ve tipik iş süresini bilir hâle gelir ve her yeni iş sıfırdan keşif maliyeti taşımaz. Bu tanışıklık, dönemsel çerçeve sözleşmeleriyle daha da güçlenir.",
-                ],
-            },
-        ],
-        sss: [
-            {
-                soru: "Çok noktalı rota tam olarak nasıl işliyor, aracınız gün boyu mu geziyor?",
-                cevap:
-                    "Evet — bir hub'ın günlük rota planında, aynı bölgedeki birden fazla talep coğrafi yakınlığına göre sıralanır ve tek araç, gün boyunca bu talepleri sırayla tamamlar. Her iş bitiminde araç bir sonraki en yakın işe geçer; bu sıralama, toplam kat edilen mesafeyi ve dolayısıyla nakliye maliyetini azaltır. Sizin talebiniz bu rotaya uyuyorsa maliyet avantajından yararlanırsınız.",
-            },
-            {
-                soru: "Talebimiz rota takvimine uymuyorsa ne olur, hizmet alamaz mıyız?",
-                cevap:
-                    "Alırsınız — rotaya uymayan talepler tekil sevkiyat olarak değerlendirilir, yalnızca fiyat farkı teklifte açıkça gösterilir. Tarih esnekliğiniz varsa, talebinizi bir sonraki uygun rota gününe yerleştirmeyi önerebiliriz; bu, maliyeti düşürür ama teslim tarihinde birkaç gün esneklik gerektirir. Acil ve sabit tarihli işlerde tekil sevkiyat her zaman mümkündür.",
-            },
-            {
-                soru: "OSB'mizdeki tüm işletmelerin ortak bir bakım günü olabilir mi?",
-                cevap:
-                    "Olabilir ve önerilen tam olarak budur — OSB idaresi veya site yönetimi üzerinden işletmelerin dönemsel bakım ihtiyaçları (aydınlatma, cephe, tesisat) tek bir haftaya toplanır, hub bu haftaya özel bir rota ayırır ve makine art arda tüm işletmeleri gezer. Bu model, bireysel çağrıların toplamından belirgin ucuzdur; OSB idaresiyle iletişime geçerek bu programı başlatabilirsiniz.",
-            },
-            {
-                soru: "Farklı hub bölgelerinde şubelerimiz var, aynı hafta hizmet alabilir miyiz?",
-                cevap:
-                    "Alabilirsiniz — bu durumda ilgili hub'lar kendi aralarında koordine olur ve her şubenizdeki iş, o bölgenin hub'ından ama aynı hafta içinde eşzamanlı planlanır. Şube listenizi ve tercih ettiğiniz haftayı paylaşırsanız, hangi işin hangi hub'dan ve hangi günde yapılacağı önceden netleştirilir; tek bir muhatapla tüm şubeler koordine edilir.",
-            },
-            {
-                soru: "Rota planına girmek için ne kadar önceden haber vermeliyiz?",
-                cevap:
-                    "Ne kadar erken bildirirseniz, rotaya uyma ve maliyet avantajından yararlanma ihtimaliniz o kadar artar; yine de kesin bir asgari süre yoktur, mevcut rota takvimine göre değişir. Düzenli çalıştığınız bir hub varsa, dönemsel ihtiyaçlarınızı önceden paylaşmanız (örneğin aylık bakım takviminiz), rota planına otomatik dahil olmanızı sağlar ve her seferinde yeniden talep etmenize gerek kalmaz.",
-            },
-            {
-                soru: "Rota ekonomisinden yararlanmak kalitede bir fedakarlık gerektiriyor mu?",
-                cevap:
-                    "Hayır — rota planlaması yalnızca sevkiyat sırasını ve zamanlamasını etkiler, işin kendisinin kalitesini veya makinenin durumunu etkilemez. Aynı keşif, aynı ekipman standardı ve aynı operatör yeterliliği, rotaya dizilmiş bir işte de tekil bir işte de geçerlidir. Fark yalnızca maliyette ve bazen teslim gününde birkaç günlük esneklik ihtiyacındadır.",
-            },
-        ],
-        kaynak:
-            "Elle yazıldı — 2026-08-14. İstanbul'un coğrafi büyüklüğü ve boğaz geçiş kısıtı nedeniyle tek merkezli sevkiyatın verimsizliği kamuya açık lojistik gerçeğidir; çok noktalı rota kümeleme ve hub koordinasyonu firma pratiğidir.",
+            "Elle yazıldı — 2026-08-14. Operatörlü kiralamada belge doğrulama ve tesis kayıt süreci genel İSG pratiğidir.",
     },
 
     "hizmet:zor-zemin-arazi-platform-kiralama": {
@@ -2415,7 +1622,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Bu alandaki hacmimizin dürüst tanımı",
                 paragraflar: [
-                    "Ağımızın ana talep hacmi, İstanbul'un sanayi sitesi, OSB ve depo dokusundaki sabit zeminli işlerden gelir; zor zemin-arazi tipi ihtiyaç bunun küçük bir kesimidir. Bu işleri karşılarken de aynı keşif titizliğini uygularız, ancak bu alanda özel bir ağır arazi tipi ekipman uzmanlığı veya geniş bir filo iddiasında bulunmayız — talep geldiğinde uygun hub'ın parkındaki telehandler veya arazi tipi model değerlendirilir.",
+                    "Ağımızın ana talep hacmi, İstanbul'un sanayi sitesi, OSB ve depo dokusundaki sabit zeminli işlerden gelir; zor zemin-arazi tipi ihtiyaç bunun küçük bir kesimidir.",
                 ],
             },
         ],
@@ -2456,9 +1663,9 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
     },
 
     "hizmet:makasli-platform-kiralama": {
-        h1: "Makaslı Platform Kiralama — İki Yaka Hub Stratejisiyle İstanbul Geneli",
+        h1: "İstanbul'da Makaslı Platform Kiralama: İki Yaka İçin Seçim Rehberi",
         giris:
-            "Makaslı platform, sepetin dikey ve düz bir hatta yükselmesiyle çalışan, eklemli veya teleskopik bomun aksine yatay uzanım yerine geniş taban alanı ve yüksek taşıma kapasitesi sunan sınıftır — bu yüzden aydınlatma, tesisat, boya ve tavan işleri gibi hedefin doğrudan üzerinde durulan çalışmaların standart tercihidir. İstanbul'da bu sınıfın talebi şehrin kendi coğrafyasıyla iç içe geçer: Boğaz'ın iki yakası, tek bir depodan yönetilemeyecek kadar geniş bir alanı kapsar ve köprü-tünel geçişleri günün belirli saatlerinde ciddi zaman kaybına dönüşür. Bu yüzden makaslı platform filomuzu iki yaka mantığıyla konumlandırdık: Avrupa yakasını İkitelli hub'ı, Anadolu yakasını Tuzla ve Gebze hub'ları karşılar. Talebiniz hangi yakadaysa, makine o yakanın hub'ından çıkar ve köprüden veya tünelden geçmeden sahaya ulaşır — bu, hem teslim süresini kısaltır hem trafik dalgalanmasının teslim saatini oynatma riskini düşürür. Makaslı platform, filomuzun en yüksek hacimli sınıfı olduğu için bu iki yaka dağılımının faydası da burada en çok hissedilir: günlük, haftalık ve rutin bakım sözleşmeli kiralamaların büyük kısmı bu sınıfta yürür.",
+            "Makaslı platform, sepetin dikey ve düz bir hatta yükselmesiyle çalışan, eklemli veya teleskopik bomun aksine yatay uzanım yerine geniş taban alanı ve yüksek taşıma kapasitesi sunan sınıftır — bu yüzden aydınlatma, tesisat, boya ve tavan işleri gibi hedefin doğrudan üzerinde durulan çalışmaların standart tercihidir. İstanbul'da bu sınıfın talebi şehrin kendi coğrafyasıyla iç içe geçer: Boğaz'ın iki yakası, tek bir depodan yönetilemeyecek kadar geniş bir alanı kapsar ve köprü-tünel geçişleri günün belirli saatlerinde ciddi zaman kaybına dönüşür. Makaslı platform, filomuzun en yüksek hacimli sınıfı olduğu için bu iki yaka dağılımının faydası da burada en çok hissedilir: günlük, haftalık ve rutin bakım sözleşmeli kiralamaların büyük kısmı bu sınıfta yürür.",
         maddeler: [
             {
                 baslik: "Düz dikey erişimin uygun olduğu iş tipi",
@@ -2468,40 +1675,15 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Arazi tipi (RT) ve elektrikli akülü ayrımı",
                 metin:
-                    "Dış sahada, düz olmayan veya asfalt/beton dışı zeminde arazi tipi (RT) dizel makaslı, dört teker çekişi ve daha yüksek yük kapasitesiyle çalışır. Kapalı mekânda veya cilalı-hassas iç zeminlerde ise elektrikli akülü makaslı standarttır — sessiz çalışır, emisyon üretmez ve iz bırakmayan lastik seçeneğiyle zemine zarar vermez. İki sınıf da her iki hub grubunun parkında bulunur; hangisinin gönderileceği zemin türü ve iç-dış mekân bilgisine göre belirlenir.",
-            },
-            {
-                baslik: "İki yaka hub dağılımı — İkitelli, Tuzla, Gebze",
-                metin:
-                    "Avrupa yakasındaki talepler İkitelli hub'ından, Anadolu yakasındaki talepler ise Tuzla ve Gebze hub'larından karşılanır. Bu ayrım rastgele değil, şehrin fiziksel gerçeğine dayanır: İkitelli'den Anadolu yakasına bir makine göndermek, aynı işi Anadolu yakasındaki bir hub'dan yönetmekten çoğu zaman daha uzun sürer çünkü araç önce köprü veya tünel geçişini tamamlamak zorundadır. Talebiniz hangi yakadaysa, size en yakın hub önceliklidir; yalnızca o hub'ın parkında uygun model yoksa köprü/tünel geçişli destek devreye girer ve bu süre farkı talep alınırken açıkça bildirilir.",
+                    "Dış sahada, düz olmayan veya asfalt/beton dışı zeminde arazi tipi (RT) dizel makaslı, dört teker çekişi ve daha yüksek yük kapasitesiyle çalışır. Kapalı mekânda veya cilalı-hassas iç zeminlerde ise elektrikli akülü makaslı standarttır — sessiz çalışır, emisyon üretmez ve iz bırakmayan lastik seçeneğiyle zemine zarar vermez.",
             },
             {
                 baslik: "Yüksek hacim ve rutin kiralama ekonomisi",
                 metin:
                     "Makaslı platform, filomuzun en kalabalık sınıfıdır ve bu derinlik, hem anlık taleplerde hem uzun süreli sözleşmelerde esneklik sağlar. Fabrika bakım departmanları, AVM operasyon ekipleri ve inşaat yüklenicileri gibi düzenli kullanıcılar için aylık veya proje süreli sözleşme modeli kurulabilir; bu modelde makine sahada sabit kalır veya belirli bir çevrimle değişir. Tek seferlik kısa işlerde ise bölge turlarına dizilme imkânı, nakliye maliyetini paylaştırır.",
             },
-            {
-                baslik: "İki yaka arası acil talep akışı",
-                metin:
-                    "Bir yakadaki hub'ın parkı doluysa veya işiniz özel bir model gerektiriyorsa, karşı yakadaki hub'dan destek sağlanır. Bu durumda araç, gün içindeki trafik yoğunluğuna göre FSM Köprüsü, 15 Temmuz Şehitler Köprüsü veya Avrasya Tüneli güzergâhlarından en uygun olanını kullanır; sabah ve akşam yoğun saatlerinde bu geçiş süresi uzayabileceği için acil talep alındığında güzergâh ve tahmini süre birlikte bildirilir. Tarihi esnek işlerde ise talep, önce kendi yakanızdaki hub'ın uygun bir zaman dilimine yerleştirilir.",
-            },
         ],
         ekBolumler: [
-            {
-                baslik: "Yaka, hub ve geçiş güzergâhı tablosu",
-                paragraflar: [
-                    "Aşağıdaki tablo, İstanbul'un iki yakasındaki tipik makaslı platform talebinin hangi hub'dan karşılandığını ve karşı yaka desteğinde kullanılan güzergâhı özetler.",
-                ],
-                tablo: {
-                    basliklar: ["Talep bölgesi", "Öncelikli hub", "Karşı yaka desteğinde güzergâh", "Tipik zemin"],
-                    satirlar: [
-                        ["Avrupa yakası (İkitelli ve çevresi)", "İkitelli", "FSM Köprüsü / Avrasya Tüneli", "Beton, epoksi, asfalt"],
-                        ["Anadolu yakası (Tuzla ve çevresi)", "Tuzla", "FSM Köprüsü / 15 Temmuz Şehitler Köprüsü", "Tersane sahası, beton"],
-                        ["Anadolu yakası (Gebze kuşağı)", "Gebze", "Kendi bölgesi — köprü gerekmez", "Depo/fabrika betonu"],
-                        ["İki yaka sınırındaki karma projeler", "En yakın hub, ardından destek", "İşin ilerleyişine göre değişir", "Proje bazlı"],
-                    ],
-                },
-            },
             {
                 baslik: "RT ve elektrikli arasında karar kriterleri",
                 paragraflar: [
@@ -2511,16 +1693,11 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "Uzun süreli sözleşmede makine rotasyonu",
                 paragraflar: [
-                    "Aylık veya proje süreli sözleşmelerde makine, periyodik bakım için belirli aralıklarla değiştirilir; bu rotasyon, sahadaki işin durmaması için önceden planlanan bir takvime bağlıdır. İki yaka hub yapısı burada da avantaj sağlar — rotasyon makinesi, aynı yakadaki hub'dan geldiği için değişim süresi kısa tutulur ve saha boşta kalmaz. Sözleşme süresince aynı operatör devam ediyorsa, bu da ayrıca planlanır.",
+                    "Aylık veya proje süreli sözleşmelerde makine, periyodik bakım için belirli aralıklarla değiştirilir; bu rotasyon, sahadaki işin durmaması için önceden planlanan bir takvime bağlıdır. Sözleşme süresince aynı operatör devam ediyorsa, bu da ayrıca planlanır.",
                 ],
             },
         ],
         sss: [
-            {
-                soru: "Avrupa yakasındayız, İkitelli hub'ından mı hizmet alacağız her zaman?",
-                cevap:
-                    "Genel kural budur — Avrupa yakasındaki talepler öncelikle İkitelli hub'ından karşılanır çünkü bu, en kısa mesafe ve en düşük nakliye maliyeti anlamına gelir. İkitelli hub'ının parkında ihtiyacınız olan model o an müsait değilse, Anadolu yakasındaki hub'lardan köprü veya tünel geçişli destek sağlanır; bu durumda ek süre, talep alınırken açıkça bildirilir ve sizden onay alınmadan işlem yapılmaz.",
-            },
             {
                 soru: "Dış sahada düz olmayan bir arazimiz var, RT mi elektrikli mi seçmeliyiz?",
                 cevap:
@@ -2537,24 +1714,19 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "Aylık veya proje süreli sözleşmede birim maliyet, tekil kısa süreli kiralamaya göre genelde daha uygun bir seviyeye oturur çünkü hem lojistik hem operatör planlaması tek seferde kurulur. Ayrıca periyodik bakım için makine değişimi önceden planlanan bir takvime bağlanır, saha boşta kalmaz. Bu modelin size uygun olup olmadığı, işin sıklığı ve süresi paylaşıldığında netleşir.",
             },
             {
-                soru: "İşimiz Avrupa yakasında ama uygun model sadece Anadolu yakasındaki hub'da varsa ne oluyor?",
-                cevap:
-                    "Bu durumda karşı yaka desteği devreye girer — makine, ilgili köprü veya tünel güzergâhından gönderilir ve bu ek süre size önceden bildirilir. Kararı siz verirsiniz: bekleyip kendi yakanızdaki hub'da model boşalmasını mı, yoksa ek süreyle karşı yakadan gelen makineyi mi tercih edeceğiniz teklif aşamasında netleştirilir. Hiçbir ek süre veya maliyet, onayınız alınmadan uygulanmaz.",
-            },
-            {
                 soru: "Makaslı platform en çok hangi işlerde kullanılıyor, standart bir sınıf mı?",
                 cevap:
                     "Evet, filomuzun en yüksek hacimli sınıfıdır — aydınlatma değişimi, tavan-tesisat bakımı, boya-badana ve iç mekân elektrik işleri gibi hedefin doğrudan üzerinde çalışılan işlerin büyük kısmı bu sınıfla yürür. Hedefle aranızda bir engel varsa (korkuluk, boru hattı, eğrisel yüzey) eklemli platform daha uygun olabilir; hangi sınıfın işinize uyduğu, iş tarifiniz paylaşıldığında keşifte netleştirilir.",
             },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-14. İstanbul'un iki yaka coğrafyası, FSM Köprüsü / 15 Temmuz Şehitler Köprüsü / Avrasya Tüneli geçişleri ve İkitelli-Tuzla-Gebze hub konumları kamuya açık coğrafi bilgidir; hub-yaka eşleşmesi, RT-elektrikli seçim mantığı ve rutin kiralama ekonomisi firma pratiğidir.",
+            "Elle yazıldı — 2026-08-14.",
     },
 
     "hizmet:manlift-kiralama": {
-        h1: "Manlift Kiralama İstanbul — İki Yaka Hub Ağından Doğru Makine Seçimi",
+        h1: "İstanbul'da Manlift Kiralama: Doğru Makine Seçimi",
         giris:
-            "\"Manlift\" kelimesi Türkiye'de günlük kullanımda şemsiye bir terime dönüşmüş durumda — arayan kişi bazen makaslı platformu, bazen eklemli bomu, bazen forklift veya örümcek platformu kastediyor, çoğu zaman da hangisine ihtiyacı olduğunu tam bilmiyor. Bu sayfa tam olarak o noktadan başlıyor: doğru makineyi seçmek için önce işin ne olduğunu birlikte netleştiriyoruz. İstanbul'un ölçeği bu netleştirmeyi daha da önemli kılıyor çünkü şehir tek bir merkezden yönetilemeyecek kadar büyük ve iki yakaya bölünmüş durumda. Bu yüzden manlift talebini üç hub üzerinden karşılıyoruz: Avrupa yakasını İkitelli, Anadolu yakasını Tuzla ve Gebze hub'ları kapsıyor. Hangi yakadan aradığınız, hangi hub'ın devreye gireceğini belirleyen ilk veri; ikinci veri ise işin kendisi — yükseklik, zemin, iç-dış mekân ve varsa engel durumu. Bu iki bilgi netleştiğinde, doğru makine sınıfı ve en yakın hub'dan sevkiyat planı birlikte kurulur.",
+            "\"Manlift\" kelimesi Türkiye'de günlük kullanımda şemsiye bir terime dönüşmüş durumda — arayan kişi bazen makaslı platformu, bazen eklemli bomu, bazen forklift veya örümcek platformu kastediyor, çoğu zaman da hangisine ihtiyacı olduğunu tam bilmiyor. Bu sayfa tam olarak o noktadan başlıyor: doğru makineyi seçmek için önce işin ne olduğunu birlikte netleştiriyoruz. İstanbul'un ölçeği bu netleştirmeyi daha da önemli kılıyor çünkü şehir tek bir merkezden yönetilemeyecek kadar büyük ve iki yakaya bölünmüş durumda.",
         maddeler: [
             {
                 baslik: "\"Manlift\" terimi ne anlama geliyor, biz nasıl anlıyoruz",
@@ -2567,19 +1739,9 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "Yükseklik, işin gerektirdiği minimum çalışma yüksekliğini belirler ve sepetin hedefin biraz altında kalacağı unutulmamalıdır. Engel durumu, düz erişimin mi (makaslı) yoksa yatayda kırılımlı erişimin mi (eklemli) gerektiğini gösterir. Zemin türü, tekerlekli mi paletli mi, dizel mi akülü mü sorularının cevabını verir. İç-dış mekân ayrımı ise emisyon ve gürültü kısıtını belirler. Bu dört veri toplandığında, önerilen sınıf genelde tek bir doğru cevaba iner.",
             },
             {
-                baslik: "İki yaka, üç hub — genel kapsama mantığı",
-                metin:
-                    "İkitelli hub'ı Avrupa yakasının tamamına, Tuzla hub'ı Anadolu yakasının güney-doğu kesimine (tersane ve OSB yoğun bölge), Gebze hub'ı ise Anadolu yakasının doğu kuşağına (lojistik depo ve fabrika yoğun bölge) hizmet verir. Bu üçlü yapı, şehrin farklı sanayi dokularını ayrı ayrı tanıyan bir model kurar — İkitelli'nin sanayi sitesi dar sokakları, Tuzla'nın tersane sahaları ve Gebze'nin geniş depo kompleksleri, aynı makine karmasını aynı oranda talep etmez.",
-            },
-            {
-                baslik: "Acil ve aynı gün talep akışı",
-                metin:
-                    "Aynı gün teslim istendiğinde önce talebin bulunduğu yakanın hub'ı kontrol edilir; uygun model varsa mesafe kısa olduğu için genelde aynı gün içinde sahaya ulaşır. Uygun model o hub'da yoksa karşı yakadan destek değerlendirilir ve bu durumda köprü veya tünel geçiş süresi hesaba katılarak gerçekçi bir teslim penceresi verilir — \"bir şekilde yetiştiririz\" yerine, trafik durumuna göre dürüst bir tahmin paylaşılır.",
-            },
-            {
                 baslik: "Çok şubeli ve kurumsal firmalar için tek noktadan koordinasyon",
                 metin:
-                    "Hem Avrupa hem Anadolu yakasında şantiyesi veya tesisi olan kurumsal firmalar için talep, tek bir irtibat noktasından yönetilebilir; hangi işin hangi yaka hub'ından karşılanacağı arka planda planlanır, firmanın muhatap olduğu süreç ise tek ve sürekli kalır. Fatura ve sözleşme düzeni de bu tek nokta üzerinden kurulabilir, farklı şantiyeler için ayrı ayrı süreç yürütülmesine gerek kalmaz.",
+                    "Fatura ve sözleşme düzeni de bu tek nokta üzerinden kurulabilir, farklı şantiyeler için ayrı ayrı süreç yürütülmesine gerek kalmaz.",
             },
         ],
         ekBolumler: [
@@ -2608,7 +1770,7 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             {
                 baslik: "İki yakalı şehrin lojistik gerçeği ve firma stratejimiz",
                 paragraflar: [
-                    "İstanbul'un iki yakaya bölünmüş oluşu, tek merkezli bir kiralama firması için gerçek bir dezavantajdır — karşı yakadan gelen her makine, köprü veya tünel geçişinin süresini ve riskini taşır. Üç hub'lı yapımız bu dezavantajı tersine çevirmek için kuruldu: talebin büyük kısmı, kendi yakasındaki hub'dan, şehir içi köprü-tünel trafiğine hiç girmeden karşılanır. Karşı yaka desteği yalnızca istisnai durumlarda ve her zaman şeffaf bir süre bildirimiyle devreye girer.",
+                    "İstanbul'un iki yakaya bölünmüş oluşu, tek merkezli bir kiralama firması için gerçek bir dezavantajdır — karşı yakadan gelen her makine, köprü veya tünel geçişinin süresini ve riskini taşır. Karşı yaka desteği yalnızca istisnai durumlarda ve her zaman şeffaf bir süre bildirimiyle devreye girer.",
                 ],
             },
         ],
@@ -2624,19 +1786,9 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
                     "Dört temel soruyla: hedef ne yükseklikte, aranızda bir engel var mı, zemin nasıl, iç mi dış mekân mı. Bu dört cevap çoğu işte tek bir doğru sınıfa işaret eder. Belirsiz kalan durumlarda fotoğraf istenir veya yerinde keşif önerilir; yanlış makine gönderip sahada iş durdurmaktansa, birkaç dakika ek soru sormayı tercih ederiz.",
             },
             {
-                soru: "Boğaz'ın iki yakasında da hub'ınız var mı yoksa tek merkezden mi yönetiyorsunuz?",
-                cevap:
-                    "Üç ayrı hub'ımız var: İkitelli Avrupa yakasını, Tuzla ve Gebze Anadolu yakasının farklı kesimlerini karşılar. Bu, tek merkezli bir yapının aksine, talebin büyük kısmının şehir içi köprü-tünel trafiğine hiç girmeden karşılanması anlamına gelir. Hangi hub'ın devreye gireceği, işin bulunduğu yakaya göre otomatik olarak belirlenir.",
-            },
-            {
                 soru: "Acil aradık, aynı gün İstanbul'un öbür yakasına makine gelir mi?",
                 cevap:
-                    "Genelde gelir ama süre, o günün trafik durumuna ve hangi köprü-tünel güzergâhının kullanılacağına bağlıdır; bu yüzden \"aynı gün\" derken saat aralığını da netleştiririz. Öncelik her zaman talebin bulunduğu yakadaki hub'dır — orada uygun model varsa süre zaten kısadır. Karşı yaka desteği gerekiyorsa bu, teklif aşamasında açıkça belirtilir.",
-            },
-            {
-                soru: "Kurumsal firmayız, hem Avrupa hem Anadolu yakasında şantiyemiz var, tek sözleşmeyle yönetilir mi?",
-                cevap:
-                    "Evet — tek bir irtibat noktası ve tek bir sözleşme/fatura düzeni üzerinden, farklı yakalardaki şantiyelerinizin talebi arka planda ilgili hub'a yönlendirilerek yürütülür. Sizin tarafınızdan görülen süreç tek ve sürekli kalır; hangi işin hangi hub'dan çıktığı operasyonel bir detaydır, firmanıza ayrı ayrı yansıtılmaz.",
+                    "Genelde gelir ama süre, o günün trafik durumuna ve hangi köprü-tünel güzergâhının kullanılacağına bağlıdır; bu yüzden \"aynı gün\" derken saat aralığını da netleştiririz. Karşı yaka desteği gerekiyorsa bu, teklif aşamasında açıkça belirtilir.",
             },
             {
                 soru: "Manlift kiralarken en çok yapılan hata nedir?",
@@ -2645,6 +1797,6 @@ export const PLATFORMISTANBUL_NET: Record<string, BespokeIcerik> = {
             },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-14. \"Manlift\" teriminin Türkiye pazarında şemsiye kullanımı ve İstanbul'un iki yaka coğrafyası ile köprü-tünel geçişleri kamuya açık bilgidir; hub-yaka eşleşmesi ve triage süreci firma pratiğidir.",
+            "Elle yazıldı — 2026-08-14. \"Manlift\" teriminin Türkiye pazarında şemsiye kullanımı ve İstanbul'un iki yaka coğrafyası ile köprü-tünel geçişleri kamuya açık bilgidir.",
     },
 };

@@ -1094,11 +1094,6 @@ export const KUTAHYAPLATFORM_TR: Record<string, BespokeIcerik> = {
                     "Evet, güzergâh üzerinde başka bir müşterinin düzenli sevkiyatı varsa işinizi bu tura ekleyebiliriz; bunun için tarihte biraz esneklik bırakmanız yeterlidir. Bu model, tekil sevkiyata göre belirgin bir maliyet avantajı sağlar; teklifte iki seçeneği de karşılaştırmalı gösteririz.",
             },
             {
-                soru: "Kış aylarında Simav veya Tavşanlı yönüne sevkiyat garantisi verebiliyor musunuz?",
-                cevap:
-                    "Kesin bir garanti veremeyiz çünkü kar ve buzlanma hava koşuluna bağlıdır; ama kış aylarında planlanan işlerde alternatif bir teslimat günü önceden konuşuruz ve makinenin indirileceği alanın düz, buz tutmayan bir yüzey olmasını isteriz. Acil bir kış işinde en gerçekçi teslimat penceresini baştan söyleriz, sürpriz bir gecikme yaşatmayız.",
-            },
-            {
                 soru: "Boşaltma noktamızın uygun olup olmadığını nasıl anlarız?",
                 cevap:
                     "Genel kural, aracın ve makinenin rahatça girip çıkabileceği, düz ve mümkünse önceden işaretlenmiş bir zemin olmasıdır. Emin değilseniz, boşaltma noktasının fotoğrafını önceden gönderebilirsiniz — bu, sevkiyat gününde bir sorunla karşılaşma riskini önceden eler.",

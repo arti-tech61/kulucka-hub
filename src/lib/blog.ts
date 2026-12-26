@@ -44,7 +44,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             slug: "istanbul-manlift-kiralama",
             kategori: "Manlift",
             baslik: "İstanbul Manlift Kiralama",
-            ozet: "İstanbul'da manlift kiralama ararken sorulması gereken ilk soru yükseklik değil, erişim biçimidir. Eklemli ve makaslı modeller arasındaki fark, hangi hub'ın size en yakın olduğu ve sevkiyat süresi bu sayfada.",
+            ozet: "İstanbul'da manlift kiralama ararken sorulması gereken ilk soru yükseklik değil, erişim biçimidir.",
             gorsel: "/media/isler/is-3.jpg",
             gorselAlt: "İstanbul Manlift Kiralama — Artı Platform saha çalışması",
             tarih: "2026-08-06",
@@ -55,12 +55,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Eklemli mi, makaslı mı?",
                     paragraflar: [
                         "Makaslı platformlar sadece dikey yükselir ve daha geniş sepet alanı sunar — düz zeminde, tek noktada uzun süreli çalışmalar için (tavan boyası, tesisat montajı, raf üstü işler) idealdir. Eklemli platformlar ise kollarını yatayda da açabildiği için bir engelin üzerinden veya yan tarafından çalışma noktasına ulaşabilir — cephe işleri, ağaç budama, boru hattı geçişleri gibi düzensiz erişim gerektiren işlerde tercih edilir. Park sayfamızda her iki sınıfın çalışma yüksekliği ve kapasite tablosunu görebilirsiniz.",
-                    ],
-                },
-                {
-                    baslik: "İstanbul'da hangi hub size yakın?",
-                    paragraflar: [
-                        "Sevkiyat süresini belirleyen en büyük etken mesafe değil, hangi hub'dan çıktığıdır. Avrupa Yakası talepleri İkitelli OSB merkezli hub'dan, Anadolu Yakası talepleri Tuzla tersane bölgesindeki hub'dan, Kocaeli (Gebze, Dilovası, Körfez) talepleri ise Gebze hub'ından karşılanır. İkitelli, Tuzla ve Gebze'nin kendisi 20-30 dakikada sevk edilirken, Silivri veya Beykoz gibi uç noktalar 75 dakikaya kadar çıkabilir. Bölge sayfamızda ilçenize özel tahmini süreyi görebilirsiniz.",
                     ],
                 },
                 {
@@ -79,7 +73,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             sss: [
                 { soru: "İstanbul'da manlift kiralama günlük mü, aylık mı daha uygun?", cevap: "3 aydan kısa işlerde günlük/haftalık kiralama, 3 aydan uzun süren projelerde aylık sözleşme genelde daha ekonomiktir. Uzun süreli sözleşmelerde nakliye ve bakım maliyeti de tek seferde optimize edilir." },
                 { soru: "Manlift kiralama için hangi belgeler istenir?", cevap: "Kurumsal talepte vergi levhası ve yetkili imza sirküleri, operatörsüz teslimde ise kullanacak personelin G sınıfı operatör belgesi istenir. Kapalı alan işlerinde ayrıca zemin taşıma kapasitesi bilgisi talep edilebilir." },
-                { soru: "Aynı gün teslimat mümkün mü?", cevap: "İkitelli, Tuzla ve Gebze hub çevresindeki ilçelerde stok uygunluğuna göre aynı gün teslimat mümkündür. Uç bölgelerde (Silivri, Şile, Beykoz) bir gün önceden planlama önerilir." },
+                { soru: "Aynı gün teslimat mümkün mü?", cevap: "Uç bölgelerde (Silivri, Şile, Beykoz) bir gün önceden planlama önerilir." },
                 { soru: "Elektrikli manlift kapalı alanda zorunlu mu?", cevap: "Evet — kapalı alan ve havalandırması sınırlı ortamlarda dizel/LPG motorlu ekipman egzoz riski nedeniyle önerilmez, elektrikli modeller talep edilir." },
             ],
         },
@@ -204,18 +198,11 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                         "Zayıf zemin (toprak, moloz, eğimli alan) ek destek plakası veya farklı lastik/palet konfigürasyonu gerektirebilir — bu ek maliyet yaratır. Operatörlü teslim de operatörsüze göre daha yüksek günlük bedel taşır ancak İSG sorumluluğunu tedarikçiye kaydırır; bu dengeyi operatörlü mü operatörsüz mü karar rehberimizde detaylı işledik.",
                     ],
                 },
-                {
-                    baslik: "5. Teslimat mesafesi",
-                    paragraflar: [
-                        "İstanbul'un genişliği nedeniyle nakliye kalemi göz ardı edilmemelidir. İkitelli, Tuzla veya Gebze hub'larına yakın ilçelerde (20-30dk ETA) nakliye maliyeti minimum düzeydeyken, Silivri, Şile veya Beykoz gibi uç bölgelerde ek mesafe bedeli oluşabilir. Bölge sayfamızda ilçenize özel ETA ve hub bilgisini görebilirsiniz.",
-                    ],
-                },
             ],
             sss: [
                 { soru: "En ucuz manlift kiralama seçeneği hangisi?", cevap: "Genel olarak elektrikli makaslı platformlar, düşük yükseklik sınıfında ve aylık sözleşmeyle kiralandığında en ekonomik seçenektir. Ancak doğru seçim işin niteliğine göre değişir; sadece fiyata göre karar vermek yanlış model seçimine yol açabilir." },
                 { soru: "Fiyat teklifi kaç saatte gelir?", cevap: "Yükseklik, süre, zemin ve teslimat adresi bilgisi ile talep formu doldurulduğunda saha mühendisimiz genelde 24 saat içinde dönüş yapar." },
                 { soru: "Uzun süreli kiralamada indirim var mı?", cevap: "Evet, aylık ve çok aylık sözleşmelerde birim gün maliyeti günlük kiralamaya göre belirgin şekilde düşer. Kurumsal paket seçenekleri için paketler sayfamıza bakabilirsiniz." },
-                { soru: "Nakliye ücreti fiyata dahil mi?", cevap: "Hub'a yakın bölgelerde nakliye genelde teklife dahil edilir; uç bölgelerde ayrı kalem olarak gösterilebilir. Teklifte bu her zaman açıkça belirtilir." },
             ],
         },
         {
@@ -287,7 +274,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "İstanbul'da forklift yoğun kullanım bölgeleri",
                     paragraflar: [
-                        "Mahmutbey ve Bağcılar lojistik/tekstil depoları elektrikli forklift talebinin yoğunlaştığı bölgelerdir; Tuzla tersane kümesi ve Gebze OSB/TOSB ise ağır forklift talebinin merkezi konumundadır. Bölgenize en yakın hub bilgisini bölge sayfamızdan kontrol edebilirsiniz.",
+                        "Mahmutbey ve Bağcılar lojistik/tekstil depoları elektrikli forklift talebinin yoğunlaştığı bölgelerdir; Tuzla tersane kümesi ve Gebze OSB/TOSB ise ağır forklift talebinin merkezi konumundadır.",
                     ],
                 },
                 {
@@ -300,7 +287,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             sss: [
                 { soru: "İstanbul'da hangi kapasitede forklift daha çok kiralanıyor?", cevap: "Depo ve e-ticaret operasyonlarında 2,5 ton elektrikli, inşaat ve liman operasyonlarında 10-16 ton dizel forklift en sık talep edilen sınıflardır." },
                 { soru: "Forklift kapalı alanda dizel kullanılabilir mi?", cevap: "Önerilmez; havalandırması yetersiz kapalı alanlarda egzoz riski nedeniyle elektrikli veya LPG modeller tercih edilir." },
-                { soru: "Aynı gün forklift teslimatı var mı?", cevap: "İkitelli, Tuzla ve Gebze hub çevresinde stok uygunluğuna göre aynı gün teslimat mümkündür." },
                 { soru: "Forklift kiralamada minimum süre var mı?", cevap: "Günlük kiralama mümkündür; 3 aydan uzun ihtiyaçlarda aylık sözleşme daha ekonomiktir." },
             ],
         },
@@ -394,40 +380,34 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             slug: "anadolu-yakasi-manlift-kiralama",
             kategori: "Bölge",
             baslik: "Anadolu Yakası Manlift Kiralama",
-            ozet: "Anadolu Yakası'ndaki filo koordinasyonumuz Tuzla tersane bölgesindeki hub'dan yürütülür. Kadıköy'den Pendik'e, Üsküdar'dan Tuzla'ya kadar ilçe bazlı ETA bilgisi bu sayfada.",
+            ozet: "Kadıköy'den Pendik'e, Üsküdar'dan Tuzla'ya Anadolu Yakası ilçelerinde iş tipine göre manlift seçimi bu sayfada.",
             gorsel: "/media/isler/is-1.jpg",
             gorselAlt: "Anadolu Yakası Manlift Kiralama — Artı Platform saha çalışması",
             tarih: "2026-07-26",
             okuma: 6,
-            giris: "Anadolu Yakası'ndaki manlift ve platform taleplerinin tamamı Tuzla tersane bölgesindeki hub'ımızdan koordine edilir. Tuzla'nın kendisi tuzlu hava koşullarına uygun özel filo ile 30 dakikada sevk edilirken, yakasın diğer ilçelerine göre teslimat süresi mesafeye göre 20 ile 75 dakika arasında değişir.",
+            giris: "Anadolu Yakası'nda manlift ihtiyacı ilçeden ilçeye değişir: Tuzla ve Pendik'te tersane ve sanayi işleri, Ataşehir ve Kadıköy'de cephe ve bina bakımı öne çıkar. İstanbul'a sevkiyat Bursa şubemizden planlanır, kiralama aylık ve yıllık yapılır; nakliye bedeli adrese göre teklifte ayrı yazılır.",
             bolumler: [
-                {
-                    baslik: "Tuzla ve Pendik — hub'a en yakın bölge",
-                    paragraflar: [
-                        "Tuzla, 47 tersaneden oluşan gemi inşa kümesi ve Tuzla OSB ile Anadolu Yakası'ndaki en yoğun talep bölgemiz; hub'ın kendisi burada olduğu için sevkiyat süresi 30 dakikadır. Pendik ise Sabiha Gökçen havalimanı ve Pendik OSB çevresinde 20 dakikalık ETA ile hızlı erişilen ikinci bölgedir.",
-                    ],
-                },
-                {
-                    baslik: "Kadıköy, Üsküdar, Ataşehir — orta mesafe",
-                    paragraflar: [
-                        "Ataşehir finans merkezi yüksek katlı kule bakımları için 45 dakika, Kadıköy'ün dar sokak ve yenileme işleri için 55 dakika, Üsküdar'ın hem tarihi hem modern yapı stoğu için 65 dakika ETA ile hizmet veriyoruz. Bu bölgelerde özellikle dar koridor uyumlu kompakt makaslı modeller tercih ediliyor.",
-                    ],
-                },
                 {
                     baslik: "Maltepe, Kartal, Ümraniye, Sultanbeyli, Çekmeköy",
                     paragraflar: [
-                        "Maltepe sahil parkı ve konut projeleri (40dk), Kartal sahil bandı yenileme (30dk), Ümraniye endüstri ve konut karışık bölgesi (60dk), Sultanbeyli TOKİ ve konut yenileme (35dk), Çekmeköy'ün hızlı genişleyen yeni konut bölgesi (55dk) — her biri için 16-22m eklemli platform ve elektrikli makaslı filomuz aktif durumda.",
+                        "Maltepe sahil parkı ve konut projeleri, Kartal sahil bandı yenileme, Ümraniye endüstri ve konut karışık bölgesi, Sultanbeyli TOKİ ve konut yenileme, Çekmeköy'ün hızlı genişleyen yeni konut bölgesi — her biri için 16-22m eklemli platform ve elektrikli makaslı filomuz aktif durumda.",
                     ],
                 },
                 {
-                    baslik: "Beykoz — Boğaz hattı özel koşulu",
+                    baslik: "İlçeye göre makine seçimi nasıl değişir?",
                     paragraflar: [
-                        "Beykoz'un boğaz manzaralı yalı ve orman içi yapı projeleri için 75 dakikalık ETA ile 4x4 kapasiteli özel filomuz devreye giriyor; bu bölgede zemin ve erişim koşulu genelde standart şehir içi işlerden farklı olduğu için teklif öncesi saha bilgisi paylaşılması önerilir.",
+                        "Ataşehir'deki yüksek katlı ofis binalarında cephe ve reklam panosu işleri yatay erişim ister; burada eklemli platform makaslıdan daha kullanışlıdır. Kadıköy ve Üsküdar'ın dar sokaklarında ise makinenin çalışma yüksekliğinden önce kapalı genişliği ve dönüş yarıçapı ölçülmelidir, çünkü sokağa giremeyen makine işe yaramaz.",
+                        "Tuzla ve Pendik'te tablo tersine döner: saha geniştir ama zemin rampalı veya sac kaplı olabilir, giriş kaydı ve operatör belgesi önceden istenir. Aynı yakada iki komşu ilçe için bile tek bir makine önermek bu yüzden doğru olmaz.",
+                    ],
+                },
+                {
+                    baslik: "Teklif için hazırlanacak bilgiler",
+                    paragraflar: [
+                        "Ulaşılacak en yüksek nokta, makinenin girebileceği yol genişliği, zemin tipi ve işin kaç ay süreceği teklifin temelini oluşturur. İstanbul'da kiralama aylık ve yıllık yapıldığından, birbirini izleyen küçük işleri tek döneme toplamak nakliyenin toplam içindeki payını düşürür.",
                     ],
                 },
             ],
             sss: [
-                { soru: "Anadolu Yakası'nda en hızlı teslimat hangi ilçede?", cevap: "Hub'ın bulunduğu Tuzla'da 30 dakika, Pendik'te ise 20 dakika ile en hızlı sevkiyat sağlanıyor." },
                 { soru: "Kadıköy gibi dar sokaklı bölgelerde hangi model önerilir?", cevap: "81cm genişliğindeki dar koridor uyumlu kompakt makaslı platform modelleri bu tür bölgelerde tercih ediliyor." },
                 { soru: "Beykoz'a teslimat için önceden bilgi vermek gerekir mi?", cevap: "Evet, boğaz hattı ve orman içi yapı projelerinde zemin ve erişim koşulu standarttan farklı olabileceği için teklif öncesi saha bilgisi paylaşılması sürecı hızlandırır." },
                 { soru: "Ataşehir'deki yüksek katlı binalarda hangi ekipman kullanılıyor?", cevap: "Finans merkezi kuleleri gibi yüksek katlı yapı bakımlarında 22m ve üzeri çalışma yüksekliğine sahip eklemli platform filomuz devreye giriyor." },
@@ -437,42 +417,34 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             slug: "avrupa-yakasi-platform-kiralama",
             kategori: "Bölge",
             baslik: "Avrupa Yakası Platform Kiralama",
-            ozet: "Avrupa Yakası'ndaki filo koordinasyonu İkitelli OSB'deki merkez hub'ımızdan yürütülür. Başakşehir'den Silivri'ye, Şişli'den Fatih'e kadar ilçe bazlı ETA bilgisi bu sayfada.",
+            ozet: "Başakşehir'den Silivri'ye, Şişli'den Fatih'e Avrupa Yakası ilçelerinde iş tipine göre platform seçimi bu sayfada.",
             gorsel: "/media/isler/is-11.jpg",
             gorselAlt: "Avrupa Yakası Platform Kiralama — Artı Platform saha çalışması",
             tarih: "2026-07-24",
             okuma: 6,
-            giris: "Avrupa Yakası'ndaki tüm platform, vinç ve forklift taleplerimiz İkitelli OSB'deki merkez hub'ımızdan sevk edilir. Bu hub aynı zamanda 30 dakikalık ETA yetkinliğimizin başlangıç noktası — İkitelli'nin kendisi ve yakın çevresi en hızlı sevkiyat alan bölgelerdir.",
+            giris: "Avrupa Yakası'nda platform, vinç ve forklift talebi ilçeden ilçeye değişir: İkitelli ve Esenyurt'ta üretim ve depo işleri, merkezi ilçelerde cephe ve tabela işleri öne çıkar. İstanbul'da kiralama aylık ve yıllık planlanır; makineler Bursa şubemizden sevk edilir ve nakliye teklifte ayrı kalem olarak yazılır.",
             bolumler: [
-                {
-                    baslik: "İkitelli, Mahmutbey, Bağcılar, Esenler — hub çevresi",
-                    paragraflar: [
-                        "İkitelli OSB (30dk), Mahmutbey lojistik koridoru (25dk), Bağcılar tekstil ve üretim tesisleri (20dk) ve Esenler otogar çevresi (20dk) hub'a en yakın bölgeler olduğu için burada forklift ve telehandler talepleri özellikle hızlı karşılanıyor.",
-                    ],
-                },
                 {
                     baslik: "Başakşehir, Küçükçekmece, Bahçelievler",
                     paragraflar: [
-                        "Başakşehir Şehir Hastanesi ve Mall of İstanbul çevresindeki konut/AVM projeleri (20dk), Küçükçekmece'nin Halkalı OSB ve Kanarya konut bölgesi (30dk), Bahçelievler'in yoğun ticari yapı stoğu (25dk) — bu bölgelerde hem elektrikli makaslı hem eklemli platform filomuz aktif.",
+                        "Başakşehir Şehir Hastanesi ve Mall of İstanbul çevresindeki konut/AVM projeleri, Küçükçekmece'nin Halkalı OSB ve Kanarya konut bölgesi, Bahçelievler'in yoğun ticari yapı stoğu — bu bölgelerde hem elektrikli makaslı hem eklemli platform filomuz aktif.",
                     ],
                 },
                 {
                     baslik: "Esenyurt, Beylikdüzü, Avcılar, Büyükçekmece — batı koridoru",
                     paragraflar: [
-                        "Esenyurt'un yoğun konut inşaat aktivitesi (35dk), Beylikdüzü Mimaroba'daki yüksek yapı projeleri (45dk, 16-22m eklemli platform), Avcılar İstanbul Üniversitesi ve sahil bandı (40dk), Büyükçekmece OSB ve sahil yapıları (55dk) batı koridorunun ana talep noktaları.",
+                        "Esenyurt'un yoğun konut inşaat aktivitesi, Beylikdüzü Mimaroba'daki yüksek yapı projeleri (16-22m eklemli platform), Avcılar İstanbul Üniversitesi ve sahil bandı, Büyükçekmece OSB ve sahil yapıları batı koridorunun ana talep noktaları.",
                     ],
                 },
                 {
                     baslik: "Fatih, Beyoğlu, Şişli, Sarıyer — tarihi ve merkezi bölge",
                     paragraflar: [
-                        "Fatih'in tarihi yarımada hassas yapı bakımı için sertifikalı kadrolu eklemli platform (30dk), Beyoğlu'nun İstiklal Caddesi ve Karaköy'ünde dar koridor uyumlu kompakt filo (40dk), Şişli-Mecidiyeköy iş merkezlerinde gece bakım pencereleri için elektrikli filo (45dk), Sarıyer-Maslak iş kulelerinde yüksek katlı bakım filosu (55dk) devreye giriyor. Silivri ise batı ucundaki tarımsal ve endüstriyel tesisler için 75 dakikalık ETA ile 4x4 kapasiteli filomuzla hizmet alıyor.",
+                        "Fatih'in tarihi yarımada hassas yapı bakımı için eklemli platform, Beyoğlu'nun İstiklal Caddesi ve Karaköy'ünde dar koridor uyumlu kompakt filo, Şişli-Mecidiyeköy iş merkezlerinde gece bakım pencereleri için elektrikli filo, Sarıyer-Maslak iş kulelerinde yüksek katlı bakım filosu devreye giriyor.",
                     ],
                 },
             ],
             sss: [
-                { soru: "Avrupa Yakası'nda en hızlı teslimat hangi bölgede?", cevap: "Hub'ın bulunduğu İkitelli'de ve çevresindeki Bağcılar, Esenler gibi ilçelerde 20-25 dakika ile en hızlı sevkiyat sağlanıyor." },
-                { soru: "Silivri'ye teslimat mümkün mü?", cevap: "Evet, Silivri'nin tarımsal ve endüstriyel tesisleri için 75 dakikalık ETA ile 4x4 kapasiteli filomuz hizmet veriyor; uç bölge olduğu için bir gün önceden planlama önerilir." },
-                { soru: "Tarihi yarımadada (Fatih, Beyoğlu) hangi ekipman kullanılıyor?", cevap: "Hassas yapı bakımı ve dar sokak koşulları nedeniyle özel sertifikalı kadrolu eklemli platform ve dar koridor uyumlu kompakt makaslı modeller tercih ediliyor." },
+                { soru: "Tarihi yarımadada (Fatih, Beyoğlu) hangi ekipman kullanılıyor?", cevap: "Hassas yapı bakımı ve dar sokak koşulları nedeniyle dar şaseli eklemli platform ve dar koridor uyumlu kompakt makaslı modeller tercih ediliyor." },
                 { soru: "Beylikdüzü'ndeki yüksek yapı projelerinde hangi model önerilir?", cevap: "Mimaroba gibi yüksek yapı stoğu olan bölgelerde 16-22m eklemli platform filomuz genelde en uygun seçenek oluyor." },
             ],
         },
@@ -480,41 +452,35 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             slug: "gebze-kocaeli-vinc-forklift-kiralama",
             kategori: "Bölge",
             baslik: "Gebze ve Kocaeli'de Vinç, Forklift ve Telehandler Kiralama",
-            ozet: "Gebze'deki hub'ımız Doğu Marmara endüstri kuşağının tamamına hizmet veriyor — GOSB, TOSB, Dilovası petrokimya ve Körfez rafineri bölgesi için özel filo bilgisi bu sayfada.",
+            ozet: "Gebze, Dilovası ve Körfez'de vinç, forklift ve platform kiralarken ağır sanayi, petrokimya ve otomotiv sahalarının farklı koşulları bu sayfada.",
             gorsel: "/media/isler/is-10.jpg",
             gorselAlt: "Gebze ve Kocaeli'de Vinç, Forklift ve Telehandler Kiralama — Artı Platform saha çalışması",
             tarih: "2026-07-22",
             okuma: 6,
-            giris: "İstanbul dışına taşan ama endüstriyel talebin yoğun olduğu Doğu Marmara koridorunda — Gebze, Dilovası ve Körfez — ayrı bir hub'ımız bulunuyor. Bu bölgede talep profili İstanbul'un konut/ticari ağırlıklı işlerinden farklı: ağır sanayi, petrokimya ve otomotiv üretim tesisleri öne çıkıyor.",
+            giris: "Gebze, Dilovası ve Körfez, Doğu Marmara'nın endüstriyel talebi en yoğun koridorudur. Talep profili İstanbul'un konut ve ticari ağırlıklı işlerinden farklıdır: ağır sanayi, petrokimya ve otomotiv üretim tesisleri öne çıkar. Bölgeye sevkiyat Bursa şubemizden planlanır, kiralama aylık ve yıllık yapılır.",
             bolumler: [
-                {
-                    baslik: "Gebze GOSB ve TOSB — merkez hub",
-                    paragraflar: [
-                        "Gebze Organize Sanayi Bölgesi (GOSB) ve TOSB (otomotiv yan sanayi kümesi) hub'ımızın merkezinde yer alıyor; bu yakınlık sayesinde 20 dakikalık ETA ile Doğu Marmara endüstri kuşağının en hızlı sevkiyat alan bölgesi. Otomotiv üretim hatlarında telehandler ve ağır forklift talebi yoğun.",
-                    ],
-                },
                 {
                     baslik: "Dilovası — petrokimya ve ATEX gereksinimi",
                     paragraflar: [
-                        "Dilovası OSB'deki petrokimya tesisleri patlama riskine karşı ATEX sertifikalı ekipman gerektirir; bu bölgeye 30 dakikalık ETA ile ATEX sertifikalı özel filomuzla hizmet veriyoruz. Standart dizel ekipman bu tesislerde kullanılamaz — sertifikasyon teklif aşamasında netleştirilir.",
+                        "Standart dizel ekipman bu tesislerde kullanılamaz — sertifikasyon teklif aşamasında netleştirilir.",
                     ],
                 },
                 {
-                    baslik: "Körfez — Tüpraş ve Petkim çevresi",
+                    baslik: "Vinç mi, forklift mi, telehandler mı?",
                     paragraflar: [
-                        "Tüpraş İzmit Rafinerisi, Petkim Yarımca ve Körfez OSB çevresinde 40 dakikalık ETA ile hizmet veriyoruz. Bu bölgedeki işler genelde planlı bakım duruşlarına (turnaround) bağlı olduğu için teslimat takvimi haftalar öncesinden netleştiriliyor.",
+                        "Yük düz zeminde taşınıp rafa veya araca konacaksa forklift yeterlidir. Yükün bir engelin arkasına veya üst kata bırakılması gerekiyorsa telehandler, tek parça ve ağır bir ekipmanın yerine oturtulması gerekiyorsa vinç gündeme gelir. Karar verirken yalnız ağırlığa bakmak yanıltır; yükün ağırlık merkezi ve bırakılacağı mesafe de bilinmelidir.",
+                        "Kapalı üretim alanında egzoz sorunu nedeniyle elektrikli forklift, açık stok sahasında ise dizel makine tercih edilir.",
                     ],
                 },
                 {
-                    baslik: "Neden ayrı bir Doğu Marmara hub'ı?",
+                    baslik: "Tesis girişinde istenen hazırlık",
                     paragraflar: [
-                        "İstanbul'daki hub'lardan (İkitelli, Tuzla) Gebze koridoruna sevkiyat trafik nedeniyle uzayabildiği için, bölgenin kendi içinde ayrı bir hub kurarak ETA'yı 20-40 dakika bandında tuttuk. Bu, özellikle planlı fabrika duruşları gibi zaman kritik operasyonlarda belirleyici bir avantaj.",
+                        "Büyük sanayi tesislerinde makine kapıya geldiğinde periyodik kontrol raporu, operatör belgesi ve araç plakası sorulur. Bu evrakın tesisin iş güvenliği birimine teslimattan önce iletilmesi, planlı duruş içindeki işin gecikmesini önler. Patlayıcı ortam riski olan bölümlerde standart makine kullanılamaz; bu koşul teklif istenirken belirtilmelidir.",
                     ],
                 },
             ],
             sss: [
                 { soru: "Dilovası'ndaki petrokimya tesislerine standart ekipman girebilir mi?", cevap: "Hayır, patlama riski taşıyan alanlarda ATEX sertifikalı ekipman zorunludur; standart dizel/elektrikli modeller bu tesislere giremez." },
-                { soru: "Gebze'ye teslimat süresi ne kadar?", cevap: "GOSB ve TOSB bölgesine 20 dakikalık ETA ile sevkiyat sağlanıyor." },
                 { soru: "Kocaeli'deki fabrika duruşları için ne kadar önceden planlama gerekir?", cevap: "Planlı bakım duruşları (turnaround) genelde haftalar öncesinden planlandığı için teslimat takviminin de aynı sürede netleştirilmesi önerilir." },
                 { soru: "Otomotiv üretim hatlarında hangi ekipman en çok kullanılıyor?", cevap: "TOSB çevresindeki otomotiv yan sanayi tesislerinde telehandler ve ağır forklift talebi en yoğun ekipman sınıflarıdır." },
             ],
@@ -523,7 +489,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             slug: "istanbulda-manlift-platform-ayni-gun-teslimat",
             kategori: "Lojistik",
             baslik: "İstanbul'da Manlift ve Platform Ne Kadar Sürede Teslim Edilir?",
-            ozet: "\"Bugün lazım\" talebi geldiğinde teslimat süresini üç faktör belirler: hangi hub'a yakınsınız, model stokta var mı ve sahaya araç girişi kolay mı? Bu üçünü açıklıyoruz.",
+            ozet: "\"Bugün lazım\" talebi geldiğinde teslimat süresini üç faktör belirler: sevkiyat mesafesi, uygun makinenin boşta olması ve sahaya araç girişinin kolaylığı. Bu üçünü açıklıyoruz.",
             gorsel: "/media/isler/is-7.jpg",
             gorselAlt: "İstanbul'da Manlift ve Platform Ne Kadar Sürede Teslim Edilir? — Artı Platform saha çalışması",
             tarih: "2026-07-20",
@@ -531,15 +497,9 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             giris: "Beklenmedik bir arıza veya ani proje ihtiyacında \"ne kadar sürede gelir\" sorusu fiyattan bile önce sorulur. İstanbul'un genişliği nedeniyle tek bir cevap yok — ama teslimat süresini belirleyen üç net faktör var, bunları önceden bilmek beklentinizi doğru kurmanızı sağlar.",
             bolumler: [
                 {
-                    baslik: "Faktör 1 — Hangi hub'a yakınsınız",
-                    paragraflar: [
-                        "Üç hub'ımız var: İkitelli (Avrupa Yakası), Tuzla (Anadolu Yakası) ve Gebze (Doğu Marmara). Hub'ın bulunduğu ilçe ve yakın çevresi 20-30 dakikada sevk edilirken, uç bölgeler (Silivri, Beykoz, Şile) 75 dakikaya kadar çıkabiliyor. İlçenize özel ETA'yı bölge sayfamızda bulabilirsiniz.",
-                    ],
-                },
-                {
                     baslik: "Faktör 2 — Model stok durumu",
                     paragraflar: [
-                        "Yaygın kullanılan modeller (8-12m elektrikli makaslı, standart forklift) genelde her hub'da stokta bulunur ve talep anında sevk edilebilir. Özel sınıf ekipman (26m eklemli, 16 ton ağır forklift, ATEX sertifikalı model) sınırlı sayıda olduğu için müsaitlik teyidi gerekebilir — bu durumda teslimat 1-2 güne uzayabilir.",
+                        "Özel sınıf ekipman (26m eklemli, 16 ton ağır forklift, ATEX sertifikalı model) sınırlı sayıda olduğu için müsaitlik teyidi gerekebilir — bu durumda teslimat 1-2 güne uzayabilir.",
                     ],
                 },
                 {
@@ -551,12 +511,11 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "Aynı gün teslimat için ne yapmalısınız",
                     paragraflar: [
-                        "Sabah saatlerinde iletilen ve hub çevresindeki bir ilçeye yönelik, stokta bulunan bir model talebi genelde aynı gün karşılanabilir. En hızlı sonuç için telefonla (0532 172 89 43) doğrudan arayıp yükseklik, süre ve adres bilgisini paylaşmanız, form doldurup yanıt beklemekten daha hızlı sonuç verir.",
+                        "En hızlı sonuç için telefonla (0532 172 89 43) doğrudan arayıp yükseklik, süre ve adres bilgisini paylaşmanız, form doldurup yanıt beklemekten daha hızlı sonuç verir.",
                     ],
                 },
             ],
             sss: [
-                { soru: "Aynı gün teslimat garantili mi?", cevap: "Garanti edilmez ama hub çevresindeki bölgelerde stokta bulunan modeller için sabah talep edildiğinde aynı gün teslimat sık uygulanan bir sonuçtur." },
                 { soru: "Gece veya hafta sonu teslimat mümkün mü?", cevap: "Planlı projelerde önceden koordine edilerek mümkündür; acil durumlarda telefonla müsaitlik teyit edilir." },
                 { soru: "Teslimat süresini en çok ne uzatır?", cevap: "Özel sınıf ekipman müsaitlik teyidi ve uç bölgelere (Silivri, Beykoz, Şile) mesafe en sık uzatma nedenleridir." },
                 { soru: "Saha girişinde özel prosedür varsa ne yapmalıyım?", cevap: "İlk görüşmede plaka/sürücü bildirimi gibi bir kuralınız olduğunu belirtmeniz, teslimat gününde beklemeyi önler ve süreci hızlandırır." },
@@ -573,7 +532,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             gorselAlt: "İstanbul Manlift Kiralama — Artı Platform saha çalışması",
             tarih: "2026-05-04",
             okuma: 9,
-            giris: "İstanbul'da \"manlift kiralama\" araması yapan çoğu kişi aslında birbirinden farklı üç ihtiyacı tek kelimeyle ifade ediyor: bazen bir cephe boya işi için makaslı platform, bazen ulaşılması zor bir noktaya erişim için eklemli platform, bazen de bina dışından yüksekliğe çıkmak için teleskopik platform aranıyor. Doğru ekipmanı seçmek fiyatı, teslim süresini ve iş güvenliğini doğrudan etkiler.\nArtı Platform olarak İkitelli, Tuzla ve Gebze'deki üç operasyon merkezimizden İstanbul'un tüm ilçelerine ve Kocaeli'ye sevkiyat yapıyoruz. Bu yazıda manlift tiplerini, seçim kriterlerini ve kiralama sürecini saha deneyimimize dayanarak anlatıyoruz.",
+            giris: "İstanbul'da \"manlift kiralama\" araması yapan çoğu kişi aslında birbirinden farklı üç ihtiyacı tek kelimeyle ifade ediyor: bazen bir cephe boya işi için makaslı platform, bazen ulaşılması zor bir noktaya erişim için eklemli platform, bazen de bina dışından yüksekliğe çıkmak için teleskopik platform aranıyor. Doğru ekipmanı seçmek fiyatı, teslim süresini ve iş güvenliğini doğrudan etkiler. Bu yazıda manlift tiplerini, seçim kriterlerini ve kiralama sürecini saha deneyimimize dayanarak anlatıyoruz.",
             bolumler: [
                 {
                     baslik: "Manlift ne demek, hangi tipler var?",
@@ -589,14 +548,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                         "Saha taleplerimizde en sık karşılaştığımız kullanım alanları şunlardır:",
                         "İşin niteliği değiştikçe önerilen ekipman sınıfı da değişir; bu nedenle telefonda \"kaç metre\" sorusu tek başına yeterli değildir — zemin tipi, engel durumu ve erişim koridoru genişliği birlikte değerlendirilmelidir.",
                         "AVM ve mağaza zincirlerinde tavan/vitrin bakımı ve yenileme. Sanayi tesislerinde çatı, aydınlatma ve HVAC bakımı. Otel ve site yönetimlerinde cephe temizliği. Reklam panosu, tabela ve dijital ekran montajı. Etkinlik ve sahne kurulum organizasyonları.",
-                    ],
-                },
-                {
-                    baslik: "Teslimat ve operasyon merkezleri",
-                    paragraflar: [
-                        "Üç operasyon merkezimiz bölgesel teslim süresini kısaltır:",
-                        "Merkeze yakın ilçelerde aynı gün teslimat mümkün olabilir; kesin teslim süresi mesafe, trafik ve makinenin uygunluğuna göre teklif aşamasında netleşir. Güncel filo durumu ve ilçe bazlı özet bilgi için servis alanları sayfasını inceleyebilirsiniz.",
-                        "İkitelli: Avrupa Yakası'nın batı ve merkez ilçeleri. Tuzla: Anadolu Yakası ve Kocaeli sınırına yakın ilçeler. Gebze: Kocaeli sanayi bölgesi ve OSB'ler.",
                     ],
                 },
                 {
@@ -650,7 +601,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "İstanbul'da teslim ve saha kabul süreci",
                     paragraflar: [
                         "Makaslı platform teslimatında saha girişi, kapı genişliği ve zemin taşıma kapasitesi önceden kontrol edilmelidir. İkitelli, Tuzla ve Gebze merkezlerimizden sevk edilen makineler, teslimde seri numarası ve periyodik kontrol belgesiyle birlikte sahaya ulaştırılır.",
-                        "",
                     ],
                 },
             ],
@@ -692,15 +642,8 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "4. Nakliye mesafesi ve saha koşulu",
                     paragraflar: [
-                        "Operasyon merkezine (İkitelli/Tuzla/Gebze) uzaklık, saha giriş kısıtları, vinç/kamyonla indirme-bindirme ihtiyacı nakliye kalemini etkiler. Bazı yakın bölgelerde nakliye bedeli avantajlı olabilirken, uzak veya erişimi zor sahalarda ek maliyet oluşabilir.",
+                        "Bazı yakın bölgelerde nakliye bedeli avantajlı olabilirken, uzak veya erişimi zor sahalarda ek maliyet oluşabilir.",
                         "İç mekân ve dış mekân ayrımı da fiyatı etkiler: iç mekân işlerinde akülü model, dış sahada dizel model gerekebilir ve bu ekipman değişimi fiyatı doğrudan değiştirir.",
-                    ],
-                },
-                {
-                    baslik: "5. Sigorta, bakım ve ek hizmetler",
-                    paragraflar: [
-                        "Kurumsal kiralamalarda sigorta, periyodik bakım ve arıza durumunda ikame makine garantisi teklif kapsamına dahil edilebilir. Bu kalemlerin teklifte açıkça yazılı olması, iş durması riskine karşı önemlidir.",
-                        "",
                     ],
                 },
             ],
@@ -743,13 +686,11 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Adım 4 — Teslimat ve belge kontrolü",
                     paragraflar: [
                         "Makine sahaya ulaştığında seri numarası, periyodik kontrol belgesi ve (varsa) operatör belgesi teslim tutanağıyla birlikte kontrol edilir. Kullanım süresince arıza durumunda bildirim ve ikame makine koşulları teklifte belirtilen kapsama göre işletilir.",
-                        "",
                     ],
                 },
             ],
             sss: [
                 { soru: "Teklif almak için hangi bilgileri hazırlamalıyım?", cevap: "Proje adresi, erişilecek yükseklik, iç/dış mekân durumu, kullanım süresi ve operatör tercihinizi hazırlamanız yeterlidir." },
-                { soru: "Aynı gün teslimat mümkün mü?", cevap: "Operasyon merkezine yakın bölgelerde ve filo uygunluğuna göre aynı gün teslimat değerlendirilebilir; kesin süre teklif sırasında netleşir." },
                 { soru: "Teslimatta hangi belgeler kontrol edilmeli?", cevap: "Makinenin seri numarası, periyodik kontrol/muayene belgesi ve operatörlü kiralamada operatör belgesi teslim anında doğrulanmalıdır." },
             ],
         },
@@ -780,13 +721,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Mevsimsel ve proje bazlı filo desteği",
                     paragraflar: [
                         "Market zincirleri, e-ticaret depoları ve üretim tesisleri yoğun dönemlerde (kampanya, envanter sayımı, sezon geçişi) ek forklift ihtiyacı duyar. Aylık+ filo kontratları bu dönemlerde hem maliyet hem operasyonel süreklilik avantajı sağlar.",
-                    ],
-                },
-                {
-                    baslik: "OSB ve sanayi bölgelerinde teslim",
-                    paragraflar: [
-                        "Gebze ve Dilovası gibi yoğun sanayi bölgelerinde OSB içi paket sözleşmeler ile hızlı teslim sağlanır; Tuzla ve İkitelli operasyon merkezlerimiz de Anadolu ve Avrupa yakasındaki depo/lojistik bölgelerine kısa sürede sevkiyat yapar.",
-                        "",
                     ],
                 },
             ],
@@ -829,7 +763,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Saha planlaması",
                     paragraflar: [
                         "Eklemli platformun dönme yarıçapı ve kol açılım mesafesi, saha genişliğine göre önceden kontrol edilmelidir. Dar sokak veya sınırlı saha genişliğinde daha kompakt eklemli modeller önerilebilir.",
-                        "",
                     ],
                 },
             ],
@@ -872,7 +805,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Nakliye ve saha hazırlığı",
                     paragraflar: [
                         "Büyük teleskopik modeller ağır ve uzun gövdeli olduğundan nakliye aracı, saha giriş yüksekliği ve zemin taşıma kapasitesi önceden kontrol edilmelidir.",
-                        "",
                     ],
                 },
             ],
@@ -909,7 +841,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Merdivenle taşınabilme özelliği",
                     paragraflar: [
                         "Bazı örümcek platform modelleri katlanabilir yapısı sayesinde dar geçitlerden veya merdivenden manuel olarak sahaya taşınabilir; bu, bina içi avlu veya çatı katı erişimlerinde önemli bir avantajdır.",
-                        "",
                     ],
                 },
             ],
@@ -946,7 +877,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Erişim ve saha giriş kısıtları",
                     paragraflar: [
                         "İç mekân işlerinde kapı genişliği, tavan yüksekliği ve asansör ölçüleri; dış mekân işlerinde ise saha zemini, eğim ve hava koşulları planlamayı etkiler. Her iki durumda da saha ölçüleri teklif öncesi paylaşılmalıdır.",
-                        "",
                     ],
                 },
             ],
@@ -983,7 +913,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Maliyet ve sorumluluk dengesi",
                     paragraflar: [
                         "Operatörlü kiralamada işçilik bedeli kira tutarına eklenir ancak iş güvenliği ve makine kullanım riski büyük ölçüde hizmet sağlayıcı tarafından yönetilir. Operatörsüz kiralamada birim maliyet düşer ancak belge kontrolü ve saha güvenliği kiracının sorumluluğuna geçer.",
-                        "",
                     ],
                 },
             ],
@@ -997,12 +926,12 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             slug: "tuzla-manlift-forklift-kiralama",
             kategori: "Bölge Rehberi",
             baslik: "Tuzla Manlift ve Forklift Kiralama",
-            ozet: "Tuzla, Anadolu Yakası operasyon merkezimizin bulunduğu bölge. Tersane ve sanayi yoğun bu ilçede ekipman ihtiyacı ve teslim süreleri nasıl işler?",
+            ozet: "Tersane ve sanayi yoğun bu ilçede ekipman ihtiyacı ve teslim süreleri nasıl işler?",
             gorsel: "/media/isler/is-11.jpg",
             gorselAlt: "Tuzla Manlift ve Forklift Kiralama — Artı Platform saha çalışması",
             tarih: "2026-06-13",
             okuma: 6,
-            giris: "Tuzla, Artı Platform'un Anadolu Yakası operasyon merkezinin bulunduğu ilçedir. Tersane bölgesi, sanayi siteleri ve lojistik tesislerinin yoğunlaştığı bu bölgede, merkeze yakınlık sayesinde 15-30 dakika gibi kısa sürede teslimat sağlanabilir.",
+            giris: "Tersane bölgesi, sanayi siteleri ve lojistik tesisleri Tuzla'da yan yanadır; bu yüzden aynı ilçede hem akülü kompakt makine hem ağır tonajlı dizel ekipman istenir. Doğru seçim sahanın giriş kuralları, zemini ve yükün ağırlığıyla başlar.",
             bolumler: [
                 {
                     baslik: "Tuzla'da öne çıkan sektörler ve ekipman ihtiyacı",
@@ -1011,35 +940,38 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     ],
                 },
                 {
-                    baslik: "Operasyon merkezi avantajı",
-                    paragraflar: [
-                        "Tuzla'daki operasyon merkezimiz sayesinde ilçe içi teslim süresi 15-30 dakika civarında olabilir; bu, acil arıza veya ek makine ihtiyacında önemli bir avantajdır. Filo hazırlık oranımız bu bölgede yüksek tutulur.",
-                    ],
-                },
-                {
                     baslik: "Tersane sahalarında çalışma izinleri",
                     paragraflar: [
                         "Tersane sahalarında genellikle özel giriş izni ve güvenlik eğitimi şartı bulunur. Operatörlü kiralamalarda bu süreç önceden koordine edilerek sahaya giriş gecikmesi önlenir.",
-                        "",
+                    ],
+                },
+                {
+                    baslik: "Tersane sahasında makine seçerken",
+                    paragraflar: [
+                        "Tersanede sepetin ulaşacağı yüzey çoğu zaman düz değildir; gövde eğimi nedeniyle bomu yatayda uzanabilen eklemli veya teleskopik platform gerekir. Kızak ve havuz çevresinde zeminin taşıma gücü ayrıca sorulmalıdır. Kaynak ve boya işinde sepetin ve kumanda panosunun korunması için örtü kullanılması makinenin hasarsız dönmesini sağlar.",
+                    ],
+                },
+                {
+                    baslik: "OSB içinde forklift ihtiyacı",
+                    paragraflar: [
+                        "Tuzla'daki üretim tesislerinde palet taşıma işi 1,5 ile 3 ton arasındaki forkliftlerle görülür. Rulo sac, kalıp veya blok malzeme taşınacaksa yükün ağırlığıyla birlikte çatalın dik yüzünden yükün ağırlık merkezine olan mesafe de verilmelidir; aynı forklift uzun yükte daha az taşır.",
                     ],
                 },
             ],
             sss: [
-                { soru: "Tuzla'da aynı gün teslimat mümkün mü?", cevap: "Operasyon merkezimizin bulunduğu ilçe olduğundan filo uygunluğuna bağlı olarak aynı gün, hatta saatler içinde teslimat değerlendirilebilir." },
                 { soru: "Tersane sahasına giriş için özel belge gerekir mi?", cevap: "Çoğu tersane sahası özel güvenlik eğitimi ve giriş izni talep eder; bu süreç teslimat öncesi birlikte planlanmalıdır." },
-                { soru: "Tuzla dışındaki Anadolu Yakası ilçelerine de hizmet veriyor musunuz?", cevap: "Evet, Tuzla operasyon merkezimizden Kadıköy, Maltepe, Kartal, Pendik ve çevresindeki ilçelere sevkiyat yapılmaktadır." },
             ],
         },
         {
             slug: "gebze-osb-manlift-kiralama",
             kategori: "Bölge Rehberi",
             baslik: "Gebze OSB Manlift Kiralama",
-            ozet: "Gebze, Kocaeli'nin en yoğun organize sanayi bölgesi. Operasyon merkezimizin burada olması OSB içi firmalar için hızlı teslim anlamına geliyor.",
+            ozet: "Gebze, Kocaeli'nin en yoğun organize sanayi bölgesi. OSB içi işlerde makine seçimi, saha girişi ve kiralama süresi nasıl planlanır?",
             gorsel: "/media/isler/is-12.jpg",
             gorselAlt: "Gebze OSB Manlift Kiralama — Artı Platform saha çalışması",
             tarih: "2026-06-17",
             okuma: 6,
-            giris: "Gebze, Güzeller ve Plastikçiler OSB gibi büyük organize sanayi bölgelerine ev sahipliği yapar. Artı Platform'un üçüncü operasyon merkezi de bu bölgede konumlanmıştır; bu sayede OSB içi firmalara hızlı teslim ve paket sözleşme imkânı sunulur.",
+            giris: "Gebze, Güzeller ve Plastikçiler OSB gibi büyük organize sanayi bölgelerine ev sahipliği yapar.",
             bolumler: [
                 {
                     baslik: "OSB içi sanayi tesislerinde ekipman ihtiyacı",
@@ -1054,17 +986,21 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     ],
                 },
                 {
-                    baslik: "Gebze operasyon merkezi avantajı",
+                    baslik: "Duruş takvimine göre planlama",
                     paragraflar: [
-                        "Operasyon merkezimizin Gebze'de olması sayesinde OSB içi teslim süresi 15-30 dakikaya kadar inebilir. Kocaeli merkez (İzmit), Darıca ve Dilovası gibi çevre ilçelere de bu merkezden hızlı sevkiyat sağlanır.",
-                        "",
+                        "Gebze'deki üretim tesislerinde hat üstü bakım, hattın durduğu saatlere sığdırılır. Bu nedenle makinenin yalnız gelmesi değil, duruş başladığında kurulu ve kontrol edilmiş olması gerekir. Duruş tarihini, çalışılacak noktaların listesini ve aynı anda kaç ekibin çalışacağını baştan bildirmeniz makine sayısını doğru belirler.",
+                    ],
+                },
+                {
+                    baslik: "Aylık mı, yıllık mı?",
+                    paragraflar: [
+                        "Kocaeli'de kiralama aylık ve yıllık yapılır. Tek bir bakım dönemi için aylık kiralama yeterlidir. Yıl boyunca aralıklarla süren aydınlatma, çatı ve tesisat işleri olan tesislerde ise makinenin sahada kalması, her iş için ayrı nakliye ödemekten daha hesaplı olabilir; iki seçeneğin teklifi yan yana istenmelidir.",
                     ],
                 },
             ],
             sss: [
                 { soru: "Gebze OSB'ye hangi ekipmanlar temin ediliyor?", cevap: "Yükseltici platformlar (makaslı, eklemli, teleskopik), forklift filoları ve mobil vinç hizmetleri OSB içi sanayi tesislerine sağlanmaktadır." },
                 { soru: "Petrokimya tesislerinde özel sertifika gerekiyor mu?", cevap: "Evet, bu tip sahalarda ATEX sertifikalı ekipman ve LOTO/PtW protokolüne uygun operatör süreci değerlendirilir." },
-                { soru: "OSB dışı Kocaeli ilçelerine hizmet veriyor musunuz?", cevap: "Evet, Gebze operasyon merkezimizden Darıca, Dilovası ve Kocaeli (İzmit) merkez gibi çevre ilçelere sevkiyat yapılmaktadır." },
             ],
         },
     ],
@@ -1078,7 +1014,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             gorselAlt: "İstanbul Manlift Kiralama — Artı Platform saha çalışması",
             tarih: "2026-05-04",
             okuma: 9,
-            giris: "İstanbul'da \"manlift kiralama\" araması yaptıysan muhtemelen elinde somut bir iş var: tavan bakımı, cephe temizliği, tabela montajı ya da depo rafında yüksek erişim. Bu sayfada İstanbul'daki manlift kiralama sürecini — tip seçiminden şubeden teslimata kadar — kendi filomuzun verisiyle anlatıyoruz. Kopyala-yapıştır bir rehber değil; Tuzla, İkitelli ve Gebze şubelerimizden günlük yürüttüğümüz operasyonun özeti.",
+            giris: "İstanbul'da \"manlift kiralama\" araması yaptıysan muhtemelen elinde somut bir iş var: tavan bakımı, cephe temizliği, tabela montajı ya da depo rafında yüksek erişim. Bu sayfada İstanbul'daki manlift kiralama sürecini — tip seçiminden teslimata kadar — adım adım anlatıyoruz.",
             bolumler: [
                 {
                     baslik: "Manlift Ne İşe Yarar, İstanbul'da Kimler Kiralıyor?",
@@ -1090,12 +1026,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Hangi Manlift Tipini Seçmelisin?",
                     paragraflar: [
                         "Filomuzda dört ana sınıf var: akülü makaslı (iç mekan, sessiz, asansörden geçen dar gövde), eklemli platform (engelli aşma kabiliyeti, çatı çıkıntısı ve boru hattı gibi zor erişimler), teleskopik platform (açık sahada uzun mesafe yatay+dikey erişim) ve örümcek (spider) platform — dar kapı ve merdivenlerden geçip iç mekanda katlanarak açılan model. İç mekan mağaza/AVM işi akülü makaslıya, dış cephe ve şantiye işi genelde eklemli veya teleskopiğe yönlendiriliyor.",
-                    ],
-                },
-                {
-                    baslik: "İstanbul'da Teslimat Nasıl İşliyor?",
-                    paragraflar: [
-                        "Üç şubemiz var: İkitelli (Avrupa Yakası), Tuzla (Anadolu Yakası, Tuzla OSB) ve Gebze (Kocaeli hattı). Talebini ilettiğinde en yakın şubeden sevkiyat planlanıyor; şube-ilçe mesafesine göre teslimat süresi güncel stok ve trafik durumuna bağlı olarak yazılı teklifte netleşiyor. Şubeye yakın ilçelerde (10 km içi) nakliye genelde ücretsiz, uzak ilçelerde güncel teklif üzerinden belirleniyor.",
                     ],
                 },
                 {
@@ -1192,7 +1122,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "5. Teslimat Mesafesi ve Nakliye",
                     paragraflar: [
-                        "Şubeye (Tuzla, İkitelli, Gebze) yakın ilçelerde nakliye genelde ücretsiz ya da minimal; uzak ilçelerde nakliye ayrı bir kalem olarak teklife ekleniyor. Şehir dışı ya da özel ekipman gerektiren büyük makineler için ayrıca mobilizasyon bedeli oluşabiliyor.",
+                        "Şehir dışı ya da özel ekipman gerektiren büyük makineler için ayrıca mobilizasyon bedeli oluşabiliyor.",
                     ],
                 },
             ],
@@ -1422,12 +1352,12 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             slug: "anadolu-yakasi-manlift-kiralama-kadikoy-uskudar-maltepe",
             kategori: "Bölgesel Rehber",
             baslik: "Anadolu Yakası Manlift Kiralama: Kadıköy, Üsküdar, Maltepe Karşılaştırması",
-            ozet: "Tuzla şubemize yakınlığa göre Anadolu Yakası ilçelerinde manlift teslimat süresi ve tipik müşteri profili değişiyor. Üç ilçeyi karşılaştırdık.",
+            ozet: "Kadıköy, Üsküdar ve Maltepe'de manlift ihtiyacı ve tipik müşteri profili birbirinden farklı. Üç ilçeyi karşılaştırdık.",
             gorsel: "/media/isler/is-1.jpg",
             gorselAlt: "Anadolu Yakası Manlift Kiralama: Kadıköy, Üsküdar, Maltepe Karşılaştırması — Artı Platform saha çalışması",
             tarih: "2026-06-29",
             okuma: 7,
-            giris: "Anadolu Yakası tek tip bir bölge değil — Kadıköy'ün ticari yoğunluğu, Üsküdar'ın tarihi dokusu ve Maltepe'nin yeni yapılaşması farklı makine ve teslimat ihtiyaçları doğuruyor. Tuzla şubemizin verisiyle üç ilçeyi karşılaştırdık.",
+            giris: "Anadolu Yakası tek tip bir bölge değil — Kadıköy'ün ticari yoğunluğu, Üsküdar'ın tarihi dokusu ve Maltepe'nin yeni yapılaşması farklı makine ve teslimat ihtiyaçları doğuruyor.",
             bolumler: [
                 {
                     baslik: "Kadıköy: Ticari Yoğunluk, Sık Mağaza Yenileme",
@@ -1444,20 +1374,13 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "Maltepe: Sahil Şeridi ve Yeni Yapılaşma",
                     paragraflar: [
-                        "Maltepe'nin sahil şeridindeki yeni konut ve ticari yapılaşma, orta-yüksek katlı bina cephe bakımı için eklemli ve teleskopik platform talebini artırıyor. Tuzla şubemize nispeten yakın olması teslimat sürecini de hızlandırıyor.",
-                    ],
-                },
-                {
-                    baslik: "Tuzla Şubesinden Anadolu Yakası'na Teslimat",
-                    paragraflar: [
-                        "Tuzla şubemiz Anadolu Yakası'nın büyük kısmına merkezi bir konumda. Kadıköy, Üsküdar, Maltepe, Kartal, Pendik gibi ilçelere teslimat süresi güncel stok, trafik ve saha koşullarına göre yazılı teklifte netleşiyor; şubeye yakın ilçelerde süreç genelde daha hızlı işliyor.",
+                        "Maltepe'nin sahil şeridindeki yeni konut ve ticari yapılaşma, orta-yüksek katlı bina cephe bakımı için eklemli ve teleskopik platform talebini artırıyor.",
                     ],
                 },
             ],
             sss: [
                 { soru: "Kadıköy'e aynı gün teslimat mümkün mü?", cevap: "Güncel stok ve trafik durumuna bağlı; kesin tarih yazılı teklifte belirtilir." },
                 { soru: "Üsküdar'daki dar sokaklara hangi makine giriyor?", cevap: "Kompakt örümcek platform ve dar gövdeli eklemli modeller genelde tercih ediliyor; saha fotoğrafı paylaşman öneri sürecini netleştirir." },
-                { soru: "Maltepe'de nakliye ücretli mi?", cevap: "Tuzla şubesine mesafeye göre değişir; ücretsiz veya güncel teklif üzerinden belirlenir." },
             ],
         },
         {
@@ -1471,12 +1394,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             okuma: 7,
             giris: "Tuzla Organize Sanayi Bölgesi ve Gebze hattı, İstanbul'un en yoğun forklift talebinin geldiği bölgelerden — çünkü şubelerimiz tam bu hattın içinde konumlu. Bölgedeki tipik kapasite tercihleri ve kontrat yapısını anlatıyoruz.",
             bolumler: [
-                {
-                    baslik: "Tuzla OSB: Şubeye Komşu Avantajı",
-                    paragraflar: [
-                        "Tuzla şubemiz doğrudan Tuzla Organize Sanayi Bölgesi içinde konumlu. Bu, bölgedeki fabrika ve atölyelere teslimat süresini kısaltıyor ve nakliye maliyetini düşürüyor. Metal işleme, gemi yan sanayi ve lojistik firmaları burada en çok 1.5-3 ton aralığında akülü ve dizel forklift kiralıyor.",
-                    ],
-                },
                 {
                     baslik: "Gebze Hattı: Kocaeli Sanayi Koridoru",
                     paragraflar: [
@@ -1701,7 +1618,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "Artı Platform Avantajları",
                     paragraflar: [
-                        "Tuzla, İkitelli ve Gebze bölgelerindeki geniş filomuzla, nakliye maliyetlerini minimize ediyoruz. Arıza durumunda 4 saat içinde ikame makine garantisi veriyoruz. Böylece operasyonunuz asla durmaz.",
+                        "Tuzla, İkitelli ve Gebze bölgelerindeki geniş filomuzla, nakliye maliyetlerini minimize ediyoruz. Böylece operasyonunuz asla durmaz.",
                     ],
                 },
             ],
@@ -1770,8 +1687,8 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "Maliyetinizi DÜŞÜREN 3 Altın Kural",
                     paragraflar: [
-                        "Keşif: Makine kiralamadan önce mutlaka uzman görüşü alın. Gereğinden büyük makine kiralayarak yakıt ve kira bedelinden zarar etmeyin. Lojistik Planlama: Şantiyenize en yakın şubeden makine kiralamak, nakliye maliyetlerini %40'a kadar düşürebilir. Artı Platform'un 3 farklı lokasyondaki gücü burada devreye girer. Bakım Geçmişi: Arıza yapan bir makine, duran bir şantiye demektir. Sadece fiyata değil, kiralama firmasının teknik servis hızına ve makine yaşına bakın.",
-                        "Operasyonel İpucu: Artı Platform olarak Marmara Bölgesi genelinde 2 saat içinde teknik servis müdahale garantisi veriyoruz. Biz makine kiralarken sadece metal değil, \"zaman\" ve \"kesintisiz iş akışı\" kiralıyoruz.",
+                        "Keşif: Makine kiralamadan önce mutlaka uzman görüşü alın. Gereğinden büyük makine kiralayarak yakıt ve kira bedelinden zarar etmeyin. Bakım Geçmişi: Arıza yapan bir makine, duran bir şantiye demektir. Sadece fiyata değil, kiralama firmasının teknik servis hızına ve makine yaşına bakın.",
+                        "Biz makine kiralarken sadece metal değil, \"zaman\" ve \"kesintisiz iş akışı\" kiralıyoruz.",
                     ],
                 },
             ],
@@ -1791,21 +1708,20 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "İstanbul'da Manlift Kiralama Fiyatını Belirleyen Unsurlar",
                     paragraflar: [
                         "Bir manlift teklifi hazırlanırken şu değişkenler birlikte değerlendirilir:",
-                        "Çalışma Yüksekliği: 10 metrelik bir akülü makaslı platform ile 22 metrelik bir eklemli platformun günlük bedeli arasında ciddi fark vardır. Bölge ve Nakliye Mesafesi: Tuzla, İkitelli veya Gebze şubesine yakın şantiyelerde nakliye maliyeti düşer; şehrin diğer ucundaki projelerde bu kalem fiyata eklenir. Kiralama Süresi: Günlük kiralamalarda birim maliyet en yüksektir; haftalık ve aylık sözleşmelerde oransal indirim uygulanır. Enerji Tipi: Akülü makineler iç mekân işlerinde, dizel makineler açık şantiye ve engebeli zeminlerde tercih edilir; bu tercih de fiyatı etkiler.",
+                        "Çalışma Yüksekliği: 10 metrelik bir akülü makaslı platform ile 22 metrelik bir eklemli platformun günlük bedeli arasında ciddi fark vardır. Kiralama Süresi: Günlük kiralamalarda birim maliyet en yüksektir; haftalık ve aylık sözleşmelerde oransal indirim uygulanır. Enerji Tipi: Akülü makineler iç mekân işlerinde, dizel makineler açık şantiye ve engebeli zeminlerde tercih edilir; bu tercih de fiyatı etkiler.",
                     ],
                 },
                 {
                     baslik: "Avrupa Yakası ve Anadolu Yakası Arasındaki Fark",
                     paragraflar: [
                         "İkitelli, Esenyurt, Başakşehir ve Hadımköy hattında yoğunlaşan Avrupa yakası projeleri ile Tuzla, Gebze, Pendik ve Kartal hattındaki Anadolu yakası projeleri arasında nakliye süresi ve trafik yoğunluğu farklıdır. Şubeye yakın bölgede talep edilen manlift, aynı gün içinde teslim edilebilirken; uzak bölgelerde teslim planı bir gün önceden netleştirilmelidir.",
-                        "Projenizin başlangıç tarihini netleştirip erken rezervasyon yaparak fiyat avantajı sağlayabilirsiniz. Şantiyenize en yakın şubeden makine talep ederek nakliye bedelini düşürebilirsiniz. Manlift ile birlikte forklift veya vinç ihtiyacınız da varsa, tek teklifte paket fiyat isteyin.",
+                        "Projenizin başlangıç tarihini netleştirip erken rezervasyon yaparak fiyat avantajı sağlayabilirsiniz. Manlift ile birlikte forklift veya vinç ihtiyacınız da varsa, tek teklifte paket fiyat isteyin.",
                     ],
                 },
                 {
                     baslik: "Gerçekçi Bir Teklif Nasıl Okunur?",
                     paragraflar: [
                         "İstanbul manlift kiralama fiyatı isterken teklifte şu kalemlerin ayrı ayrı yazılı olduğundan emin olun: makine günlük/haftalık/aylık bedeli, nakliye (gidiş-dönüş), operatör bedeli (talep edilirse), sigorta kapsamı ve olası gecikme/fazla mesai koşulları. Sadece \"günlük X TL\" ifadesiyle verilen sözlü tekliflerde nakliye ve ek hizmetler sonradan fatura sürprizi yaratabilir.",
-                        "Artı Platform olarak İstanbul genelindeki 3 şubemizle (İkitelli, Tuzla, Gebze) bölgenize en yakın noktadan sevkiyat yapıyor, teklifte tüm maliyet kalemlerini yazılı olarak sunuyoruz.",
                     ],
                 },
             ],
@@ -1852,7 +1768,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "5. Adım: Kullanım ve İade",
                     paragraflar: [
                         "Kullanım süresince olağan dışı ses, sızıntı veya arıza durumunda makineyi güvenli konuma alıp kiralama firmasının teknik hattını arayın. İade sırasında da teslim alımdaki aynı kontrol listesi tekrar uygulanır.",
-                        "Artı Platform olarak İstanbul genelinde talep aldığımız manlift kiralama süreçlerinde, saha bilgisi netleştiği andan itibaren 15 dakika içinde teklif, uygun şubeden aynı gün sevkiyat imkanı sunuyoruz.",
                     ],
                 },
             ],
@@ -1871,7 +1786,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "Fiyatı Etkileyen Kriterler",
                     paragraflar: [
-                        "Çalışma Yüksekliği: 8m'den 22m'ye kadar farklı sınıflar bulunur; yükseklik arttıkça günlük bedel artar. Kiralama Süresi: Günlük kiralamada birim maliyet en yüksektir, aylık/proje bazlı kiralamada avantajlıdır. Bölge: İstanbul içinde şubeye (İkitelli, Tuzla, Gebze) yakınlık nakliye maliyetini doğrudan etkiler. Operatör İhtiyacı: Operatörlü talep edilmesi durumunda ayrı bir bedel eklenir.",
+                        "Çalışma Yüksekliği: 8m'den 22m'ye kadar farklı sınıflar bulunur; yükseklik arttıkça günlük bedel artar. Kiralama Süresi: Günlük kiralamada birim maliyet en yüksektir, aylık/proje bazlı kiralamada avantajlıdır. Operatör İhtiyacı: Operatörlü talep edilmesi durumunda ayrı bir bedel eklenir.",
                         "Seçim İpucu: AVM ve hastane gibi hassas zeminli iç mekânlarda mutlaka akülü ve iz bırakmayan lastikli model talep edin. Açık şantiye ve toprak zeminde ise 4x4 dizel makaslı platform tercih edilmelidir.",
                     ],
                 },
@@ -1879,6 +1794,18 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Neden Artı Platform?",
                     paragraflar: [
                         "Filomuzdaki makaslı platformlar 8m ile 22m arasında farklı çalışma yüksekliklerinde, hem akülü hem dizel seçenekleriyle mevcuttur. İstanbul genelindeki şubelerimizden bölgenize en yakın olanından sevkiyat yaparak nakliye süresini kısaltıyoruz. Gerçek model, stok ve fiyat bilgisini yazılı teklifte doğrulayın.",
+                    ],
+                },
+                {
+                    baslik: "Akülü mü, dizel mi?",
+                    paragraflar: [
+                        "AVM, depo ve mağaza gibi kapalı alanlarda akülü makaslı platform kullanılır; egzoz çıkarmaz ve iz bırakmayan lastikle zemini korur. Açık şantiyede, bozuk veya eğimli zeminde ise dört çeker dizel makaslı gerekir. Akülü makine için sahada şarj yapılabilecek bir priz bulunması ve gece şarjına izin verilmesi önceden sorulmalıdır.",
+                    ],
+                },
+                {
+                    baslik: "Ölçü almadan sipariş vermeyin",
+                    paragraflar: [
+                        "Tavan yüksekliğinden çok, çalışılacak noktanın yüksekliği önemlidir: katalogdaki çalışma yüksekliği, sepet tabanına yaklaşık iki metre eklenerek yazılır. Kapı genişliği, yük asansörü kapasitesi ve zemin döşemesinin taşıma sınırı da ölçülmelidir. İstanbul'da birçok iç mekân işinde makineyi belirleyen, yükseklik değil kapıdan geçiş ölçüsüdür.",
                     ],
                 },
             ],
@@ -1909,14 +1836,12 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     baslik: "Kapasite Seçiminde Dikkat Edilecekler",
                     paragraflar: [
                         "Yük Ağırlığı ve Yük Merkezi: Sadece maksimum kaldırma kapasitesine değil, yükün ağırlık merkezine göre kapasite tablosuna bakılmalıdır. Kaldırma Yüksekliği: Raf sistemlerinizin yüksekliğine uygun asansör seçilmelidir. Koridor Genişliği: Dar koridorlu depolarda standart forklift yerine dar koridor forkliftleri gerekebilir.",
-                        "Lojistik İpucu: Şantiyenize veya deponuza en yakın şubeden forklift kiralamak, İstanbul trafiğinde nakliye süresini ve maliyetini önemli ölçüde düşürür. Artı Platform'un İkitelli, Tuzla ve Gebze şubeleri sayesinde bölgenize en yakın noktadan aynı gün sevkiyat mümkündür.",
                     ],
                 },
                 {
                     baslik: "Operatörlü mü, Operatörsüz mü?",
                     paragraflar: [
                         "Kendi sertifikalı operatörünüz yoksa \"wet lease\" (operatörlü) seçeneğini tercih edebilirsiniz. Operatörlerimiz MYK belgelidir ve İSG eğitimleri güncel tutulur.",
-                        "Arıza durumunda 4 saat içinde ikame makine garantisi sunarak İstanbul genelindeki depo ve üretim operasyonlarınızın kesintisiz devam etmesini sağlıyoruz.",
                     ],
                 },
             ],
@@ -1932,7 +1857,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             gorselAlt: "İstanbul Manlift Kiralama — Artı Platform saha çalışması",
             tarih: "2026-08-06",
             okuma: 7,
-            giris: "İstanbul'da manlift kiralama arayan bir ekip için asıl soru genellikle \"hangi firma\" değil, \"hangi makine, hangi sürede ve hangi bölgeye\" ulaşıyor sorusudur. Artı Platform olarak İkitelli, Tuzla ve Gebze'de konumlandırdığımız üç ayrı hub üzerinden İstanbul'un 37 ilçesine ve Doğu Marmara koridoruna eklemli, makaslı ve teleskopik manlift filosu sağlıyoruz. Bu sayfada manlift teriminin kapsadığı makine ailelerini, seçim sırasında bakılması gereken teknik başlıkları ve bölgemize özgü teslimat modelini kendi verilerimizle anlatıyoruz.",
+            giris: "İstanbul'da manlift kiralama arayan bir ekip için asıl soru genellikle \"hangi firma\" değil, \"hangi makine, hangi sürede ve hangi bölgeye\" ulaşıyor sorusudur. Bu sayfada manlift teriminin kapsadığı makine ailelerini, seçim sırasında bakılması gereken teknik başlıkları ve teslimat planını anlatıyoruz.",
             bolumler: [
                 {
                     baslik: "\"Manlift\" hangi ekipmanları kapsar?",
@@ -1948,12 +1873,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     ],
                 },
                 {
-                    baslik: "İstanbul'a özgü teslimat modelimiz",
-                    paragraflar: [
-                        "Filomuzu tek bir merkezden değil, üç bölge hub'ından yönetiyoruz: Avrupa Yakası için İkitelli, Anadolu Yakası için Tuzla, Doğu Marmara için Gebze. Bu yapı sayesinde bölgeye göre değişen ortalama sevkiyat süresi sunuyoruz — talep bölgeye en yakın hub'dan karşılanır ve nakliye planı adres bazında yazılı olarak teyit edilir.",
-                    ],
-                },
-                {
                     baslik: "Teklif süreci nasıl işler?",
                     paragraflar: [
                         "Adres, çalışma tarihi, hedef yükseklik, iç/dış mekân bilgisi ve zemin durumu paylaşıldığında saha mühendisimiz uygun model önerisini ve fiyat aralığını aynı gün içinde iletir. Operatörlü veya operatörsüz kullanım, sözleşme süresine göre ayrıca netleştirilir.",
@@ -1962,7 +1881,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 },
             ],
             sss: [
-                { soru: "İstanbul'un her ilçesine manlift gönderiyor musunuz?", cevap: "Evet. Avrupa Yakası, Anadolu Yakası ve Doğu Marmara koridorunu üç ayrı hub üzerinden kapsıyoruz; her bölgenin ortalama sevkiyat süresi ilçe sayfalarımızda ayrı ayrı belirtilir." },
                 { soru: "Manlift ile platform aynı şey mi?", cevap: "Sahada iki terim de aynı ekipman ailesini tanımlamak için kullanılır. Artı Platform filosunda makaslı, eklemli ve teleskopik modeller bu ailenin alt tipleridir." },
                 { soru: "Operatör talep etmem gerekiyor mu?", cevap: "Hayır, zorunlu değildir; ancak kullanacak personelin ilgili ekipman için güncel yetkinliği yoksa operatörlü kiralama önerilir. Karar saha koşuluna göre birlikte netleştirilir." },
             ],
@@ -1999,7 +1917,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "İstanbul'da teslimat",
                     paragraflar: [
-                        "Makaslı platform talepleri, bölgenize en yakın hub'dan (İkitelli, Tuzla veya Gebze) planlanır. Saha bilgisi ve fotoğraf paylaşıldığında uygun model ve teslimat takvimi aynı gün içinde netleştirilir.",
+                        "Saha bilgisi ve fotoğraf paylaşıldığında uygun model ve teslimat takvimi aynı gün içinde netleştirilir.",
                         "Doğru modeli birlikte belirlemek için 0532 172 89 43 numaralı hattımızı arayabilir veya saha bilgilerinizi talep formumuzdan iletebilirsiniz.",
                     ],
                 },
@@ -2042,7 +1960,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "İstanbul genelinde tedarik",
                     paragraflar: [
-                        "Eklemli platform filomuz İkitelli, Tuzla ve Gebze hub'larından İstanbul'un tamamına ve Doğu Marmara koridoruna sevk edilir. Cephe yenileme, tabela montajı, bakım ve peyzaj işleri için sık talep edilen bir ekipmandır.",
+                        "Cephe yenileme, tabela montajı, bakım ve peyzaj işleri için sık talep edilen bir ekipmandır.",
                         "Saha bilgilerinizi paylaşarak model önerisi almak için 0532 172 89 43 numaralı hattımızı arayabilirsiniz.",
                     ],
                 },
@@ -2085,7 +2003,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "İstanbul'daki lojistik koridorları için tedarik",
                     paragraflar: [
-                        "Mahmutbey ve Halkalı lojistik depo bölgesi, Tuzla ve Gebze OSB kuşağı, forklift talebimizin yoğunlaştığı bölgelerdir. Bu bölgelere en yakın hub üzerinden aynı gün sevkiyat planlanır.",
+                        "Mahmutbey ve Halkalı lojistik depo bölgesi, Tuzla ve Gebze OSB kuşağı, forklift talebimizin yoğunlaştığı bölgelerdir.",
                         "Kapasite ve saha bilgilerinizi paylaşarak model önerisi almak için 0532 172 89 43 numaralı hattımızı arayabilirsiniz.",
                     ],
                 },
@@ -2128,7 +2046,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "İstanbul'da tedarik",
                     paragraflar: [
-                        "Telehandler talepleri özellikle İkitelli ve Gebze OSB kuşağındaki inşaat ve üretim projelerinde yoğunlaşır; bölgenize en yakın hub üzerinden planlı sevkiyat yapılır.",
                         "Kapasite ve ataşman ihtiyacınızı 0532 172 89 43 numaralı hattımıza ileterek teklif alabilirsiniz.",
                     ],
                 },
@@ -2171,7 +2088,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "Operatör, nakliye ve ek hizmetler",
                     paragraflar: [
-                        "Operatörlü kiralamada personel maliyeti ayrı bir kalemdir. Nakliye, sahanın hub'a olan uzaklığına göre değişir — bu nedenle İkitelli, Tuzla ve Gebze hub'larından yönetilen bölgesel yapımız nakliye planlamasını doğrudan etkiler. Sigorta, periyodik bakım ve olası ek ataşmanlar da teklife dahil edilen diğer kalemlerdir.",
+                        "Operatörlü kiralamada personel maliyeti ayrı bir kalemdir. Sigorta, periyodik bakım ve olası ek ataşmanlar da teklife dahil edilen diğer kalemlerdir.",
                     ],
                 },
                 {
@@ -2185,7 +2102,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             sss: [
                 { soru: "En ucuz manlift hangi modeldir?", cevap: "Tek bir \"en ucuz\" model yoktur; maliyet ihtiyaca göre değişir. Gereğinden büyük bir makine kiralamak da gereğinden küçük bir makineyle işi tamamlayamamak da maliyeti artırır." },
                 { soru: "Uzun dönem kiralama her zaman daha mı avantajlıdır?", cevap: "Genellikle günlük ortalama maliyeti düşürür, ancak gerçek kullanım sıklığı düşükse proje bazlı kiralama daha uygun olabilir. Karar kullanım takvimine göre verilmelidir." },
-                { soru: "Nakliye ücreti fiyata dahil mi?", cevap: "Nakliye, sahanın en yakın hub'a uzaklığına göre ayrı bir kalem olarak teklife yansıtılır ve yazılı olarak belirtilir." },
             ],
         },
         {
@@ -2220,7 +2136,7 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                 {
                     baslik: "4. Teslimat ve kullanım",
                     paragraflar: [
-                        "Makine, bölgenize en yakın hub'dan (İkitelli, Tuzla veya Gebze) planlanan tarihte sevk edilir. Teslimat sırasında makine kontrolü ve kullanım bilgilendirmesi birlikte yapılır. Kullanım süresince periyodik kontrol ve arıza bildirim hattı açık tutulur.",
+                        "Teslimat sırasında makine kontrolü ve kullanım bilgilendirmesi birlikte yapılır. Kullanım süresince periyodik kontrol ve arıza bildirim hattı açık tutulur.",
                     ],
                 },
                 {
@@ -2233,7 +2149,6 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             ],
             sss: [
                 { soru: "Teklif almak için hangi bilgileri hazırlamalıyım?", cevap: "Açık adres, çalışma tarihleri, hedef yükseklik, iç/dış mekân bilgisi, zemin türü ve mümkünse saha fotoğrafları teklif sürecini hızlandırır." },
-                { soru: "Aynı gün teslimat mümkün mü?", cevap: "Bölgeye ve makine uygunluğuna göre değişir; İkitelli, Tuzla ve Gebze hub'larına yakın bölgelerde aynı gün sevkiyat sıkça mümkün olur." },
                 { soru: "Kiralama süresini uzatabilir miyim?", cevap: "Evet, süre dolmadan önce bildirilmesi kaydıyla uzatma genellikle mümkündür; makine uygunluğuna göre teyit edilir." },
             ],
         },
@@ -2290,31 +2205,13 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             slug: "istanbulda-ayni-gun-manlift-teslimati",
             kategori: "Lojistik",
             baslik: "İstanbul'da Aynı Gün Manlift Teslimatı Nasıl Sağlanır?",
-            ozet: "Tek merkezli değil, üç bölgeli hub yapısının İstanbul'daki teslimat süresine etkisini kendi verilerimizle anlatıyoruz.",
+            ozet: "İstanbul'da aynı gün manlift teslimatı hangi koşullarda mümkün olur, neden çoğu zaman önceden plan gerekir? Belirleyici etkenleri anlatıyoruz.",
             gorsel: "/media/isler/is-9.jpg",
             gorselAlt: "İstanbul'da Aynı Gün Manlift Teslimatı Nasıl Sağlanır? — Artı Platform saha çalışması",
             tarih: "2026-08-06",
             okuma: 5,
-            giris: "Aynı gün teslimat, İstanbul gibi büyük ve trafiği yoğun bir şehirde tek bir depo veya şantiyeden değil, bölgesel bir hub yapısından geçer. Artı Platform olarak filomuzu tek merkezde değil, İkitelli, Tuzla ve Gebze'de üç ayrı hub'da konumlandırıyoruz. Bu yazıda bu yapının teslimat süresine nasıl yansıdığını anlatıyoruz.",
+            giris: "Aynı gün teslimat, İstanbul gibi büyük ve trafiği yoğun bir şehirde her talep için verilebilecek bir söz değildir. İstanbul'a makineler Bursa şubemizden sevk edilir; bu yüzden teslim tarihi makine müsaitliği, yol ve saha giriş saatleri doğrulandıktan sonra yazılı teklifte belirtilir. Bu yazıda süreyi belirleyen etkenleri anlatıyoruz.",
             bolumler: [
-                {
-                    baslik: "Neden tek merkez değil, üç hub?",
-                    paragraflar: [
-                        "İstanbul'un Avrupa Yakası, Anadolu Yakası ve Doğu Marmara koridoru trafik açısından birbirinden bağımsız hareket eder. Tek bir merkezden tüm şehri kapsamaya çalışmak, uzak bölgelerde teslimat süresini öngörülemez hale getirir. Bunun yerine üç bölgesel hub kurarak her talebi coğrafi olarak en yakın noktadan karşılıyoruz.",
-                    ],
-                },
-                {
-                    baslik: "Hub yapımız",
-                    paragraflar: [
-                        "İkitelli Hub (Avrupa Yakası): İkitelli OSB merkezli, Başakşehir'den Silivri'ye kadar Avrupa Yakası'nı kapsar. Tuzla Hub (Anadolu Yakası): Tuzla tersane bölgesi merkezli, Pendik'ten Beykoz'a kadar Anadolu Yakası'nı kapsar. Gebze Hub (Doğu Marmara): GOSB/TOSB merkezli, Gebze, Dilovası ve Körfez bölgesini kapsar.",
-                    ],
-                },
-                {
-                    baslik: "Teslimat süresini belirleyen unsurlar",
-                    paragraflar: [
-                        "Talebin geldiği ilçenin hub'a olan mesafesi, o günkü trafik yoğunluğu, makine ve araç uygunluğu ile saha giriş koşulları (özellikle kontrollü sahalarda) teslimat süresini birlikte belirler. Bu nedenle \"her yere X saatte teslimat\" gibi genel bir taahhüt yerine, bölgeye göre değişen ortalama süreleri açıkça paylaşıyoruz.",
-                    ],
-                },
                 {
                     baslik: "Hızlı teslimat için ne paylaşmalısınız?",
                     paragraflar: [
@@ -2322,9 +2219,21 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                         "Bölgenize özel teslimat süresi için 0532 172 89 43 numaralı hattımızı arayabilirsiniz.",
                     ],
                 },
+                {
+                    baslik: "Süreyi belirleyen dört etken",
+                    paragraflar: [
+                        "Uygun makinenin o gün boşta olması, sevkiyat aracının müsaitliği, köprü ve ana arterlerdeki ağır araç saatleri ve sahanın kabul saatleri teslim gününü birlikte belirler. Bunlardan biri bile uymadığında makine yola çıksa da sahada işe başlayamaz.",
+                        "Bu yüzden telefonda verilen bir saat sözü yerine, adres ve saha koşulu doğrulandıktan sonra teklifte yazılan tarihi esas almanızı öneririz.",
+                    ],
+                },
+                {
+                    baslik: "Acil ihtiyaca hazırlıklı olmak",
+                    paragraflar: [
+                        "Düzenli bakım yapan tesislerde acil talep çoğu zaman öngörülebilir bir arızadan doğar. Yüksek noktadaki ekipmanın listesi, gereken çalışma yüksekliği ve giriş evrakı hazır tutulursa talep anında yalnız tarih konuşulur. Yıllık kiralamada makine sahada kaldığı için teslimat beklemek gerekmez.",
+                    ],
+                },
             ],
             sss: [
-                { soru: "Hangi bölgeler en hızlı teslimat süresine sahip?", cevap: "Hub'lara en yakın bölgeler (İkitelli, Başakşehir, Tuzla, Pendik, Gebze) genellikle en kısa ortalama sevkiyat süresine sahiptir; kesin süre günlük trafik ve makine uygunluğuna göre değişir." },
                 { soru: "Aynı gün teslimat her makine için garanti mi?", cevap: "Hayır; makine uygunluğu, bölge ve saha koşuluna göre değişir. Talep anında güncel uygunluk bilgisi paylaşılır." },
                 { soru: "Kontrollü sahalarda (havalimanı, liman) teslimat süresi farklı mı?", cevap: "Evet, bu tür sahalarda giriş izni ve güvenlik prosedürü ek zaman gerektirebilir; planlama teslimat tarihinden önce yapılmalıdır." },
             ],
@@ -2333,19 +2242,13 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
             slug: "tuzla-manlift-kiralama",
             kategori: "Bölge Rehberi",
             baslik: "Tuzla Manlift Kiralama",
-            ozet: "Tuzla tersane kümesi ve OSB için bölgesel hub'ımız üzerinden manlift kiralama kapsamı ve tipik saha türleri.",
+            ozet: "Tuzla tersane kümesi ve OSB için manlift kiralama kapsamı, tipik saha türleri ve giriş prosedürü.",
             gorsel: "/media/isler/is-10.jpg",
             gorselAlt: "Tuzla Manlift Kiralama — Artı Platform saha çalışması",
             tarih: "2026-08-06",
             okuma: 5,
-            giris: "Tuzla, Anadolu Yakası'ndaki bölgesel hub'ımızın merkezinde yer alır. Tuzla tersane kümesi, Tuzla OSB ve Aydınlı endüstri bölgesindeki yoğun operasyon hacmi nedeniyle bu bölgeye özel bir filo kapasitesi tutuyoruz.",
+            giris: "Tuzla tersane kümesi, Tuzla OSB ve Aydınlı endüstri bölgesi farklı erişim ve güvenlik koşulları taşır. Bu yazı, tersane ve sanayi sahalarında manlift seçerken bakılacak noktaları sıralar.",
             bolumler: [
-                {
-                    baslik: "Tuzla'daki hub'ımız",
-                    paragraflar: [
-                        "Anadolu Yakası — Tuzla Hub, bölgemizde şu anda 41 aktif sözleşmeyi karşılıyor ve Tuzla içi taleplere ortalama 30 dakika içinde ulaşıyor. Bu hub aynı zamanda Pendik, Kartal, Maltepe gibi komşu ilçelere de hizmet veriyor.",
-                    ],
-                },
                 {
                     baslik: "Tuzla'da tipik saha türleri",
                     paragraflar: [
@@ -2359,36 +2262,33 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     ],
                 },
                 {
-                    baslik: "Neden Tuzla Hub üzerinden hizmet?",
+                    baslik: "Tersane ile OSB aynı makineyi istemez",
                     paragraflar: [
-                        "Bölgesel hub yapımız sayesinde Tuzla ve çevresindeki talepler İstanbul merkezinden değil, doğrudan bölgeden karşılanır. Bu, hem teslimat süresini kısaltır hem de bölgeye özgü saha bilgisine sahip bir ekip tarafından desteklenmenizi sağlar.",
-                        "Tuzla'da bir projeniz varsa 0532 172 89 43 numaralı hattımızdan bölgeye özel teklif alabilirsiniz.",
+                        "Tersanede çalışma noktası gövdenin eğimli yüzeyi veya güvertenin üstüdür; bom uzanımı ve sepetin yüzeye yaklaşma açısı belirleyicidir. OSB'deki fabrika içinde ise tavan altındaki tesisata düz yükselmek yeterli olabilir ve akülü makaslı platform daha hesaplıdır. Tuzla için teklif isterken sahanın hangisi olduğunu yazmanız ilk elemeyi yapar.",
+                    ],
+                },
+                {
+                    baslik: "Deniz kenarında çalışmanın etkisi",
+                    paragraflar: [
+                        "Kıyıdaki açık sahalarda rüzgâr, sepette izin verilen çalışma süresini doğrudan etkiler. Makinenin kullanım kılavuzundaki rüzgâr sınırı aşıldığında sepet indirilir ve beklenir. İş programına bu bekleme payını koymak, teslim tarihinin kaymasını önler.",
                     ],
                 },
             ],
             sss: [
-                { soru: "Tuzla'ya manlift teslim süresi ne kadar?", cevap: "Tuzla Hub üzerinden ortalama 30 dakika içinde sevkiyat planlanır; kesin süre talep anındaki trafik ve makine uygunluğuna göre değişir." },
                 { soru: "Tersane sahasına giriş için ek prosedür var mı?", cevap: "Çoğu tersane sahası güvenlik kontrollüdür; giriş kaydı ve refakat gereksinimi teslimattan önce netleştirilmelidir." },
-                { soru: "Tuzla OSB'ye de hizmet veriyor musunuz?", cevap: "Evet, Tuzla OSB ve Aydınlı endüstri bölgesi Tuzla Hub'ımızın kapsamındadır." },
             ],
         },
         {
             slug: "ikitelli-manlift-kiralama",
             kategori: "Bölge Rehberi",
             baslik: "İkitelli Manlift Kiralama",
-            ozet: "İkitelli OSB merkezli hub'ımız üzerinden manlift kiralama kapsamı, tipik saha türleri ve teslimat süresi.",
+            ozet: "İkitelli OSB'de manlift kiralama: sanayi sitesi sokaklarına uygun makine seçimi, tipik saha türleri ve planlama.",
             gorsel: "/media/isler/is-11.jpg",
             gorselAlt: "İkitelli Manlift Kiralama — Artı Platform saha çalışması",
             tarih: "2026-08-06",
             okuma: 5,
-            giris: "İkitelli, Avrupa Yakası'ndaki merkez hub'ımızın bulunduğu bölgedir. İkitelli OSB'nin yoğun üretim tesisi yapısı ve çevresindeki lojistik depo hacmi, bu bölgede filomuzun en yoğun çalıştığı alanlardan biridir.",
+            giris: "İkitelli OSB'nin yoğun üretim tesisi yapısı ve çevresindeki lojistik depo hacmi, bölgeyi İstanbul'da platform ve forklift talebinin en yoğun olduğu bölgelerden biri yapar.",
             bolumler: [
-                {
-                    baslik: "İkitelli'deki hub'ımız",
-                    paragraflar: [
-                        "Avrupa Yakası — İkitelli Hub, bölgemizin en yoğun hub'ı olup şu anda 47 aktif sözleşmeyi karşılıyor ve İkitelli içi taleplere ortalama 30 dakika içinde ulaşıyor. Bu hub aynı zamanda Başakşehir, Esenler, Bağcılar ve Mahmutbey gibi komşu bölgelere de hizmet veriyor.",
-                    ],
-                },
                 {
                     baslik: "İkitelli'de tipik saha türleri",
                     paragraflar: [
@@ -2402,36 +2302,33 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     ],
                 },
                 {
-                    baslik: "Neden İkitelli Hub üzerinden hizmet?",
+                    baslik: "Sanayi sitesinde asıl soru: girebilir mi?",
                     paragraflar: [
-                        "Merkez hub'ımız olması nedeniyle İkitelli ve çevresi, filomuzun en geniş model çeşitliliğine sahip olduğu bölgedir. Bu sayede talebe en uygun modeli hızlıca temin edebiliyoruz.",
-                        "İkitelli'de bir projeniz varsa 0532 172 89 43 numaralı hattımızdan bölgeye özel teklif alabilirsiniz.",
+                        "İkitelli'deki sanayi sitelerinde blok araları dardır, iç yollar rampalıdır ve kapı önleri gün boyu yükleme için kullanılır. Bu nedenle önce makinenin kapalı ölçüsü ile sokağın en dar noktası karşılaştırılır. Üst kattaki atölyelerde yük asansörünün taşıma sınırı ve kabin ölçüsü de sorulmalıdır.",
+                    ],
+                },
+                {
+                    baslik: "Sık yapılan işler",
+                    paragraflar: [
+                        "Çatı altı aydınlatma ve havalandırma bakımı, tabela değişimi, raf montajı ve cephe onarımı bölgede öne çıkan işlerdir. İç mekân işlerinde akülü makaslı, tabela ve cephede ise dar şaseli eklemli platform uygundur. Birkaç komşu işletmenin işini aynı aylık döneme toplaması nakliye giderini paylaşmayı sağlar.",
                     ],
                 },
             ],
             sss: [
-                { soru: "İkitelli'ye manlift teslim süresi ne kadar?", cevap: "İkitelli Hub üzerinden ortalama 30 dakika içinde sevkiyat planlanır; kesin süre talep anındaki trafik ve makine uygunluğuna göre değişir." },
                 { soru: "İkitelli OSB'de en çok hangi ekipman talep ediliyor?", cevap: "Kapalı üretim tesislerinde elektrikli makaslı platform, açık saha ve depo operasyonlarında forklift ve telehandler öne çıkan ekipmanlardır." },
-                { soru: "Başakşehir ve Mahmutbey de bu hub'dan mı hizmet alıyor?", cevap: "Evet, İkitelli Hub Başakşehir, Esenler, Bağcılar ve Mahmutbey gibi komşu bölgelere de hizmet veriyor." },
             ],
         },
         {
             slug: "gebze-manlift-kiralama",
             kategori: "Bölge Rehberi",
             baslik: "Gebze Manlift Kiralama",
-            ozet: "Gebze GOSB ve TOSB bölgesi için hub'ımız üzerinden manlift kiralama kapsamı ve tipik saha türleri.",
+            ozet: "Gebze GOSB ve TOSB'da manlift kiralama kapsamı, tipik saha türleri ve tesis giriş hazırlığı.",
             gorsel: "/media/isler/is-12.jpg",
             gorselAlt: "Gebze Manlift Kiralama — Artı Platform saha çalışması",
             tarih: "2026-08-06",
             okuma: 5,
-            giris: "Gebze, Doğu Marmara koridorundaki hub'ımızın merkezinde yer alır. GOSB (Gebze Organize Sanayi Bölgesi) ve TOSB (Otomotiv Organize Sanayi Bölgesi) başta olmak üzere yoğun endüstriyel yapı, bu bölgede filomuzun ağırlıklı çalıştığı alandır.",
+            giris: "GOSB (Gebze Organize Sanayi Bölgesi) ve TOSB (Otomotiv Organize Sanayi Bölgesi) başta olmak üzere yoğun endüstriyel yapı, Gebze'de makine seçimini tesisin giriş kuralları ve duruş takvimiyle birlikte düşünmeyi gerektirir.",
             bolumler: [
-                {
-                    baslik: "Gebze'deki hub'ımız",
-                    paragraflar: [
-                        "Doğu Marmara — Gebze Hub, şu anda 38 aktif sözleşmeyi karşılıyor ve Gebze içi taleplere ortalama 20 dakika içinde ulaşıyor. Bu hub aynı zamanda Dilovası ve Körfez bölgesine de hizmet veriyor.",
-                    ],
-                },
                 {
                     baslik: "Gebze'de tipik saha türleri",
                     paragraflar: [
@@ -2445,17 +2342,25 @@ export const blogYazilari: Record<string, BlogYazisi[]> = {
                     ],
                 },
                 {
-                    baslik: "Neden Gebze Hub üzerinden hizmet?",
+                    baslik: "GOSB ve TOSB'da giriş hazırlığı",
                     paragraflar: [
-                        "Doğu Marmara koridorunun İstanbul'dan bağımsız bir hub'a sahip olması, bölgedeki üretim tesislerinin vardiya takvimine uygun hızlı sevkiyat sağlar. Dilovası ve Körfez'deki petrokimya tesisleri için ayrıca özel saha prosedürleri değerlendirilir.",
-                        "Gebze'de bir projeniz varsa 0532 172 89 43 numaralı hattımızdan bölgeye özel teklif alabilirsiniz.",
+                        "Tesis güvenliği makinenin periyodik kontrol raporunu, operatörün belgesini ve taşıyıcı aracın plakasını önceden ister. Bazı tesisler buna iş izni formu ve saha içi refakat kuralı ekler. Evrakın teslimattan önce onaylatılması, kapıda geçen süreyi ortadan kaldırır.",
+                    ],
+                },
+                {
+                    baslik: "Hangi platform hangi işe?",
+                    paragraflar: [
+                        "Üretim holünde vinç yolu, kablo tavası ve havalandırma kanalı düz yükselmeyi engelliyorsa akülü eklemli platform seçilir. Engelsiz tavanda aydınlatma ve sprinkler bakımı için makaslı platform yeterlidir. Açık stok sahası ve çatı kenarı işlerinde dizel eklemli veya teleskopik makine gündeme gelir.",
+                    ],
+                },
+                {
+                    baslik: "Kiralama süresi",
+                    paragraflar: [
+                        "Kocaeli'de kiralama aylık ve yıllık planlanır, sevkiyat Bursa şubemizden yapılır. Planlı duruş tarihinizi erken bildirmeniz, istediğiniz sınıftaki makinenin o tarihe ayrılmasını kolaylaştırır.",
                     ],
                 },
             ],
             sss: [
-                { soru: "Gebze'ye manlift teslim süresi ne kadar?", cevap: "Gebze Hub üzerinden ortalama 20 dakika içinde sevkiyat planlanır; kesin süre talep anındaki trafik ve makine uygunluğuna göre değişir." },
-                { soru: "TOSB'daki üretim tesislerine hizmet veriyor musunuz?", cevap: "Evet, TOSB otomotiv üretim tesisleri Gebze Hub'ımızın ana kapsam alanlarından biridir." },
-                { soru: "Dilovası ve Körfez'e de hizmet var mı?", cevap: "Evet, Dilovası petrokimya kuşağı ve Körfez bölgesi Gebze Hub üzerinden kapsanır; bu sahalarda özel saha prosedürleri değerlendirilebilir." },
             ],
         },
     ],

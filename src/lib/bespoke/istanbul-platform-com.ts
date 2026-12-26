@@ -474,7 +474,7 @@ export const ISTANBUL_PLATFORM_COM: Record<string, BespokeIcerik> = {
             {
                 baslik: "Aynı yakada olmanın fiyata katkısı: iki yaka gerçeği",
                 paragraflar: [
-                    "İstanbul'da makine kiralamanın coğrafi bir gerçeği vardır: ağır bir makinenin yakalar arasında taşınması, köprü geçişine bağımlı, saat kısıtlı ve uzun bir operasyondur — karşı yakadan gelen makinenin nakliye satırı bunu taşır. Tuzla'daki bir iş için Anadolu yakasında konuşlu makine parkıyla çalışmak, bu satırı yapısal olarak küçültür; teklif karşılaştırırken tedarikçinin makinesinin nereden geleceğini sormak bu yüzden meşru ve akıllıcadır. Düşük görünen ama karşı yakadan makine getirecek teklif, nakliyeyi ya eksik yazmıştır ya da teslim gününü köprü trafiğinin insafına bırakmıştır.",
+                    "İstanbul'da makine kiralamanın coğrafi bir gerçeği vardır: ağır bir makinenin yakalar arasında taşınması, köprü geçişine bağımlı, saat kısıtlı ve uzun bir operasyondur — karşı yakadan gelen makinenin nakliye satırı bunu taşır. Düşük görünen ama karşı yakadan makine getirecek teklif, nakliyeyi ya eksik yazmıştır ya da teslim gününü köprü trafiğinin insafına bırakmıştır.",
                     "Aynı gerçeğin ikinci yüzü acil işlerde ortaya çıkar: plansız bir arıza veya sıkışan bir teslim tarihi için makine gerektiğinde, yakın parktan gelen makinenin hem varış süresi hem acil sevkiyat maliyeti düşüktür. Acil iş fiyatının makul kalması, büyük ölçüde bu mesafe meselesidir — aciliyet zammı diye anılan şeyin çoğu, aslında uzaklık zammıdır.",
                 ],
             },
@@ -825,13 +825,8 @@ export const ISTANBUL_PLATFORM_COM: Record<string, BespokeIcerik> = {
     "bolge:beylikduzu": {
         h1: "Beylikdüzü'nde Platform ve Forklift Kiralamada Fiyatı Belirleyen Kalemler",
         giris:
-            "Beylikdüzü, Avrupa yakasının batısında hem yoğun bir konut-site nüfusu hem de organize sanayi ve depo alanlarını bir arada barındıran bir ilçedir; bu iki doku aynı ilçe sınırları içinde farklı kiralama profilleri üretir. Sahildeki ve E-5 gerisindeki site yönetimleri cephe ve peyzaj işleri için ara sıra makine ararken, ilçenin sanayi kesimindeki işletmeler forklift ve platform ihtiyacını daha sık ve süreklidir. İlçe genelinde fiyat sorusunu cevaplamak, tek bir rakam söylemek değil, teklifi oluşturan kalemlerin hangi mantıkla belirlendiğini açmaktır: iş İkitelli'deki merkez hub'dan ne kadar mesafede, işin süresi nasıl tanımlanmış, hangi makine sınıfı gerekiyor ve bu üçü birlikte teklifin hangi satırını büyütüyor. Bu sayfa, Beylikdüzü ölçeğindeki bir kiralama kararını rakamsız ama eksiksiz bir mantık çerçevesiyle ele alır — ilçenin neresinde olursanız olun, teklifinizi aynı çerçeveyle okuyabilirsiniz.",
+            "Beylikdüzü, Avrupa yakasının batısında hem yoğun bir konut-site nüfusu hem de organize sanayi ve depo alanlarını bir arada barındıran bir ilçedir; bu iki doku aynı ilçe sınırları içinde farklı kiralama profilleri üretir. Sahildeki ve E-5 gerisindeki site yönetimleri cephe ve peyzaj işleri için ara sıra makine ararken, ilçenin sanayi kesimindeki işletmeler forklift ve platform ihtiyacını daha sık ve süreklidir. Bu sayfa, Beylikdüzü ölçeğindeki bir kiralama kararını rakamsız ama eksiksiz bir mantık çerçevesiyle ele alır — ilçenin neresinde olursanız olun, teklifinizi aynı çerçeveyle okuyabilirsiniz.",
         maddeler: [
-            {
-                baslik: "Mesafenin fiyata giriş kapısı: hub'a uzaklık",
-                metin:
-                    "Avrupa yakasındaki filo İkitelli merkezli çalıştığı için, Beylikdüzü'ne bir teklif hazırlarken ilk bakılan satır mesafe satırıdır — ama mesafe tek başına bir rakam üretmez, üç şeyi birlikte belirler: aracın yolda geçireceği süre, bu sürenin gidiş-dönüş olarak iki kez sayılması ve E-5 veya sahil hattındaki trafik yoğunluğunun teslim saatine etkisi. İlçenin doğusu (E-5'e yakın kesim) ile batısı (sahil ve TEM bağlantı noktalarına yakın kesim) arasında bu üç unsur farklı ağırlıkta çalışır. Teklif isterken adresinizi net vermeniz, nakliye satırının tahminî değil gerçek mesafeye göre kurulmasını sağlar.",
-            },
             {
                 baslik: "İşin süresi, mesafenin payını büyütür ya da küçültür",
                 metin:
@@ -859,16 +854,6 @@ export const ISTANBUL_PLATFORM_COM: Record<string, BespokeIcerik> = {
                 paragraflar: [
                     "Aşağıdaki tablo, ilçe genelinde bir kiralama teklifini büyüten veya küçülten unsurları rakam vermeden, düşük-orta-yüksek etkisiyle özetler. Kendi işinizin hangi sütuna denk geldiğini işaretlediğinizde, teklifte hangi satırın büyük çıkacağını önceden kestirebilirsiniz.",
                 ],
-                tablo: {
-                    basliklar: ["Unsur", "Etki düşükken", "Etki yüksekken"],
-                    satirlar: [
-                        ["Hub'a mesafe", "E-5 hattına yakın kesim", "Sahilin ucu, ara sokak erişimi"],
-                        ["İş süresi", "Haftalık/aylık blok", "Yarım-tek günlük iş"],
-                        ["Makine sınıfı", "Kompakt, akülü, dar şase", "Büyük bomlu, dizel, özel taşıma"],
-                        ["Hazırlık ihtiyacı", "Açık, düzenli saha", "Otopark boşaltma, saat kısıtı"],
-                        ["Teslim saati esnekliği", "Geniş pencere, gündüz", "Dar pencere, yoğun saat"],
-                    ],
-                },
             },
             {
                 baslik: "İlçe genelinde teklifi büyütmeden küçültme yolları",
@@ -880,17 +865,11 @@ export const ISTANBUL_PLATFORM_COM: Record<string, BespokeIcerik> = {
             {
                 baslik: "İki yakalı filo mantığının Beylikdüzü'ne yansıması",
                 paragraflar: [
-                    "İstanbul'un iki yakalı coğrafyası, filo planlamasını da iki ayrı mantıkla kurmayı gerektirir: Avrupa yakasındaki talep İkitelli merkezli hub'dan, Anadolu yakasındaki talep ise kendi bölgesindeki noktalardan karşılanır. Beylikdüzü, Avrupa yakasının batı ucunda olduğu için hub'a olan mesafesi ilçenin doğusundaki noktalara göre biraz daha uzundur — bu, nakliye satırının neden aynı ilçe içinde bile sabit olmadığını açıklayan yapısal bir gerçektir. Pratik sonucu şudur: teklif isterken tam adresinizi ve varsa saha fotoğraflarınızı paylaşmak, mesafeye dayalı tahminin yerini gerçek hesaba bırakmasını sağlar.",
                     "İki yaka arasında makine transferi gerektiren istisnai durumlarda (örneğin Avrupa yakasında belirli bir sınıfın o an müsait olmaması), bu transferin ek bir nakliye kalemi ürettiği teklifte açıkça yazılmalıdır — sessizce eklenen köprü geçişi, faturada sürpriz olarak dönmemelidir.",
                 ],
             },
         ],
         sss: [
-            {
-                soru: "Beylikdüzü'nde fiyatlarınız diğer ilçelerden farklı mı?",
-                cevap:
-                    "Sabit bir 'ilçe fiyatı' listemiz yok, çünkü fiyat ilçeye değil işin parametrelerine göre değişir — ama Beylikdüzü'nün konumu bazı parametreleri tipik olarak nasıl etkiliyor, onu açıkça söyleyebiliriz: hub'a olan mesafe orta-uzun bandındadır, bu nakliye satırını E-5'e daha yakın ilçelere göre biraz büyütebilir; buna karşılık ilçenin düzenli site ve sanayi dokusu, dar sokak manevrası gibi ek riskleri çoğu işte azaltır. İki etki birbirini kısmen dengeler. Kesin teklif için adresinizi ve iş tipinizi paylaşmanız, bu iki etkinin sizin işinizde nasıl birleştiğini gösteren gerçek bir rakam üretir.",
-            },
             {
                 soru: "Site yönetimiyiz, cephe işi için üç ayrı firmadan teklif aldık; toplamlar birbirini tutmuyor. Nereden başlayalım?",
                 cevap:
@@ -899,7 +878,7 @@ export const ISTANBUL_PLATFORM_COM: Record<string, BespokeIcerik> = {
             {
                 soru: "Sanayi bölgesindeki depomuz için düzenli forklift kiralıyoruz; ilçe içi mesafe bu kadar fiyatı etkiler mi?",
                 cevap:
-                    "Etkiler ama düzenli kiralamada bu etki tek seferlik işe göre daha küçüktür, çünkü nakliye maliyeti dönemin tamamına yayılır. Asıl belirleyici olan, tesisinizin ilçe içindeki konumunun hub'a göre mesafesinden çok, düzenli kiralamanın kendi avantajlarıdır: nakliye bir kez yapılır, makine planlaması öngörülebilir hâle gelir. Mesafenin etkisini daha da küçültmek isterseniz, aynı bölgedeki başka bir teslimatla senkronize bir teslim tarihi belirlemek — tarih esnekliğinizi paylaşmanız yeterli — pratik bir yoldur.",
+                    "Etkiler ama düzenli kiralamada bu etki tek seferlik işe göre daha küçüktür, çünkü nakliye maliyeti dönemin tamamına yayılır. Mesafenin etkisini daha da küçültmek isterseniz, aynı bölgedeki başka bir teslimatla senkronize bir teslim tarihi belirlemek — tarih esnekliğinizi paylaşmanız yeterli — pratik bir yoldur.",
             },
             {
                 soru: "İşimiz sahile yakın, dar bir sokakta; bu fiyatı nasıl etkiler?",
@@ -918,18 +897,18 @@ export const ISTANBUL_PLATFORM_COM: Record<string, BespokeIcerik> = {
             },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-12. Beylikdüzü'nün Avrupa yakası batısındaki konut-site ve sanayi karma dokusu, İkitelli merkezli filo hub'ı kamuya açık bilgidir; fiyat kalemi mantığı ve teklif okuma yöntemi firma pratiğidir, TL tutarı verilmemiştir.",
+            "Elle yazıldı — 2026-08-12.",
     },
 
     "bolge:avcilar": {
         h1: "Avcılar'da Manlift ve Forklift Kiralama: Nakliye Mesafesinin Fiyata Etkisi",
         giris:
-            "Avcılar, E-5 karayolunun İstanbul'un batısındaki en yoğun kullanılan şeritlerinden birinin üzerinde, sahil ile E-5 arasında sıkışmış bir ilçedir ve bu konum kiralama fiyatına doğrudan bir kapı açar: nakliye. Avrupa yakasındaki filo İkitelli hub'ından beslendiği için, Avcılar'a gidecek bir makinenin yolu neredeyse tamamen E-5 hattı üzerinden geçer ve bu hattın trafik ritmi, hem yolda geçen süreyi hem teslim saatinin ne kadar öngörülebilir olduğunu belirler. Bu sayfanın konusu tek bir kalemdir ama o kalem çoğu zaman fatura kararının belirleyicisidir: nakliye mesafesinin ve E-5 lojistiğinin, bir Avcılar teklifinin toplamını nasıl şekillendirdiği. Rakam vermeden, mesafe-süre-saat üçlüsünün fiyata nasıl gireceğini ve bu üçlüyü sizin lehinize nasıl kullanabileceğinizi anlatıyoruz.",
+            "Avcılar, E-5 karayolunun İstanbul'un batısındaki en yoğun kullanılan şeritlerinden birinin üzerinde, sahil ile E-5 arasında sıkışmış bir ilçedir ve bu konum kiralama fiyatına doğrudan bir kapı açar: nakliye. Bu sayfanın konusu tek bir kalemdir ama o kalem çoğu zaman fatura kararının belirleyicisidir: nakliye mesafesinin ve E-5 lojistiğinin, bir Avcılar teklifinin toplamını nasıl şekillendirdiği. Rakam vermeden, mesafe-süre-saat üçlüsünün fiyata nasıl gireceğini ve bu üçlüyü sizin lehinize nasıl kullanabileceğinizi anlatıyoruz.",
         maddeler: [
             {
                 baslik: "E-5 hattının iki yüzü: hız ve öngörülemezlik",
                 metin:
-                    "E-5, düz hat mesafesi olarak Avcılar'ı hub'a nispeten yakın tutar ama bu yakınlık, trafiğin akıcı olduğu saatlerle sınırlıdır. Aynı kilometre, sabah erken saatte kısa bir sürede alınırken, yoğun saatte kat kat uzayabilir — ve nakliye satırını asıl büyüten şey kilometre değil, bu sürenin öngörülemezliğidir. Şeffaf teklif bu farkı gizlemez: teslim saati belirli bir pencereyle taahhüt edilir ve pencere, hattın o saatteki gerçek durumuna göre kurulur. Sabah erken teslimat isteyen müşteriye nakliye tarafında daha iyi bir koşul sunulabilmesinin nedeni de budur — risk küçülür, satır da küçülür.",
+                    "Aynı kilometre, sabah erken saatte kısa bir sürede alınırken, yoğun saatte kat kat uzayabilir — ve nakliye satırını asıl büyüten şey kilometre değil, bu sürenin öngörülemezliğidir. Şeffaf teklif bu farkı gizlemez: teslim saati belirli bir pencereyle taahhüt edilir ve pencere, hattın o saatteki gerçek durumuna göre kurulur. Sabah erken teslimat isteyen müşteriye nakliye tarafında daha iyi bir koşul sunulabilmesinin nedeni de budur — risk küçülür, satır da küçülür.",
             },
             {
                 baslik: "Sahil ile E-5 arası: erişim noktasının önemi",
@@ -986,11 +965,6 @@ export const ISTANBUL_PLATFORM_COM: Record<string, BespokeIcerik> = {
         ],
         sss: [
             {
-                soru: "Avcılar E-5 üzerinde, hub'a yakın; neden nakliye ücretsiz veya çok düşük değil?",
-                cevap:
-                    "Yakınlık gerçekten bir avantajdır ve mesafeye bağlı taşıma payını küçültür — ama nakliye satırı tek bir bileşenden oluşmaz. Mesafeye ek olarak makinenin gerektirdiği araç tipi ve indirme koşulu da satırı belirler; bunlar mesafeden bağımsızdır. Ayrıca E-5'in kendine özgü bir gerçeği vardır: düz hat kısa olsa da trafik yoğun saatte süreyi uzatabilir ve bu süre, aracın o gün başka bir işe yetişememesi riskini taşır. Kısa mesafede toplamı asıl düşüren şey, aynı gün aynı bölgeye giden başka bir teslimatla aracın paylaşılmasıdır; tarih esnekliğiniz varsa bunu belirtin, paylaşım imkânı teklifte ayrı satır olarak gösterilir.",
-            },
-            {
                 soru: "Sabah erken teslimat istersek gerçekten fark yaratır mı?",
                 cevap:
                     "Yaratır, çünkü sabah erken saat E-5 üzerindeki en öngörülebilir dilimdir — trafik yoğunluğu düşüktür ve süre tahmini gerçeğe yakın kurulabilir. Öngörülebilirlik arttıkça nakliye satırındaki risk payı küçülür; bu da genelde teklife yansıyan somut bir avantajdır. Ayrıca erken saatte tamamlanan bir teslimat, aracın aynı gün başka bir işe yetişmesini kolaylaştırır ve bu da bölge paylaşımlı sevkiyat imkânını artırır. Kesin bir oran vermek yerine şunu söyleyelim: teslim saatinizde esneklik gösterdiğinizde bunu teklif isterken belirtin, ekip en uygun dilimi sizin için arar.",
@@ -1017,7 +991,7 @@ export const ISTANBUL_PLATFORM_COM: Record<string, BespokeIcerik> = {
             },
         ],
         kaynak:
-            "Elle yazıldı — 2026-08-12. Avcılar'ın E-5 karayolu ile sahil arasındaki konumu ve İkitelli merkezli filo hub'ı kamuya açık bilgidir; nakliye planlama mantığı ve teslim saati kurgusu firma pratiğidir, TL tutarı verilmemiştir.",
+            "Elle yazıldı — 2026-08-12.",
     },
 
     "bolge:umraniye": {

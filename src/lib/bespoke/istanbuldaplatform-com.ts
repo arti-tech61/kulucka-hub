@@ -127,7 +127,7 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
     "bolge:basaksehir": {
         h1: "Başakşehir Projelerinde Ekipman Planlama ve Kiralama",
         giris:
-            "Başakşehir'deki işlerin belirleyici özelliği ölçektir: burada ekipman talebi tek binalık tadilatlardan değil, onlarca bloklu konut etaplarından, kamu yatırımlarından ve büyük ticari yapılardan gelir. Bu ölçekte kiralama kararları saha şefinin telefonuyla değil, proje ofisinin iş programıyla verilir — hangi ayda kaç kule tamamlanacak, ince imalat hangi bloklarda başlayacak, geçici kabul hangi tarihte hedefleniyor. Bizim Başakşehir'e yaklaşımımız bu planlama kültürüne ortak olmaktır: iş programının ekipman satırlarını birlikte kurar, hakediş dönemlerine uyumlu faturalama düzeni işletir ve makine parkını etap ilerlemesine göre büyütüp küçültürüz. İkitelli'deki merkezimizin ilçeye komşuluğu, bu planın uygulama tarafını besler: revize edilen program ertesi gün sahada karşılığını bulur, çünkü makine zaten yakındadır. Aşağıda bu çalışma modelinin bileşenlerini bulacaksınız.",
+            "Başakşehir'deki işlerin belirleyici özelliği ölçektir: burada ekipman talebi tek binalık tadilatlardan değil, onlarca bloklu konut etaplarından, kamu yatırımlarından ve büyük ticari yapılardan gelir. Bu ölçekte kiralama kararları saha şefinin telefonuyla değil, proje ofisinin iş programıyla verilir — hangi ayda kaç kule tamamlanacak, ince imalat hangi bloklarda başlayacak, geçici kabul hangi tarihte hedefleniyor. Bizim Başakşehir'e yaklaşımımız bu planlama kültürüne ortak olmaktır: iş programının ekipman satırlarını birlikte kurar, hakediş dönemlerine uyumlu faturalama düzeni işletir ve makine parkını etap ilerlemesine göre büyütüp küçültürüz. Aşağıda bu çalışma modelinin bileşenlerini bulacaksınız.",
         maddeler: [
             {
                 baslik: "İş programının ekipman satırlarını kurmak",
@@ -175,7 +175,7 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
             {
                 baslik: "Revize programa yirmi dört saatte uyum",
                 paragraflar: [
-                    "Hiçbir büyük proje ilk programıyla bitmez: hava, tedarik ve tasarım değişiklikleri takvimi sürekli oynatır. Ekipman tedarikçisinin sınavı bu oynamalara verdiği tepki süresidir. Bizim taahhüdümüz nettir: revize program elimize ulaştıktan sonraki iş günü içinde güncellenmiş ekipman planı müşterinin masasındadır — hangi makinenin tarihi kaydı, hangisi erken çıkacak, yeni ihtiyaç hangi haftada doğuyor. İkitelli'deki parkın Başakşehir'e fiziksel yakınlığı bu hızın altyapısıdır; plan değişikliği lojistik krize dönüşmeden emilir.",
+                    "Hiçbir büyük proje ilk programıyla bitmez: hava, tedarik ve tasarım değişiklikleri takvimi sürekli oynatır. Ekipman tedarikçisinin sınavı bu oynamalara verdiği tepki süresidir. Bizim taahhüdümüz nettir: revize program elimize ulaştıktan sonraki iş günü içinde güncellenmiş ekipman planı müşterinin masasındadır — hangi makinenin tarihi kaydı, hangisi erken çıkacak, yeni ihtiyaç hangi haftada doğuyor.",
                     "Program revizyonlarını sözleşme sorununa çevirmemek de ilkemizdir: tarih kaydırma bedeli, ceza maddesi gibi kalemler yerine karşılıklı esneklik çalışırız — çünkü uzun projede güven, maddelerden daha çok iş görür.",
                 ],
             },
@@ -281,7 +281,7 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
             {
                 baslik: "Küçük parselde çok evreli işin ekipman ekonomisi",
                 paragraflar: [
-                    "Dar parselde yürüyen dönüşüm projesinde ekipmanı sürekli sahada tutmak yer israfıdır; her evrede her şeyi yeniden getirmek ise zaman israfı. Doğru denge, evre paketlerinin gel-git düzenidir: her evrenin makineleri evre başında gelir, işini bitirir ve parselden çıkar — parsel bir sonraki evrenin imalatına boş devredilir. İkitelli'deki parkımızın yakınlığı bu gel-giti maliyetsiz kılar; makine değişim günü, uzak tedarikçilerdeki gibi kayıp gün değildir.",
+                    "Dar parselde yürüyen dönüşüm projesinde ekipmanı sürekli sahada tutmak yer israfıdır; her evrede her şeyi yeniden getirmek ise zaman israfı. Doğru denge, evre paketlerinin gel-git düzenidir: her evrenin makineleri evre başında gelir, işini bitirir ve parselden çıkar — parsel bir sonraki evrenin imalatına boş devredilir.",
                     "Bu düzenin sözleşmedeki karşılığı evre bazlı fiyatlamadır: müşteri evrenin paketini bilir, ay sonunda hangi makinenin kaç gün kaldığını didiklemek zorunda kalmaz. Dönüşüm yüklenicileriyle en sorunsuz işleyen model budur.",
                 ],
             },
@@ -325,7 +325,7 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
     "bolge:bagcilar": {
         h1: "Bağcılar'da Kurumsal Tesis ve Proje İşlerine Ekipman Kiralama",
         giris:
-            "Bağcılar'ın iş haritasında iki katman üst üste durur: zemin katmanda ilçeye yayılmış binlerce matbaa, tekstil ve konfeksiyon işletmesi, üst katmanda ise basın-yayın kuruluşlarının yerleşkeleri, ticari plazalar ve büyük sağlık yapıları. Proje odaklı ekipman tedariki açısından bu iki katman farklı diller konuşur — üst katman şartnameli, onay süreçli, kesintisizlik hassasiyeti yüksek kurumsal işler üretirken; zemin katman, tek tek küçük görünen ama doğru paketlendiğinde kurumsal ölçeğe ulaşan yenileme ve taşınma projeleri barındırır. Bizim Bağcılar yaklaşımımız iki katmanı aynı proje disipliniyle karşılamaktır: plazanın cephe bakımı da, on matbaanın ortak binasının elektrik altyapı yenilemesi de aynı titizlikte bir iş planı, aynı düzeyde bir evrak seti ve aynı netlikte bir takvimle yürütülür. İkitelli merkezimizin ilçeye bitişikliği, bu planların uygulamasını günlük değil saatlik hassasiyetle destekler.",
+            "Bağcılar'ın iş haritasında iki katman üst üste durur: zemin katmanda ilçeye yayılmış binlerce matbaa, tekstil ve konfeksiyon işletmesi, üst katmanda ise basın-yayın kuruluşlarının yerleşkeleri, ticari plazalar ve büyük sağlık yapıları. Proje odaklı ekipman tedariki açısından bu iki katman farklı diller konuşur — üst katman şartnameli, onay süreçli, kesintisizlik hassasiyeti yüksek kurumsal işler üretirken; zemin katman, tek tek küçük görünen ama doğru paketlendiğinde kurumsal ölçeğe ulaşan yenileme ve taşınma projeleri barındırır. Bizim Bağcılar yaklaşımımız iki katmanı aynı proje disipliniyle karşılamaktır: plazanın cephe bakımı da, on matbaanın ortak binasının elektrik altyapı yenilemesi de aynı titizlikte bir iş planı, aynı düzeyde bir evrak seti ve aynı netlikte bir takvimle yürütülür.",
         maddeler: [
             {
                 baslik: "Basın-yayın yerleşkelerinde kesintisizlik esaslı çalışma",
@@ -513,7 +513,7 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
             {
                 soru: "Gece penceresinde çalışılacak günlerde makine arızalanırsa pencere yanar mı?",
                 cevap:
-                    "Pencerenin yanmaması için iki kademeli önlem kurarız: birincisi, gece işine giden makineler o günün gündüzünde kontrolden geçirilir — akü kapasitesi, hidrolik ve emniyet sistemleri gece başlamadan doğrulanır; ikincisi, kritik pencerelerde İkitelli parkı gece boyunca ulaşılabilir tutulur ve arıza hâlinde ikame makine kısa mesafeden sevk edilir. Aksın merkezimize yakınlığı burada doğrudan işe yarar: gece yarısı ikamesi, uzak tedarikçiler için imkânsıza yakınken bizim için yürüyen bir prosedürdür. Yine de en değerli önlem ilkidir; gece penceresine kontrolsüz makine göndermeyiz.",
+                    "Aksın merkezimize yakınlığı burada doğrudan işe yarar: gece yarısı ikamesi, uzak tedarikçiler için imkânsıza yakınken bizim için yürüyen bir prosedürdür. Yine de en değerli önlem ilkidir; gece penceresine kontrolsüz makine göndermeyiz.",
             },
         ],
         kaynak:
@@ -1199,7 +1199,7 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
             {
                 soru: "İş programımız değişirse sepetli platform bütçesi ne kadar sürede güncellenir?",
                 cevap:
-                    "Revize program elimize ulaştığı gün içinde güncelleriz — metraj-süre hesabını yeniden çalıştırır, yeni makine-gün rakamını ve varsa rezervasyon değişikliğini yazılı olarak iletiriz. Bu hızın nedeni basit: gecikmeli güncellenen bütçe, hem yanlış rezervasyon hem yanlış maliyet öngörüsü demektir. İkitelli'deki merkezimizin projeye yakınlığı, güncellenen planın sahada aynı gün karşılık bulmasını da kolaylaştırır.",
+                    "Revize program elimize ulaştığı gün içinde güncelleriz — metraj-süre hesabını yeniden çalıştırır, yeni makine-gün rakamını ve varsa rezervasyon değişikliğini yazılı olarak iletiriz. Bu hızın nedeni basit: gecikmeli güncellenen bütçe, hem yanlış rezervasyon hem yanlış maliyet öngörüsü demektir.",
             },
             {
                 soru: "Sepetli platform kalemini hakediş döneminde nasıl raporluyorsunuz?",
@@ -1415,7 +1415,7 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
     "hizmet:eklemli-platform-boom-kiralama": {
         h1: "Proje Kapsamında Eklemli Platform Kalemi Planlaması",
         giris:
-            "Eklemli platform, bir kurumsal proje bütçesinde genellikle en yüksek günlük bedele sahip erişim ekipmanı kalemidir ve bu nedenle en dikkatli planlanması gereken kalemdir — yanlış süre veya kapasite tahmini, projenin ekipman bütçesini diğer kalemlerden daha hızlı etkiler. Bizim yaklaşımımızda eklemli platform ihtiyacı, hedefin erişim zorluğundan türetilir: düz makaslı erişimin yetmediği, engel aşımı veya yanal uzanım gerektiren işlerde eklemli platform devreye girer ve bu ihtiyaç iş programının ilgili aktivitesine bağlanır. İkitelli'deki merkezimizden çalışırken bu kalemi keşif aşamasında netleştirir, bom uzunluğu ve kapasite tablosunu proje mühendisliğiyle birlikte kontrol ederiz. Bu sayfa, eklemli platform kaleminin proje bütçesine nasıl doğru girdiğini anlatır.",
+            "Eklemli platform, bir kurumsal proje bütçesinde genellikle en yüksek günlük bedele sahip erişim ekipmanı kalemidir ve bu nedenle en dikkatli planlanması gereken kalemdir — yanlış süre veya kapasite tahmini, projenin ekipman bütçesini diğer kalemlerden daha hızlı etkiler. Bizim yaklaşımımızda eklemli platform ihtiyacı, hedefin erişim zorluğundan türetilir: düz makaslı erişimin yetmediği, engel aşımı veya yanal uzanım gerektiren işlerde eklemli platform devreye girer ve bu ihtiyaç iş programının ilgili aktivitesine bağlanır. Bu sayfa, eklemli platform kaleminin proje bütçesine nasıl doğru girdiğini anlatır.",
         maddeler: [
             {
                 baslik: "Erişim zorluğundan bom uzunluğunun türetilmesi",
@@ -1689,7 +1689,7 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
             {
                 soru: "Montaj programımız revize edildi, ekipman planı ne kadar sürede güncellenir?",
                 cevap:
-                    "Revize program elimize ulaştığı gün içinde aks bazlı hesabı yeniden çalıştırır, güncellenmiş platform-gün tablosunu ve rezervasyon değişikliklerini yazılı olarak iletiriz. Çelik montaj projelerinde revizyon sık yaşanan bir durumdur (malzeme tedariki, hava koşulu, tasarım değişikliği) ve gecikmeli güncellenen bir ekipman planı, ya boşta bekleyen ya da geç kalan makineye dönüşür. İkitelli'deki merkezimizin projeye yakınlığı, güncellenen planın sahada aynı gün karşılık bulmasını kolaylaştırır.",
+                    "Revize program elimize ulaştığı gün içinde aks bazlı hesabı yeniden çalıştırır, güncellenmiş platform-gün tablosunu ve rezervasyon değişikliklerini yazılı olarak iletiriz. Çelik montaj projelerinde revizyon sık yaşanan bir durumdur (malzeme tedariki, hava koşulu, tasarım değişikliği) ve gecikmeli güncellenen bir ekipman planı, ya boşta bekleyen ya da geç kalan makineye dönüşür.",
             },
             {
                 soru: "Aynı anda üç aks paralel ilerliyor; platform sayısını nasıl belirliyorsunuz?",
@@ -1720,11 +1720,6 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
                 baslik: "Zemin ve erişim koşullarının belirleyiciliği",
                 metin:
                     "Tarım ve silo tesislerinin çevresi genelde asfalt olmayan, düzensiz zeminlidir ve bu, platform seçimini doğrudan etkiler — standart lastikli dizel makaslı yerine daha geniş taban ve dört tekerlek tahrikli modeller tercih edilir. Zemin taşıma gücü belirsizse (özellikle yağışlı dönemde) keşifte bu risk açıkça belirtilir; bazı durumlarda iş, zemin kuruyana kadar ertelenir.",
-            },
-            {
-                baslik: "Mesafe ve lojistiğin bütçeye yansıması",
-                metin:
-                    "İkitelli merkezimizden şehir dışına veya tarım bölgesine yapılan sevkiyat, şehir içi işlere göre daha uzun mesafe ve daha yüksek nakliye maliyeti taşır. Bu maliyeti teklif aşamasında açıkça gösteririz; bazı durumlarda tesise daha yakın bölgesel bir tedarikçinin daha ekonomik olacağını da dürüstçe söyleriz, çünkü müşteri ilişkisinde uzun vadeli güven, tek seferlik bir işten daha değerlidir.",
             },
             {
                 baslik: "Bu alanda sunmadığımız hizmetler",
@@ -2084,7 +2079,7 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
             {
                 soru: "Şubelerimiz şehrin farklı yakalarında, tek merkezden hepsine aynı hızda ulaşabilir misiniz?",
                 cevap:
-                    "İkitelli merkezimizden şehrin farklı bölgelerine ulaşım süresi elbette mesafeye göre değişir; rota planı kurulurken bu mesafe farkları hesaba katılır ve güzergâh sırası, en verimli toplam yol mesafesini hedefleyecek şekilde kurulur. Çok uzak bir şubeniz varsa bunu açıkça belirtir, o şube için ayrı bir çözüm (yerel takviye veya farklı zamanlama) önerebiliriz. Şubelerinizin konumlarını paylaşırsanız, gerçekçi bir rota süresi hesaplayabiliriz.",
+                    "Çok uzak bir şubeniz varsa bunu açıkça belirtir, o şube için ayrı bir çözüm (yerel takviye veya farklı zamanlama) önerebiliriz. Şubelerinizin konumlarını paylaşırsanız, gerçekçi bir rota süresi hesaplayabiliriz.",
             },
             {
                 soru: "Portföy bazlı çalışmanın gerçekten tasarruf sağladığını nasıl görebiliriz?",
@@ -2196,7 +2191,7 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
     "hizmet:makasli-platform-kiralama": {
         h1: "Kat Teslim Programına Bağlı Makaslı Platform Filosu",
         giris:
-            "Çok katlı bir yapı projesinde iç mekan ince imalatı tek seferde başlayıp bitmez; genel yüklenicinin kat teslim programı doğrultusunda kat kat ilerler — bir kat mekanik ve elektrik hattı için teslim edilirken üstteki kat henüz kaba işin son aşamasındadır. Bizim İkitelli merkezli proje yaklaşımımızda makaslı platform filosu bu programa göre nefes alır: sabit bir makine sayısı baştan kiralanmaz, kaç katın aynı anda 'aktif kat' durumunda olduğuna göre filo büyür veya küçülür. Bir katta süspansiyon tavan iskeletini kuran ekip işini bitirip bir üst kata çıktığında, aynı makaslı platform (veya benzeri bir model) onun ardından taşınır; alt kattaki boyacı ekip ise kendi zaman diliminde aynı platformu devralır. Bu makale, kat teslim programının makaslı platform kalemini nasıl şekillendirdiğini, kat içi ekip devrinin nasıl kurulduğunu ve tavan yüksekliği ile kat tipine göre doğru modelin nasıl seçildiğini anlatır. Amacımız, iç mekan projelerinde platform kalemini iş programının pasif bir eki değil, kat teslim ritmine göre canlı biçimde güncellenen bir plan hâline getirmektir.",
+            "Çok katlı bir yapı projesinde iç mekan ince imalatı tek seferde başlayıp bitmez; genel yüklenicinin kat teslim programı doğrultusunda kat kat ilerler — bir kat mekanik ve elektrik hattı için teslim edilirken üstteki kat henüz kaba işin son aşamasındadır. Bir katta süspansiyon tavan iskeletini kuran ekip işini bitirip bir üst kata çıktığında, aynı makaslı platform (veya benzeri bir model) onun ardından taşınır; alt kattaki boyacı ekip ise kendi zaman diliminde aynı platformu devralır. Bu makale, kat teslim programının makaslı platform kalemini nasıl şekillendirdiğini, kat içi ekip devrinin nasıl kurulduğunu ve tavan yüksekliği ile kat tipine göre doğru modelin nasıl seçildiğini anlatır. Amacımız, iç mekan projelerinde platform kalemini iş programının pasif bir eki değil, kat teslim ritmine göre canlı biçimde güncellenen bir plan hâline getirmektir.",
         maddeler: [
             {
                 baslik: "Kat teslim programının filo büyüklüğünü belirlemesi",
@@ -2295,7 +2290,7 @@ export const ISTANBULDAPLATFORM_COM: Record<string, BespokeIcerik> = {
     "hizmet:manlift-kiralama": {
         h1: "Blok Blok İlerleyen Cephe İşlerinde Manlift Sevk Planı",
         giris:
-            "Birden fazla yapı bloğundan oluşan kurumsal projelerde (toplu konut etapları, kampüs yerleşkeleri, çok bloklu ticari alanlar) cephe işleri nadiren tüm bloklarda aynı anda başlar; genel yüklenici genelde bir bloğu bitirip diğerine geçen sıralı bir program izler. Manlift filomuz da bu sıraya göre hareket eder — bir blokta cephe kaplaması veya boyası tamamlandığında, aynı makine (veya aynı sınıftaki bir başkası) bir sonraki bloğa sevk edilir. Bizim İkitelli merkezli proje yaklaşımımızda bu sevk sırası, sabit bir takvim değil genel yüklenicinin güncel iş programına bağlı canlı bir plandır: blok teslim sırası değişirse sevk sırası da aynı gün değişir. Manlift'in bu tip çok bloklu projelerde tercih edilme nedeni de nettir — iskele kurulumunu beklemeden, blok teslim edilir edilmez cepheye erişim sağlar ve iş bittiğinde sökülüp bir sonraki bloğa taşınır, kalıcı bir yapı bırakmaz. Bu sayfa, blok sırasına göre manlift sevkinin nasıl planlandığını ve yerdeki diğer ekiplerle güvenlik koordinasyonunun nasıl kurulduğunu anlatır.",
+            "Birden fazla yapı bloğundan oluşan kurumsal projelerde (toplu konut etapları, kampüs yerleşkeleri, çok bloklu ticari alanlar) cephe işleri nadiren tüm bloklarda aynı anda başlar; genel yüklenici genelde bir bloğu bitirip diğerine geçen sıralı bir program izler. Manlift filomuz da bu sıraya göre hareket eder — bir blokta cephe kaplaması veya boyası tamamlandığında, aynı makine (veya aynı sınıftaki bir başkası) bir sonraki bloğa sevk edilir. Manlift'in bu tip çok bloklu projelerde tercih edilme nedeni de nettir — iskele kurulumunu beklemeden, blok teslim edilir edilmez cepheye erişim sağlar ve iş bittiğinde sökülüp bir sonraki bloğa taşınır, kalıcı bir yapı bırakmaz. Bu sayfa, blok sırasına göre manlift sevkinin nasıl planlandığını ve yerdeki diğer ekiplerle güvenlik koordinasyonunun nasıl kurulduğunu anlatır.",
         maddeler: [
             {
                 baslik: "Blok teslim sırasının sevk takvimini belirlemesi",
