@@ -44,7 +44,7 @@ export function bolgeProfili(site: SiteIcerik): BolgeProfili {
     // İl çıkarım sırası — SIRALAMA ÖNEMLİ, değiştirmeyin:
     //   1. HOST: "izmirmanliftkiralama.net" gibi markalı domainlerde il adı
     //      host'ta açıkça yazar ve en güvenilir kaynaktır.
-    //   2. MERKEZ İLÇE: host'ta il yoksa (manliftkirala.online) merkez ilçeyi
+    //   2. MERKEZ İLÇE: host'ta il yoksa (manliftkirala.net) merkez ilçeyi
     //      ILCE_IL tablosundan çöz.
     //   3. BÖLGE LİSTESİ: son çare. Liste sonundaki "(çevre ili)" etiketleri
     //      buraya düştüğü için en düşük öncelikte.

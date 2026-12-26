@@ -69,7 +69,6 @@
 | 31 | 2 | 11.7 | `eskisehirvincplatform.com` | Eskişehir | Sivrihisar | 10 ilçe / 2 OSB | Kırsal hat enerji ve aydınlatma altyapısına özel sepetli platform ve v |
 | 32 | 2 | 11.4 | `manliftkiralama.org.tr` | Gaziantep | Gaziantep OSB | 5 ilçe / 3 OSB | Gaziantep OSB'de tekstil ve gıda sanayi için manlift kiralama |
 | 33 | 2 | 11.1 | `eskisehirmanlift.net` | Eskişehir | Eskişehir OSB | 7 ilçe / 3 OSB | Eskişehir OSB fabrikalarında üretim hattı bakımına özel eklemli-telesk |
-| 34 | 2 | 11.1 | `manliftkirala.online` | Bursa | Nilüfer | 6 ilçe / 2 OSB | Bursa Nilüfer-Osmangazi sanayi bölgesinde manlift kiralama |
 | 35 | 2 | 11.0 | `bandirmamanlift.net` | Balıkesir | Bandırma | 8 ilçe / 3 OSB | liman, tersane, enerji ve fabrika bakım sahaları |
 | 36 | 3 | 11.0 | `eskisehirplatformkiralama.net` | Eskişehir | Tepebaşı | 8 ilçe / 2 OSB | Eskişehir şehir merkezi mağaza, otel ve kamu binalarına iç mekân platf |
 | 37 | 3 | 10.9 | `bursaeklemliplatform.net` | Bursa | Osmangazi | 5 ilçe / 0 OSB | Bursa şehir merkezinde yüksek bina ve AVM cephesi için eklemli platfor |
@@ -84,7 +83,6 @@
 | 46 | 3 | 9.6 | `manliftkiralama.online` | Kayseri | Kayseri OSB | 6 ilçe / 2 OSB | Kayseri mobilya ve tekstil sanayinde manlift kiralama |
 | 47 | 3 | 9.4 | `eskisehirplatform.org` | Eskişehir | Eskişehir | 7 ilçe / 2 OSB | Eskişehir havacılık-savunma sanayi ve Sivrihisar bölgesi platform kira |
 | 48 | 3 | 9.3 | `afyonmanliftkiralama.net` | Afyonkarahisar | Afyonkarahisar OSB | 6 ilçe / 3 OSB | Afyon OSB fabrika ve lojistik depoları için manlift kiralama |
-| 49 | 3 | 9.3 | `manliftkiralama.xyz` | Adana | Adana OSB | 5 ilçe / 2 OSB | Adana tekstil ve tarım sanayinde manlift kiralama |
 | 50 | 3 | 9.1 | `bozuyukmanlift.com` | Bilecik | Bozüyük OSB ve Seramik Sanayi Bölgesi | 7 ilçe / 4 OSB | Seramik fabrikalarında çatı ve yüksek bakım işlerine özel eklemli manl |
 | 51 | 3 | 9.1 | `bozuyukmanlift.net` | Bilecik | Bozüyük Cam Sanayi Bölgesi (VitrA çevresi) | 7 ilçe / 4 OSB | Cam sanayi tesislerinde yüksek erişim işlerine özel manlift kiralama |
 | 52 | 3 | 9.1 | `bozuyukplatform.net.tr` | Bilecik | Bozüyük Organize Sanayi Bölgesi | 7 ilçe / 4 OSB | Bozüyük OSB'deki tüm sektörlere genel platform kiralama ve bakım deste |
@@ -159,10 +157,8 @@
 | `platformakademisi.com` | **1/1** | 0 | 0 | ✅ TAMAM — operatör eğitim akademisi |
 | `bozuyukplatform.com.tr` | **6/6** | 0 | 0 | ✅ TAMAM — üç sektörlü arıza müdahalesi |
 | `manliftkiralama.org.tr` | **5/5** | 0 | 0 | ✅ TAMAM — Gaziantep halı-gıda sanayisi (ilk Gaziantep) |
-| `manliftkirala.online` | **6/6** | 0 | 0 | ✅ TAMAM — Bursa otomotiv yan sanayi ritmi |
 | `manliftkirala.xyz` | **6/6** | 0 | 0 | ✅ TAMAM — Denizli vardiya/iş gücü planlaması |
 | `izmir-forklift.com` | **6/6** | 0 | 0 | ✅ TAMAM — liman/hava kargo elleçlemesi |
-| `manliftkiralama.xyz` | **5/5** | 0 | 0 | ✅ TAMAM — Adana sıcak iklim (ilk Adana) |
 | `manliftkirala.net` | **6/6** | 0 | 0 | ✅ TAMAM — Ankara atölye bakım rutini |
 | `manliftkiralama.site` | **5/5** | 0 | 0 | ✅ TAMAM — Samsun liman/nem-yağış (ilk Samsun) |
 | `manliftkirala.store` | **6/6** | 0 | 0 | ✅ TAMAM — Konya imalatçı ateylesi |
